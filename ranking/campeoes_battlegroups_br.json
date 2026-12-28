@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:46:00.510213+00:00",
+  "generated_at": "2026-12-28T11:06:44.729322+00:00",
   "candidates_evaluated": 105,
   "total_battlegroups": 28,
   "title_tally": [
@@ -2557,7 +2557,7 @@
           "cohdb_rating": 1184,
           "avg_enemy_adj_elo": 1206.9,
           "days_inactive_fac": 71,
-          "activity_mult": 0.9574,
+          "activity_mult": 0.9573,
           "carry_mult": 0.8189,
           "carry_risk": 0.823,
           "carry_2v2_share": 55.3,
@@ -7249,7 +7249,7 @@
           "cohdb_rating": 1458,
           "avg_enemy_adj_elo": 1271.1,
           "days_inactive_fac": 45,
-          "activity_mult": 0.9994,
+          "activity_mult": 0.9993,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
           "carry_2v2_share": 1.6,
