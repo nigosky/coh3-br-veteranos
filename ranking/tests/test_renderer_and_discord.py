@@ -217,7 +217,7 @@ class TestPngRenderingAndVisualColors(unittest.TestCase):
         ]
         png_a = render_arranged_teams_table_png(arranged_teams, avatar_provider=self.ap)
         with Image.open(io.BytesIO(png_a), formats=["PNG"]) as im:
-            self.assertEqual(im.size, (980, 36 + 34 + 54 + 4))
+            self.assertEqual(im.size, (980, 36 + 34 + 54 + 4 + 36))
 
 
 class TestDiscordPayloadsAndPatchSafety(unittest.TestCase):
