@@ -128,6 +128,24 @@ MAX_STEAM_GAME_LOGO_BYTES = 262_144  # 256 KB
 _STEAM_GAME_LOGO_CACHE: dict[tuple[str, int, int, bool], Image.Image | None] = {}
 
 
+def _render_coh3_emblem(w: int, h: int) -> Image.Image:
+    """Renderiza emblema vetorial nítido de destaque para Company of Heroes 3 (zero borrão JPEG)."""
+    out = Image.new("RGBA", (w + 2, h + 2), (0, 0, 0, 0))
+    d = ImageDraw.Draw(out)
+    # Fundo tático escuro com borda dourada luminosa
+    d.rounded_rectangle((0, 0, w + 1, h + 1), radius=4, fill=(24, 34, 24, 255), outline=(250, 204, 21, 255), width=1)
+    d.line([(2, 1), (w - 1, 1)], fill=(254, 240, 138, 140), width=1)
+    label = "★ CoH3"
+    fnt = pick_font(label, size=max(11, h - 5), bold=True, condensed=True)
+    bb = d.textbbox((0, 0), label, font=fnt)
+    tw = bb[2] - bb[0]
+    th = bb[3] - bb[1]
+    tx = (w + 2 - tw) // 2 - bb[0]
+    ty = (h + 2 - th) // 2 - bb[1]
+    d.text((tx, ty), label, font=fnt, fill=(254, 240, 138, 255))
+    return out
+
+
 def get_steam_game_logo(
     app_id: str,
     *,
@@ -136,7 +154,7 @@ def get_steam_game_logo(
     highlight_coh3: bool = False,
     allow_network: bool = True,
 ) -> Image.Image | None:
-    """Baixa e estiliza o logotipo oficial de um jogo na CDN da Steam (CoH3 em destaque dourado/verde; outros mais discretos)."""
+    """Retorna emblema vetorial nítido para CoH3 ou header HD da Steam estilizado para outros jogos."""
     clean_id = str(app_id or "").strip()
     if not SAFE_STEAM_APP_ID_RE.fullmatch(clean_id):
         return None
@@ -144,10 +162,16 @@ def get_steam_game_logo(
     ck = (clean_id, w, h, is_coh3)
     if ck in _STEAM_GAME_LOGO_CACHE:
         return _STEAM_GAME_LOGO_CACHE[ck]
+
+    if is_coh3:
+        emblem = _render_coh3_emblem(w=w, h=h)
+        _STEAM_GAME_LOGO_CACHE[ck] = emblem
+        return emblem
+
     if not allow_network:
         return None
 
-    url = f"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/{clean_id}/capsule_231x87.jpg"
+    url = f"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/{clean_id}/header.jpg"
     try:
         validate_https_endpoint(url, ALLOWED_STEAM_GAME_LOGO_HOSTS, path_prefix="/store_item_assets/steam/apps/", allow_query=False)
         req = urllib.request.Request(url, headers={"User-Agent": "CoH3-BR-Lobby-Radar/1.4"})
@@ -159,17 +183,12 @@ def get_steam_game_logo(
                 _STEAM_GAME_LOGO_CACHE[ck] = None
                 return None
             base = im.convert("RGBA").resize((w, h), Image.Resampling.LANCZOS)
-        if not is_coh3:
-            # Outros jogos ficam levemente suavizados para destacar o CoH3 visualmente
-            base = ImageEnhance.Brightness(base).enhance(0.80)
-            base = ImageEnhance.Color(base).enhance(0.75)
+        base = ImageEnhance.Sharpness(base).enhance(1.35)
+        base = ImageEnhance.Brightness(base).enhance(0.86)
         framed = Image.new("RGBA", (w + 2, h + 2), (0, 0, 0, 0))
         framed.paste(base, (1, 1), base)
         fd = ImageDraw.Draw(framed)
-        if is_coh3:
-            fd.rectangle((0, 0, w + 1, h + 1), outline=(250, 204, 21, 255), width=1)
-        else:
-            fd.rectangle((0, 0, w + 1, h + 1), outline=(71, 85, 105, 200), width=1)
+        fd.rectangle((0, 0, w + 1, h + 1), outline=(71, 85, 105, 220), width=1)
         if len(_STEAM_GAME_LOGO_CACHE) >= 128:
             _STEAM_GAME_LOGO_CACHE.clear()
         _STEAM_GAME_LOGO_CACHE[ck] = framed
@@ -2109,13 +2128,13 @@ def _draw_category_block(
                     if has_other and str(pl.get("other_game_id") or "").strip():
                         other_logo = get_steam_game_logo(
                             str(pl.get("other_game_id") or ""),
-                            w=34,
-                            h=13,
+                            w=38,
+                            h=17,
                             highlight_coh3=False,
                             allow_network=getattr(avatar_provider, "allow_network", True),
                         )
                         if other_logo is not None:
-                            img.paste(other_logo, (sub_x, ry + 33), other_logo)
+                            img.paste(other_logo, (sub_x, ry + 31), other_logo)
                             sub_x += other_logo.width + 6
                     st_disp, st_fnt = truncate_to_px(draw, sub_st, max_px=max(80, cx_limit - sub_x), size=sub_2col_size, bold=False)
                     draw_text_safe(draw, (sub_x, ry + 32), st_disp, font=st_fnt, fill=sub_col, bold=False)
