@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798455989,
+  "updated_at": 1798466470,
   "source": "coh3stats_open_data_matches",
   "mode": "2v2",
   "methodology": "full_history_elo_avg_axis_allies_both_br_min10_total_games_active_only_top32",
@@ -2532,61 +2532,6 @@
       "rank_delta": 0
     },
     {
-      "pair_key": "738405_1116122",
-      "team_ids": {
-        "axis": "axis_738405_1116122",
-        "allies": "allies_738405_1116122"
-      },
-      "players": [
-        {
-          "profile_id": 738405,
-          "steam_id": "76561197962783113",
-          "alias": "bate na massa* (criptojudeu)",
-          "current_alias": "criptojudeu",
-          "country": "br",
-          "is_expat": false,
-          "is_veterano": false,
-          "smurf_of": "",
-          "is_smurf": false
-        },
-        {
-          "profile_id": 1116122,
-          "steam_id": "76561198045253457",
-          "alias": "Sole",
-          "current_alias": "Sole",
-          "country": "br",
-          "is_expat": false,
-          "is_veterano": false,
-          "smurf_of": "",
-          "is_smurf": false
-        }
-      ],
-      "sides": [
-        "axis",
-        "allies"
-      ],
-      "avg_elo": 1101.5,
-      "axis_elo": 1046,
-      "allies_elo": 1157,
-      "wins": 7,
-      "losses": 11,
-      "total": 18,
-      "ratio": 39,
-      "streak": 1,
-      "last_match_date": 1798383894,
-      "veteranos_count": 0,
-      "has_veterano": false,
-      "all_veteranos": false,
-      "has_smurf": false,
-      "inactive_fallback": false,
-      "coh3stats_url": "https://coh3stats.com/players/738405",
-      "br_rank": 47,
-      "prev_avg_elo": 1101.5,
-      "elo_delta": 0.0,
-      "prev_br_rank": 47,
-      "rank_delta": 0
-    },
-    {
       "pair_key": "81751_167270",
       "team_ids": {
         "axis": "axis_81751_167270",
@@ -2635,11 +2580,66 @@
       "has_smurf": false,
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/167270",
-      "br_rank": 48,
+      "br_rank": 47,
       "prev_avg_elo": 1098.2,
       "elo_delta": 0.0,
       "prev_br_rank": 48,
-      "rank_delta": 0
+      "rank_delta": 1
+    },
+    {
+      "pair_key": "738405_1116122",
+      "team_ids": {
+        "axis": "axis_738405_1116122",
+        "allies": "allies_738405_1116122"
+      },
+      "players": [
+        {
+          "profile_id": 738405,
+          "steam_id": "76561197962783113",
+          "alias": "bate na massa* (criptojudeu)",
+          "current_alias": "criptojudeu",
+          "country": "br",
+          "is_expat": false,
+          "is_veterano": false,
+          "smurf_of": "",
+          "is_smurf": false
+        },
+        {
+          "profile_id": 1116122,
+          "steam_id": "76561198045253457",
+          "alias": "Sole",
+          "current_alias": "Sole",
+          "country": "br",
+          "is_expat": false,
+          "is_veterano": false,
+          "smurf_of": "",
+          "is_smurf": false
+        }
+      ],
+      "sides": [
+        "axis",
+        "allies"
+      ],
+      "avg_elo": 1094.6,
+      "axis_elo": 1032,
+      "allies_elo": 1157,
+      "wins": 7,
+      "losses": 12,
+      "total": 19,
+      "ratio": 37,
+      "streak": -1,
+      "last_match_date": 1798465011,
+      "veteranos_count": 0,
+      "has_veterano": false,
+      "all_veteranos": false,
+      "has_smurf": false,
+      "inactive_fallback": false,
+      "coh3stats_url": "https://coh3stats.com/players/738405",
+      "br_rank": 48,
+      "prev_avg_elo": 1101.5,
+      "elo_delta": -6.9,
+      "prev_br_rank": 47,
+      "rank_delta": -1
     },
     {
       "pair_key": "12522_658882",
