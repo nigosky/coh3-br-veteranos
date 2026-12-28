@@ -1325,7 +1325,7 @@ def parse_steam_profile_xml(xml_text: str, steam_id: str) -> dict[str, Any]:
         "is_snooze": bool(is_snooze),
         "is_busy": bool(is_busy),
         "other_game": other_game,
-        "other_game_id": gameid if (not is_in_coh3 and gameid.isdigit()) else "",
+        "other_game_id": "",
         "state_message": state_msg[:60],
         "avatar_url": avatar_url,
         "source": "xml",
