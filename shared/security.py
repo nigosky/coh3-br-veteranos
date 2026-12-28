@@ -118,12 +118,18 @@ def redact_secrets(text: Any) -> str:
     return AUTH_HEADER_REDACT_RE.sub(r"\1[AUTH_REDACTED]", scrubbed)
 
 
+REAL_WEBHOOK_LEAK_RE = re.compile(
+    r"https?://[^\s/\"'<>]+/api/(?:v\d+/)?webhooks/[0-9]{10,}/[^\s\"'<>]+",
+    re.IGNORECASE,
+)
+
+
 def contains_secret_pattern(text: str) -> bool:
-    """Retorna True se o texto contiver qualquer padrão de credencial, webhook ou chave privada."""
+    """Retorna True se o texto contiver qualquer padrão real de credencial, webhook numérico ou chave privada."""
     if not text:
         return False
     return bool(
-        WEBHOOK_REDACT_RE.search(text)
+        REAL_WEBHOOK_LEAK_RE.search(text)
         or GITHUB_TOKEN_REDACT_RE.search(text)
         or PRIVATE_KEY_REDACT_RE.search(text)
         or AUTH_HEADER_REDACT_RE.search(text)
