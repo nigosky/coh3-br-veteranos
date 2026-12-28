@@ -49,6 +49,8 @@ jobs:
         env:
           PYTHONDONTWRITEBYTECODE: "1"
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_RANKING_WEBHOOK_URL: ${{ secrets.DISCORD_RANKING_WEBHOOK_URL }}
+          DISCORD_DAILY_RECAP_WEBHOOK_URL: ${{ secrets.DISCORD_DAILY_RECAP_WEBHOOK_URL }}
           STEAM_WEB_API_KEY: ${{ secrets.STEAM_WEB_API_KEY }}
           IN_WEEKLY: ${{ inputs.force_weekly_summary || false }}
           IN_RESET: ${{ inputs.reset_discord_channel || false }}

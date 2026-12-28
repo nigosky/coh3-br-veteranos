@@ -42,6 +42,7 @@ from security import (
     redact_secrets,
     resolve_data_dir,
     resolve_safe_db_path,
+    validate_discord_webhook_url,
 )
 from smurf_alert import (
     build_smurf_alert_context,
@@ -411,6 +412,15 @@ def _should_run_weekly_summary(
     return (is_target_weekday and past_cutoff and not already_sent), current_week_key
 
 
+def _resolve_weekly_summary_webhook() -> str:
+    """Resolve o mesmo canal de Boletim Diário / Jogo do Dia para o Resumo Semanal."""
+    for env_name in ("DISCORD_DAILY_RECAP_WEBHOOK_URL", "DISCORD_RANKING_WEBHOOK_URL"):
+        candidate = os.environ.get(env_name, "").strip()
+        if candidate and validate_discord_webhook_url(candidate):
+            return candidate
+    return ""
+
+
 def maybe_post_weekly_summary(
     db: MatchDatabase,
     discord: DiscordWebhookClient,
@@ -418,8 +428,17 @@ def maybe_post_weekly_summary(
     force: bool = False,
     now_ts: int | None = None,
 ) -> str | None:
-    """Publica 1x por semana (segunda-feira >= 00:05 BRT ou forçado) o Card de Resumo Semanal dos Veteranos BR."""
-    if not discord.is_configured:
+    """Publica 1x por semana (segunda-feira >= 00:05 BRT ou forçado) o Card de Resumo Semanal no canal de Boletins."""
+    dedicated_wh = _resolve_weekly_summary_webhook()
+    target_discord = (
+        DiscordWebhookClient(
+            webhook_url=dedicated_wh,
+            bot_username="CoH3 Brasil • Boletim Semanal",
+        )
+        if dedicated_wh
+        else discord
+    )
+    if not target_discord.is_configured:
         return None
 
     now = int(now_ts) if now_ts is not None else int(time.time())
@@ -440,14 +459,17 @@ def maybe_post_weekly_summary(
         return None
 
     try:
-        msg_id = discord.send_weekly_summary_card(stats)
+        msg_id = target_discord.send_weekly_summary_card(stats)
         if msg_id:
-            db.record_ephemeral_message(msg_id, kind="weekly_summary")
+            if not dedicated_wh:
+                db.record_ephemeral_message(msg_id, kind="weekly_summary")
+            db.set_state("last_weekly_summary_message_id", msg_id)
             db.set_state("last_weekly_summary_iso_week", week_key)
             logger.info(
-                "[RESUMO SEMANAL] Card semanal (%s) publicado no Discord (ID %s | %d partidas únicas | %d duelos BR).",
+                "[RESUMO SEMANAL] Card semanal (%s) publicado no Discord (ID %s | canal=%s | %d partidas únicas | %d duelos BR).",
                 week_key,
                 msg_id,
+                "boletins/ranking" if dedicated_wh else "tracker",
                 stats["unique_matches_count"],
                 stats["br_duels_count"],
             )
