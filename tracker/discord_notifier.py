@@ -215,7 +215,7 @@ def _format_smurf_alerts_discord_content(smurf_alerts: list[dict[str, Any]]) -> 
 
 def build_match_embed_payload(
     match_or_group: dict[str, Any] | list[dict[str, Any]],
-    bot_username: str = "CoH3 Brasil Monitor",
+    bot_username: str = "Veteranos • Partidas",
     attachment_filename: str | None = None,
 ) -> dict[str, Any]:
     """Monta payload limpo sem cabeçalho redundante: exibe apenas o Card PNG (ou linha de ALERTA SMURF quando detectada)."""
@@ -240,7 +240,7 @@ def build_match_embed_payload(
 
 def build_weekly_summary_payload(
     weekly_stats: dict[str, Any],
-    bot_username: str = "CoH3 Brasil Monitor",
+    bot_username: str = "Veteranos • Partidas",
 ) -> dict[str, Any]:
     """Monta payload limpo sem texto redundante: o Card gráfico PNG carrega todos os destaques semanais."""
     _ = weekly_stats
@@ -256,7 +256,7 @@ def build_weekly_summary_payload(
 def build_summary_list_payload(
     matches: list[dict[str, Any]],
     tracked_players: list[dict[str, Any]],
-    bot_username: str = "CoH3 Brasil Monitor",
+    bot_username: str = "Veteranos • Partidas",
     custom_players: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Monta o payload da Mensagem Fixada em PT-BR com Últimas Partidas dos jogadores monitorados."""
@@ -322,7 +322,7 @@ class DiscordWebhookClient:
     def __init__(
         self,
         webhook_url: str,
-        bot_username: str = "CoH3 Brasil Monitor",
+        bot_username: str = "Veteranos • Partidas",
         db: Any | None = None,
         catalog_json_path: Path | None = None,
     ) -> None:

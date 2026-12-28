@@ -135,7 +135,7 @@ def render_daily_recap_table_png(
     s_fnt = pick_font(sub_txt, size=14, bold=True)
     sw = text_width(draw, sub_txt, s_fnt)
 
-    title_txt = "COH3 BRASIL  •  BOLETIM DIÁRIO DOS VETERANOS"
+    title_txt = "BOLETIM DIÁRIO  •  VETERANOS"
     t_fnt = pick_font(title_txt, size=17, bold=True, condensed=True)
     badge = get_veteranos_badge_icon(size=22)
     img.paste(badge, (16, 9), badge)
@@ -165,10 +165,10 @@ def render_daily_recap_table_png(
         der_lbl = "derrota" if tl == 1 else "derrotas"
 
         kpis = (
-            ("PARTIDAS ONTEM", f"{uniq_m} {jogos_lbl}", f"{act_v} {vet_lbl}", (245, 184, 46, 255)),
-            ("APROVEITAMENTO BR", f"{owr}%", f"{tw} {vit_lbl} • {tl} {der_lbl}", (74, 222, 128, 255) if owr >= 50 else (248, 113, 113, 255)),
-            ("TEMPO EM COMBATE", format_duration_hms(csec), f"média {avg_min} min/partida", (96, 165, 250, 255)),
-            ("SALDO COLETIVO ELO", net_str, "variação líquida dos veteranos", net_col),
+            ("PARTIDAS", f"{uniq_m} {jogos_lbl}", f"{act_v} {vet_lbl}", (245, 184, 46, 255)),
+            ("TAXA BR", f"{owr}%", f"{tw}V - {tl}D", (74, 222, 128, 255) if owr >= 50 else (248, 113, 113, 255)),
+            ("COMBATE", format_duration_hms(csec), f"média {avg_min} min/jogo", (96, 165, 250, 255)),
+            ("SALDO ELO", net_str, "variação líquida dos veteranos", net_col),
         )
         card_gap = 12
         card_w = (width - 32 - card_gap * 3) // 4
@@ -399,7 +399,7 @@ def render_match_of_the_day_png(
     map_lbl = str(match.get("map_name") or "Mapa")
     dur_lbl = format_duration_hms(int(match.get("duration_sec", 0) or 0))
     date_lbl = _format_brt_date_label(target_date_brt)
-    hero_txt = f"JOGO DO DIA  •  {mode_lbl}  •  {map_lbl.upper()}  •  {dur_lbl}"
+    hero_txt = f"JOGO DO DIA  •  VETERANOS  •  {mode_lbl}  •  {map_lbl.upper()}  •  {dur_lbl}"
 
     score_val = int(match.get("epicness_score", 0))
     score_lbl = f"ÍNDICE ÉPICO {score_val}/100"

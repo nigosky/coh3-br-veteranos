@@ -2666,7 +2666,7 @@ def render_single_match_card_png(
     if is_duel:
         draw.rectangle((0, 0, width, duel_banner_h), fill=(44, 34, 12, 255))
         draw.line([(0, duel_banner_h - 1), (width, duel_banner_h - 1)], fill=(245, 184, 46, 230), width=2)
-        banner_txt = "CONFRONTO ENTRE VETERANOS BR  •  CLÁSSICO BRASILEIRO"
+        banner_txt = "CLÁSSICO  •  VETERANOS"
         b_fnt = pick_font(banner_txt, size=15, bold=True, condensed=True)
         btw = text_width(draw, banner_txt, b_fnt)
         vet_hdr = get_veteranos_badge_icon(size=20)
@@ -3082,7 +3082,7 @@ def render_weekly_summary_card_png(
     hdr_vet = get_veteranos_badge_icon(size=28)
     img.paste(hdr_vet, (22, 17), hdr_vet)
 
-    title_str = "RESUMO SEMANAL  •  VETERANOS COH3 BRASIL"
+    title_str = "BOLETIM SEMANAL  •  VETERANOS"
     t_fnt = pick_font(title_str, size=20, bold=True, condensed=True)
     draw.text((58, 10), title_str, font=t_fnt, fill=(245, 184, 46, 255))
 
@@ -3099,7 +3099,7 @@ def render_weekly_summary_card_png(
 
     sub_str = (
         f"Período: {d_start} a {d_end}  •  {uniq_games} partidas{delta_txt}  •  "
-        f"{active_cnt} monitorados  •  {duels_cnt} clássico(s) BR"
+        f"{active_cnt} veteranos  •  {duels_cnt} clássico(s) BR"
     )
     sub_fnt = pick_font(sub_str, size=13, bold=True)
     draw.text((58, 36), sub_str, font=sub_fnt, fill=(208, 200, 184, 255))
@@ -3122,8 +3122,9 @@ def render_weekly_summary_card_png(
         detail_txt: str,
         accent_rgb: tuple[int, int, int, int],
         player_obj: dict[str, Any] | None = None,
+        left_icon: Image.Image | None = None,
     ) -> None:
-        draw.rounded_rectangle((bx, by, bx + bw, by + bh), radius=8, fill=(25, 28, 35, 255), outline=(52, 56, 68, 255), width=1)
+        draw.rounded_rectangle((bx, by, bx + bw, by + bh), radius=8, fill=(20, 24, 34, 255), outline=(44, 52, 68, 255), width=1)
         draw.rectangle((bx, by + 8, bx + 4, by + bh - 8), fill=accent_rgb)
         k_fnt = pick_font(kicker, size=12, bold=True, condensed=True)
         draw.text((bx + 14, by + 7), kicker, font=k_fnt, fill=accent_rgb)
@@ -3139,6 +3140,9 @@ def render_weekly_summary_card_png(
             )
             img.paste(av, (tx, by + 26), av)
             tx += 42
+        elif left_icon is not None:
+            img.paste(left_icon, (tx, by + 25), left_icon)
+            tx += left_icon.width + 10
 
         badge_w = 22 if player_obj else 0
         m_disp, m_fnt = truncate_to_px(draw, main_txt, max_px=max(60, (bx + bw - 12) - tx - badge_w), size=17, bold=True)
@@ -3220,32 +3224,41 @@ def render_weekly_summary_card_png(
         if top_fac
         else f"Clássicos BR na semana: {duels_cnt}"
     )
+    map_icon = get_tactical_map_thumb(str(top_map.get("map_clean") or ""), size=36) if top_map else None
     _draw_kpi_box(
         right_x,
         row2_y,
         box_w,
         box_h,
-        "MAPA MAIS JOGADO  •  META BR",
+        "MAPA & META BR",
         map_txt,
         fac_txt,
         (251, 146, 60, 255),
         player_obj=None,
+        left_icon=map_icon,
     )
 
     if has_extra_row:
         row3_y = row2_y + box_h + 10
         top_bg = weekly_stats.get("top_battlegroup")
         if isinstance(top_bg, dict):
+            bg_nm = str(top_bg.get("name") or "N/D")
+            bg_key_match = next(
+                (k for k, v in OFFICIAL_COH3_BATTLEGROUPS.items() if v.lower() == bg_nm.lower() or k.lower() == bg_nm.lower()),
+                "",
+            )
+            bg_icon_img = get_battlegroup_icon(bg_key_match, size=36) if bg_key_match else None
             _draw_kpi_box(
                 left_x,
                 row3_y,
                 box_w,
                 box_h,
-                "BATTLEGROUP MAIS LETAL (7 DIAS)",
-                str(top_bg.get("name") or "N/D"),
-                f"{int(top_bg.get('win_rate', 0))}% de vitórias  •  {int(top_bg.get('wins', 0))}V em {int(top_bg.get('games', 0))} jogos",
+                "BATTLEGROUP MAIS LETAL",
+                bg_nm,
+                f"{int(top_bg.get('win_rate', 0))}% taxa  •  {int(top_bg.get('wins', 0))}V em {int(top_bg.get('games', 0))} jogos",
                 (192, 132, 252, 255),
                 player_obj=None,
+                left_icon=bg_icon_img,
             )
         else:
             _draw_kpi_box(
@@ -3299,7 +3312,7 @@ def render_weekly_summary_card_png(
         ("#", 38, "center"),
         ("TOP ATIVIDADE (7 DIAS)", 68, "left"),
         ("JOGOS", 464, "right"),
-        ("VIT. / DER.", 578, "right"),
+        ("V - D", 578, "right"),
         ("TAXA", 654, "right"),
         ("SEQ.", 734, "right"),
         ("SALDO ELO", 842, "right"),

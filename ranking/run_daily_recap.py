@@ -167,7 +167,7 @@ def run_daily_recap_sync(
     with RankingCacheDB(db_path) as db:
         discord = DiscordRankingClient(
             webhook_url=webhook_url,
-            bot_username=str(cfg.get("bot_username") or "CoH3 Brasil • Boletim Diário"),
+            bot_username="Veteranos • Boletins",
             db=db,
             catalog_json_path=data_dir / "jogadores_br_steam.json",
         )

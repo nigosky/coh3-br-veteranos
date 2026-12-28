@@ -1,6 +1,6 @@
 {
   "discord_webhook_url": "DEFINA_NOS_SECRETS_DO_GITHUB_DISCORD_WEBHOOK_URL",
-  "bot_username": "CoH3 Brasil Monitor",
+  "bot_username": "Veteranos • Partidas",
   "poll_interval_seconds": 60,
   "summary_list_size": 15,
   "only_automatch": false,

@@ -2575,16 +2575,16 @@ def _render_single_category_card_png(
     if is_veteranos:
         hdr_icon = get_veteranos_badge_icon(size=44)
         img.paste(hdr_icon, (26, 20), hdr_icon)
-        title_txt = f"RADAR DE LOBBY  •  VETERANOS ({total_cat})" if total_cat > 0 else "RADAR DE LOBBY  •  VETERANOS"
+        title_txt = f"RADAR AO VIVO  •  VETERANOS ({total_cat})" if total_cat > 0 else "RADAR AO VIVO  •  VETERANOS"
         title_col = (253, 224, 71, 255)
         title_x = 82
     elif is_monitorados:
         hdr_icon = get_monitorados_badge_icon(size=44)
         img.paste(hdr_icon, (26, 18), hdr_icon)
         title_txt = (
-            f"RADAR DE LOBBY  •  PLAYERS MONITORADOS ({total_cat})"
+            f"RADAR AO VIVO  •  MONITORADOS ({total_cat})"
             if total_cat > 0
-            else "RADAR DE LOBBY  •  PLAYERS MONITORADOS"
+            else "RADAR AO VIVO  •  MONITORADOS"
         )
         title_col = (147, 197, 253, 255)
         title_x = 82

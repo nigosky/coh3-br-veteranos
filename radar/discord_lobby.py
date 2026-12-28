@@ -103,7 +103,7 @@ def _encode_multipart_formdata(
 
 
 def build_lobby_radar_image_payload(
-    bot_username: str = "CoH3 Brasil Radar",
+    bot_username: str = "Veteranos • Radar",
 ) -> dict[str, Any]:
     """Monta a mensagem dedicada exclusivamente à imagem grande do Card PNG (sem Embed para largura máxima no Discord)."""
     return {
@@ -506,7 +506,7 @@ def _format_category_vertical_description(
 
 def build_lobby_radar_links_payload(
     snapshot: dict[str, Any],
-    bot_username: str = "CoH3 Brasil Radar",
+    bot_username: str = "Veteranos • Radar",
 ) -> dict[str, Any]:
     """
     Monta a mensagem dedicada exclusivamente às listas verticais com links diretos da Steam (sem imagem anexa):
@@ -615,7 +615,7 @@ def build_lobby_radar_links_payload(
 def build_lobby_alert_payload(
     snapshot: dict[str, Any],
     retention_hours: int = 2,
-    bot_username: str = "CoH3 Brasil Radar",
+    bot_username: str = "Veteranos • Radar",
 ) -> dict[str, Any]:
     """Monta aviso curto vivo de movimentação no CoH3 (atualizado em tempo real e limpo automaticamente)."""
     vet = extract_snapshot_category(snapshot, "veteranos")
@@ -667,7 +667,7 @@ class DiscordLobbyWebhookClient:
     def __init__(
         self,
         webhook_url: str,
-        bot_username: str = "CoH3 Brasil Radar",
+        bot_username: str = "Veteranos • Radar",
         allow_avatar_network: bool = True,
     ) -> None:
         self._webhook_url = (webhook_url or "").strip().rstrip("/")

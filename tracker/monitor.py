@@ -549,7 +549,7 @@ def maybe_post_weekly_summary(
     target_discord = (
         DiscordWebhookClient(
             webhook_url=dedicated_wh,
-            bot_username="CoH3 Brasil • Boletim Semanal",
+            bot_username="Veteranos • Boletins",
         )
         if dedicated_wh
         else discord
