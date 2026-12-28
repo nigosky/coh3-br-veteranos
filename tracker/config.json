@@ -1,0 +1,956 @@
+{
+  "discord_webhook_url": "DEFINA_NOS_SECRETS_DO_GITHUB_DISCORD_WEBHOOK_URL",
+  "bot_username": "CoH3 Brasil Monitor",
+  "poll_interval_seconds": 60,
+  "summary_list_size": 15,
+  "only_automatch": false,
+  "initial_seed_per_player": 3,
+  "sqlite_db_path": "./coh3_br_matches.db",
+  "tracked_players": [
+    {
+      "profile_id": 79327,
+      "alias": "Chacineiro",
+      "original_alias": "Chacineiro",
+      "steam_id": "76561197963172584",
+      "placements": [
+        "#3 1v1 (média 1482.0)",
+        "#2 2v2 (média 1528.0)",
+        "#8 Jogos em Equipe (média 1494.0)"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 991764,
+      "alias": "SaNgar [BR]",
+      "original_alias": "SaNgar [BR]",
+      "steam_id": "76561198115923932",
+      "placements": [
+        "#8 1v1 (média 1306.3)",
+        "#11 2v2 (média 1338.0)",
+        "#55 Jogos em Equipe (média 1187.7) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1088455,
+      "alias": "luiz_fmh",
+      "original_alias": "luiz_fmh",
+      "steam_id": "76561198108568598",
+      "placements": [
+        "#17 1v1 (média 1200.0)",
+        "#41 2v2 (média 1174.2) ⭐",
+        "#45 Jogos em Equipe (média 1221.9) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 735940,
+      "alias": "Jimmy Duelista",
+      "original_alias": "Jimmy Duelista",
+      "steam_id": "76561198034510845",
+      "placements": [
+        "#22 1v1 (média 1147.5) ⭐",
+        "#63 2v2 (média 1071.5) ⭐",
+        "#102 Jogos em Equipe (média 1074.0) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 559962,
+      "alias": "Gabe",
+      "original_alias": "Gabe",
+      "steam_id": "76561198062871244",
+      "placements": [
+        "#27 1v1 (média 1113.0) ⭐",
+        "#44 2v2 (média 1171.0) ⭐",
+        "#68 Jogos em Equipe (média 1146.8) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 648514,
+      "alias": "Halokoo",
+      "original_alias": "Halokoo",
+      "steam_id": "76561198372757032",
+      "placements": [
+        "#48 1v1 (média 945.5) ⭐",
+        "#59 2v2 (média 1098.5) ⭐",
+        "#62 Jogos em Equipe (média 1166.9) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 35952,
+      "alias": "Sauronzinho",
+      "original_alias": "Sauronzinho",
+      "steam_id": "76561198121484554",
+      "placements": [
+        "#84 1v1 (média 1156.0) ⭐",
+        "#163 2v2 (média 1118.0) ⭐",
+        "#33 Jogos em Equipe (média 1271.0) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 900358,
+      "alias": "Margheriti",
+      "original_alias": "Margheriti",
+      "steam_id": "76561198070545853",
+      "placements": [
+        "#15 1v1 (média 1217.0)",
+        "#13 2v2 (média 1326.5)",
+        "#48 Jogos em Equipe (média 1217.0) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 691,
+      "alias": "Vítor",
+      "original_alias": "Vítor",
+      "steam_id": "76561198001604015",
+      "placements": [
+        "#82 1v1 (média 1454.2) ⭐",
+        "#12 2v2 (média 1330.0)",
+        "#31 Jogos em Equipe (média 1272.0) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 944488,
+      "alias": "gbytes™",
+      "original_alias": "gbytes™",
+      "steam_id": "76561198063124280",
+      "placements": [
+        "#167 2v2 (média 1028.2) ⭐",
+        "#85 Jogos em Equipe (média 1103.8) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 21206,
+      "alias": "hjax",
+      "original_alias": "hjax",
+      "steam_id": "76561198061434984",
+      "placements": [
+        "#81 1v1 (média 1523.0) ⭐",
+        "#161 2v2 (média 1614.5) ⭐",
+        "#16 Jogos em Equipe (média 1369.0)"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1114404,
+      "alias": "Vikitor",
+      "original_alias": "Vikitor",
+      "steam_id": "76561198024118058",
+      "placements": [
+        "#16 1v1 (média 1217.0)",
+        "#26 2v2 (média 1243.0) ⭐",
+        "#17 Jogos em Equipe (média 1364.0)"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 366826,
+      "alias": "Lem22",
+      "original_alias": "Lem22",
+      "steam_id": "76561198014985380",
+      "placements": [
+        "#85 1v1 (média 1153.0) ⭐",
+        "#19 2v2 (média 1286.0)",
+        "#4 Jogos em Equipe (média 1563.0)"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1282592,
+      "alias": "SapoBoi_BR",
+      "original_alias": "SapoBoi_BR",
+      "steam_id": "76561198028644178",
+      "placements": [
+        "#33 1v1 (média 1076.0) ⭐",
+        "#71 2v2 (média 1028.5) ⭐",
+        "#93 Jogos em Equipe (média 1085.8) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 639157,
+      "alias": "Itaperuna",
+      "original_alias": "Itaperuna",
+      "steam_id": "76561197979883434",
+      "placements": [
+        "#2 1v1 (média 1500.0)",
+        "#1 2v2 (média 1580.7)",
+        "#28 Jogos em Equipe (média 1283.0) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 110078,
+      "alias": "Bineto",
+      "original_alias": "Bineto",
+      "steam_id": "76561198024839791",
+      "placements": [
+        "#23 1v1 (média 1145.0) ⭐",
+        "#51 2v2 (média 1123.0) ⭐",
+        "#395 Jogos em Equipe (média 1077.6) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1143262,
+      "alias": "Mazzaroppee",
+      "original_alias": "Mazzaroppee",
+      "steam_id": "76561198105073246",
+      "placements": [
+        "#45 1v1 (média 978.0) ⭐",
+        "#77 2v2 (média 1009.0) ⭐",
+        "#65 Jogos em Equipe (média 1148.0) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 55693,
+      "alias": "Alface aka BinhoBiceps",
+      "original_alias": "Alface aka BinhoBiceps",
+      "steam_id": "76561197996817129",
+      "placements": [
+        "#87 1v1 (média 1128.2) ⭐",
+        "#20 2v2 (média 1277.0)",
+        "#19 Jogos em Equipe (média 1335.2)"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 337051,
+      "alias": "Maiti",
+      "original_alias": "Maiti",
+      "steam_id": "76561197981615184",
+      "placements": [
+        "#104 1v1 (média 948.0) ⭐",
+        "#34 2v2 (média 1212.0) ⭐",
+        "#79 Jogos em Equipe (média 1116.8) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1022333,
+      "alias": "gaules",
+      "original_alias": "gaules",
+      "steam_id": "76561198264285149",
+      "placements": [
+        "#103 1v1 (média 950.0) ⭐",
+        "#39 2v2 (média 1183.5) ⭐",
+        "#63 Jogos em Equipe (média 1165.8) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 32922,
+      "alias": "Showtaro",
+      "original_alias": "Showtaro",
+      "steam_id": "76561197986271242",
+      "placements": [
+        "#90 1v1 (média 1070.0) ⭐",
+        "#16 2v2 (média 1311.0)",
+        "#26 Jogos em Equipe (média 1286.8) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 153969,
+      "alias": "Cunha",
+      "original_alias": "Cunha",
+      "steam_id": "76561198005412401",
+      "placements": [
+        "#91 1v1 (média 1049.0) ⭐",
+        "#33 2v2 (média 1214.0) ⭐",
+        "#18 Jogos em Equipe (média 1350.5)"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 557890,
+      "alias": "gabe44arg (Smurf: Gabe)",
+      "original_alias": "gabe44arg (Smurf: Gabe)",
+      "steam_id": "76561199538846112",
+      "placements": [
+        "⭐ Monitorado BR"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 26910,
+      "alias": "nigo",
+      "original_alias": "nigo",
+      "steam_id": "76561197963741792",
+      "placements": [
+        "#88 1v1 (média 1090.8) ⭐",
+        "#46 2v2 (média 1161.5) ⭐",
+        "#29 Jogos em Equipe (média 1279.0) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 6557,
+      "alias": "Dragoness",
+      "original_alias": "Dragoness",
+      "steam_id": "76561198135142137",
+      "placements": [
+        "#89 1v1 (média 1076.0) ⭐",
+        "#27 2v2 (média 1237.0) ⭐",
+        "#22 Jogos em Equipe (média 1305.0) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1226910,
+      "alias": "Lupus Alba",
+      "original_alias": "Lupus Alba",
+      "steam_id": "76561198140782132",
+      "placements": [
+        "#102 1v1 (média 951.5) ⭐",
+        "#96 2v2 (média 945.0) ⭐",
+        "#81 Jogos em Equipe (média 1113.6) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1005730,
+      "alias": "arc",
+      "original_alias": "arc",
+      "steam_id": "76561199791811246",
+      "placements": [
+        "#86 1v1 (média 1137.0) ⭐",
+        "#4 2v2 (média 1497.0)",
+        "#7 Jogos em Equipe (média 1497.0)"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 31145,
+      "alias": "vonMises",
+      "original_alias": "vonMises",
+      "steam_id": "76561197985268629",
+      "placements": [
+        "#19 1v1 (média 1187.5)",
+        "#7 2v2 (média 1431.7)",
+        "#11 Jogos em Equipe (média 1431.5)"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 58737,
+      "alias": "INFIEL",
+      "original_alias": "INFIEL",
+      "steam_id": "76561197993922195",
+      "placements": [
+        "#99 1v1 (média 959.0) ⭐",
+        "#169 2v2 (média 1012.7) ⭐",
+        "#400 Jogos em Equipe (média 1017.7) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 431802,
+      "alias": "Conflict.BR",
+      "original_alias": "Conflict.BR",
+      "steam_id": "76561198000099422",
+      "placements": [
+        "#92 1v1 (média 1046.5) ⭐",
+        "#171 2v2 (média 966.5) ⭐",
+        "#397 Jogos em Equipe (média 1065.2) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 59864,
+      "alias": "Lion Heart",
+      "original_alias": "Lion Heart",
+      "steam_id": "76561198123446420",
+      "placements": [
+        "#94 1v1 (média 1006.5) ⭐",
+        "#82 2v2 (média 999.0) ⭐",
+        "#60 Jogos em Equipe (média 1174.0) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 84821,
+      "alias": "TJBR",
+      "original_alias": "TJBR",
+      "steam_id": "76561198076576055",
+      "placements": [
+        "#106 1v1 (média 866.0) ⭐",
+        "#173 2v2 (média 952.0) ⭐",
+        "#401 Jogos em Equipe (média 1002.3) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 99722,
+      "alias": "MonteiroBR",
+      "original_alias": "MonteiroBR",
+      "steam_id": "76561198021071716",
+      "placements": [
+        "#175 2v2 (média 905.0) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 31061,
+      "alias": "ACB",
+      "original_alias": "ACB",
+      "steam_id": "76561198009056438",
+      "placements": [
+        "#174 2v2 (média 933.8) ⭐",
+        "#402 Jogos em Equipe (média 999.4) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 737235,
+      "alias": "meuqsaco",
+      "original_alias": "meuqsaco",
+      "steam_id": "76561198026394732",
+      "placements": [
+        "#168 2v2 (média 1014.7) ⭐",
+        "#399 Jogos em Equipe (média 1036.1) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1097608,
+      "alias": "Winter Animal",
+      "original_alias": "Winter Animal",
+      "steam_id": "76561199498421192",
+      "placements": [
+        "#107 1v1 (média 811.3) ⭐",
+        "#153 2v2 (média 614.0) ⭐",
+        "#359 Jogos em Equipe (média 658.0) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 975688,
+      "alias": "Kefbr",
+      "original_alias": "Kefbr",
+      "steam_id": "76561197994245218",
+      "placements": [
+        "#95 1v1 (média 1000.5) ⭐",
+        "#172 2v2 (média 958.0) ⭐",
+        "#398 Jogos em Equipe (média 1038.9) ⭐"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1423426,
+      "alias": "geladeira velha (Smurf: arc)",
+      "original_alias": "geladeira velha (Smurf: arc)",
+      "steam_id": "76561199482388323",
+      "placements": [
+        "⭐ Monitorado BR"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1333418,
+      "alias": "Charles Bronson (Smurf: Chacineiro)",
+      "original_alias": "Charles Bronson (Smurf: Chacineiro)",
+      "steam_id": "76561198698969876",
+      "placements": [
+        "⭐ Monitorado BR"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1390350,
+      "alias": "TearsInTheRain (Smurf: Chacineiro)",
+      "original_alias": "TearsInTheRain (Smurf: Chacineiro)",
+      "steam_id": "76561198089278659",
+      "placements": [
+        "⭐ Monitorado BR"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1119784,
+      "alias": "Tracker",
+      "original_alias": "Tracker",
+      "steam_id": "76561198000067932",
+      "placements": [
+        "⭐ Monitorado BR"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1487738,
+      "alias": "Državljan H (Smurf: arc)",
+      "original_alias": "Državljan H (Smurf: arc)",
+      "steam_id": "76561198602236177",
+      "placements": [
+        "⭐ Monitorado BR"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1482961,
+      "alias": "Vog (Smurf: arc)",
+      "original_alias": "Vog (Smurf: arc)",
+      "steam_id": "76561199886227102",
+      "placements": [
+        "⭐ Monitorado BR"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 917917,
+      "alias": "arc (Smurf: arc)",
+      "original_alias": "arc (Smurf: arc)",
+      "steam_id": "76561198287157768",
+      "placements": [
+        "⭐ Monitorado BR"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 1160699,
+      "alias": "Bubebolos (Smurf: arc)",
+      "original_alias": "Bubebolos (Smurf: arc)",
+      "steam_id": "76561199814547622",
+      "placements": [
+        "⭐ Monitorado BR"
+      ],
+      "is_custom": true
+    },
+    {
+      "profile_id": 918241,
+      "alias": "Faint (Smurf: arc)",
+      "original_alias": "Faint (Smurf: arc)",
+      "steam_id": "76561199794093952",
+      "placements": [
+        "⭐ Monitorado BR"
+      ],
+      "is_custom": true
+    }
+  ],
+  "auto_follow_top_br": true,
+  "top_n_per_mode": 20,
+  "leaderboard_refresh_minutes": 15,
+  "remove_if_drops_out_of_top": false,
+  "custom_players": [
+    {
+      "profile_id": 79327,
+      "steam_id": "76561197963172584",
+      "original_alias": "Chacineiro",
+      "alias": "Chacineiro",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 991764,
+      "steam_id": "76561198115923932",
+      "original_alias": "SaNgar [BR]",
+      "alias": "SaNgar [BR]",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 1088455,
+      "steam_id": "76561198108568598",
+      "original_alias": "luiz_fmh",
+      "alias": "luiz_fmh",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 735940,
+      "steam_id": "76561198034510845",
+      "original_alias": "Jimmy Duelista",
+      "alias": "Jimmy Duelista",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 559962,
+      "steam_id": "76561198062871244",
+      "original_alias": "Gabe",
+      "alias": "Gabe",
+      "is_core_roster": true,
+      "known_aliases": [
+        "É o Gabe",
+        "Gabe"
+      ]
+    },
+    {
+      "profile_id": 648514,
+      "steam_id": "76561198372757032",
+      "original_alias": "Halokoo",
+      "alias": "Halokoo",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 35952,
+      "steam_id": "76561198121484554",
+      "original_alias": "Sauronzinho",
+      "alias": "Sauronzinho",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 900358,
+      "steam_id": "76561198070545853",
+      "original_alias": "Margheriti",
+      "alias": "Margheriti",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 691,
+      "steam_id": "76561198001604015",
+      "original_alias": "Vítor",
+      "alias": "Vítor",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 944488,
+      "steam_id": "76561198063124280",
+      "original_alias": "gbytes™",
+      "alias": "gbytes™",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 21206,
+      "steam_id": "76561198061434984",
+      "original_alias": "hjax",
+      "alias": "hjax",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 1114404,
+      "steam_id": "76561198024118058",
+      "original_alias": "Vikitor",
+      "alias": "Vikitor",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 366826,
+      "steam_id": "76561198014985380",
+      "original_alias": "Lem22",
+      "alias": "Lem22",
+      "country": "us",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 1282592,
+      "steam_id": "76561198028644178",
+      "original_alias": "SapoBoi_BR",
+      "alias": "SapoBoi_BR",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 639157,
+      "steam_id": "76561197979883434",
+      "original_alias": "Itaperuna",
+      "alias": "Itaperuna",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 110078,
+      "steam_id": "76561198024839791",
+      "original_alias": "Bineto",
+      "alias": "Bineto",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 1143262,
+      "steam_id": "76561198105073246",
+      "original_alias": "Mazzaroppee",
+      "alias": "Mazzaroppee",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 55693,
+      "steam_id": "76561197996817129",
+      "original_alias": "Alface aka BinhoBiceps",
+      "alias": "Alface aka BinhoBiceps",
+      "is_core_roster": true,
+      "known_aliases": [
+        "BinhoBiceps",
+        "Alface",
+        "Alface aka BinhoBiceps"
+      ]
+    },
+    {
+      "profile_id": 337051,
+      "steam_id": "76561197981615184",
+      "original_alias": "Maiti",
+      "alias": "Maiti",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 1022333,
+      "steam_id": "76561198264285149",
+      "original_alias": "gaules",
+      "alias": "gaules",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 32922,
+      "steam_id": "76561197986271242",
+      "original_alias": "Showtaro",
+      "alias": "Showtaro",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 153969,
+      "steam_id": "76561198005412401",
+      "original_alias": "Cunha",
+      "alias": "Cunha",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 557890,
+      "steam_id": "76561199538846112",
+      "original_alias": "gabe44arg (Smurf: Gabe)",
+      "alias": "gabe44arg (Smurf: Gabe)",
+      "is_core_roster": true,
+      "known_aliases": [
+        "gabe44arg",
+        "gabe444arg",
+        "gabe44arg (Gabe)",
+        "gabe44arg (Smurf: Gabe)"
+      ],
+      "smurf_of": "Gabe"
+    },
+    {
+      "profile_id": 26910,
+      "steam_id": "76561197963741792",
+      "original_alias": "nigo",
+      "alias": "nigo",
+      "is_core_roster": true,
+      "pin_alias": true,
+      "known_aliases": [
+        "nigo",
+        "nigo_BR",
+        "nigo_BR ᵀᴹ"
+      ]
+    },
+    {
+      "profile_id": 6557,
+      "steam_id": "76561198135142137",
+      "original_alias": "Dragoness",
+      "alias": "Dragoness",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 1226910,
+      "steam_id": "76561198140782132",
+      "original_alias": "Lupus Alba",
+      "alias": "Lupus Alba",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 1005730,
+      "steam_id": "76561199791811246",
+      "original_alias": "arc",
+      "alias": "arc",
+      "is_core_roster": true,
+      "pin_alias": true
+    },
+    {
+      "profile_id": 31145,
+      "steam_id": "76561197985268629",
+      "original_alias": "vonMises",
+      "alias": "vonMises",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 58737,
+      "steam_id": "76561197993922195",
+      "original_alias": "INFIEL",
+      "alias": "INFIEL",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 431802,
+      "steam_id": "76561198000099422",
+      "original_alias": "Conflict.BR",
+      "alias": "Conflict.BR",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 59864,
+      "steam_id": "76561198123446420",
+      "original_alias": "Lion Heart",
+      "alias": "Lion Heart",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 84821,
+      "steam_id": "76561198076576055",
+      "original_alias": "TJBR",
+      "alias": "TJBR",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 99722,
+      "steam_id": "76561198021071716",
+      "original_alias": "MonteiroBR",
+      "alias": "MonteiroBR",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 31061,
+      "steam_id": "76561198009056438",
+      "original_alias": "ACB",
+      "alias": "ACB",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 737235,
+      "steam_id": "76561198026394732",
+      "original_alias": "meuqsaco",
+      "alias": "meuqsaco",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 1097608,
+      "steam_id": "76561199498421192",
+      "original_alias": "Winter Animal",
+      "alias": "Winter Animal",
+      "is_core_roster": true,
+      "known_aliases": [
+        "Superior Culture",
+        "Winter Animal"
+      ]
+    },
+    {
+      "profile_id": 975688,
+      "steam_id": "76561197994245218",
+      "original_alias": "Kefbr",
+      "alias": "Kefbr",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 1423426,
+      "steam_id": "76561199482388323",
+      "original_alias": "geladeira velha (Smurf: arc)",
+      "alias": "geladeira velha (Smurf: arc)",
+      "smurf_of": "arc",
+      "is_core_roster": true,
+      "known_aliases": [
+        "geladeira velha",
+        "dibas",
+        "uncle hans",
+        "geladeira velha (arc)",
+        "geladeira velha (Smurf: arc)"
+      ]
+    },
+    {
+      "profile_id": 1333418,
+      "steam_id": "76561198698969876",
+      "original_alias": "Charles Bronson (Smurf: Chacineiro)",
+      "alias": "Charles Bronson (Smurf: Chacineiro)",
+      "smurf_of": "Chacineiro",
+      "is_core_roster": true,
+      "known_aliases": [
+        "Charles Bronson",
+        "Lord Charles Bronson",
+        "Charles Broson",
+        "TacticalForceConcentration",
+        "Charles Bronson (Chacineiro)",
+        "Charles Bronson (Smurf: Chacineiro)"
+      ]
+    },
+    {
+      "profile_id": 1390350,
+      "steam_id": "76561198089278659",
+      "original_alias": "TearsInTheRain (Smurf: Chacineiro)",
+      "alias": "TearsInTheRain (Smurf: Chacineiro)",
+      "smurf_of": "Chacineiro",
+      "is_core_roster": true,
+      "known_aliases": [
+        "TearsInTheRain",
+        "TearsInTheRain (Chacineiro)",
+        "TearsInTheRain (Smurf: Chacineiro)"
+      ]
+    },
+    {
+      "profile_id": 1119784,
+      "steam_id": "76561198000067932",
+      "original_alias": "Tracker",
+      "alias": "Tracker",
+      "is_core_roster": true
+    },
+    {
+      "profile_id": 1487738,
+      "steam_id": "76561198602236177",
+      "original_alias": "Državljan H (Smurf: arc)",
+      "alias": "Državljan H (Smurf: arc)",
+      "smurf_of": "arc",
+      "is_core_roster": true,
+      "known_aliases": [
+        "Državljan H",
+        "Državljan H (arc)",
+        "Državljan H (Smurf: arc)"
+      ]
+    },
+    {
+      "profile_id": 1482961,
+      "steam_id": "76561199886227102",
+      "original_alias": "Vog (Smurf: arc)",
+      "alias": "Vog (Smurf: arc)",
+      "smurf_of": "arc",
+      "is_core_roster": true,
+      "known_aliases": [
+        "Vog",
+        "Vog (arc)",
+        "Vog (Smurf: arc)"
+      ]
+    },
+    {
+      "profile_id": 917917,
+      "steam_id": "76561198287157768",
+      "original_alias": "arc (Smurf: arc)",
+      "alias": "arc (Smurf: arc)",
+      "is_core_roster": true,
+      "smurf_of": "arc",
+      "known_aliases": [
+        "arc",
+        "arcxeno",
+        "Saffa",
+        "Dingo",
+        "zuza",
+        "arc (arc)",
+        "arc (Smurf: arc)"
+      ]
+    },
+    {
+      "profile_id": 1160699,
+      "steam_id": "76561199814547622",
+      "original_alias": "Bubebolos (Smurf: arc)",
+      "alias": "Bubebolos (Smurf: arc)",
+      "is_core_roster": true,
+      "smurf_of": "arc",
+      "known_aliases": [
+        "Bubebolos",
+        "Beeble",
+        "Dingo",
+        "Nardes",
+        "Bubebolos (arc)",
+        "Bubebolos (Smurf: arc)"
+      ]
+    },
+    {
+      "profile_id": 918241,
+      "steam_id": "76561199794093952",
+      "original_alias": "Faint (Smurf: arc)",
+      "alias": "Faint (Smurf: arc)",
+      "is_core_roster": true,
+      "smurf_of": "arc",
+      "known_aliases": [
+        "Faint",
+        "Saffa",
+        "Faint (arc)",
+        "Faint (Smurf: arc)"
+      ]
+    }
+  ],
+  "monitor_only_custom_matches": true
+}

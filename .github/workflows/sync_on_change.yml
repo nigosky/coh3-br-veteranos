@@ -1,0 +1,83 @@
+name: Sync Imediato — Propagar Mudanças nos 3 Webhooks e Portal
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "coh3.py"
+      - "shared/**"
+      - "radar/**.py"
+      - "tracker/**.py"
+      - "tracker/config.json"
+      - "ranking/**.py"
+      - "ranking/config.json"
+      - "scheduler/**.py"
+
+permissions: {}
+
+concurrency:
+  group: coh3-br-sync-on-change
+  cancel-in-progress: false
+
+jobs:
+  detect-and-dispatch:
+    if: github.ref == 'refs/heads/main' && !contains(github.event.head_commit.message, '[skip ci]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - name: Checkout seguro (SHA imutavel)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 2
+
+      - name: Auditoria anti-vazamento e validacao do roster
+        run: |
+          set -euo pipefail
+          python3 coh3.py security-audit
+          python3 coh3.py roster validate
+
+      - name: Detectar modulos afetados e disparar webhooks imediatamente
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          CHANGED="$(git diff --name-only HEAD~1 HEAD 2>/dev/null || echo 'shared/')"
+          echo "Arquivos alterados:"
+          echo "${CHANGED}"
+
+          SYNC_RADAR=false
+          SYNC_TRACKER=false
+          SYNC_RANKING=false
+
+          if echo "${CHANGED}" | grep -Eq '^(shared/|coh3\.py)'; then
+            SYNC_RADAR=true
+            SYNC_TRACKER=true
+            SYNC_RANKING=true
+          else
+            echo "${CHANGED}" | grep -Eq '^radar/' && SYNC_RADAR=true || true
+            echo "${CHANGED}" | grep -Eq '^tracker/' && SYNC_TRACKER=true || true
+            echo "${CHANGED}" | grep -Eq '^ranking/' && SYNC_RANKING=true || true
+          fi
+
+          echo "Disparos imediatos -> Radar=${SYNC_RADAR} | Tracker=${SYNC_TRACKER} | Ranking=${SYNC_RANKING}"
+
+          if [ "${SYNC_RADAR}" = "true" ]; then
+            gh workflow run radar_sync.yml --repo "${GITHUB_REPOSITORY}" --ref main -f force_sync=true -f auto_relay=true
+          fi
+          if [ "${SYNC_TRACKER}" = "true" ]; then
+            gh workflow run tracker_monitor.yml --repo "${GITHUB_REPOSITORY}" --ref main
+          fi
+          if [ "${SYNC_RANKING}" = "true" ]; then
+            gh workflow run ranking_suite.yml --repo "${GITHUB_REPOSITORY}" --ref main -f job=ranking -f force_update=true
+          fi
+
+      - name: Sincronizar portal_data (discordveteranos.com.br)
+        uses: ./.github/actions/safe-commit-push
+        with:
+          paths: "portal_data/"
+          commit_message: "chore(portal): sincronizar dados publicos apos mudanca [skip ci]"
+          sync_portal: "true"

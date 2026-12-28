@@ -1,0 +1,77 @@
+name: Tracker — Monitor de Partidas CoH3 BR (Webhook 2)
+
+on:
+  schedule:
+    # Fallback de seguranca a cada 30 min (o disparo principal em tempo real vem do radar_sync.yml)
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      force_weekly_summary:
+        description: "Publicar Card de Resumo Semanal dos Veteranos BR agora?"
+        required: false
+        default: false
+        type: boolean
+      reset_discord_channel:
+        description: "Limpar mensagens antigas do bot no canal Discord e recomecar?"
+        required: false
+        default: false
+        type: boolean
+      send_initial_test:
+        description: "Enviar/atualizar Painel Fixado + 1 Card de exemplo?"
+        required: false
+        default: false
+        type: boolean
+
+permissions: {}
+
+concurrency:
+  group: coh3-br-tracker-monitor
+  cancel-in-progress: false
+
+jobs:
+  sync-matches:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout seguro (SHA imutavel)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Preparar Pillow e fontes GPG
+        uses: ./.github/actions/setup-render-env
+
+      - name: Executar ciclo do Tracker (Webhook 2)
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          STEAM_WEB_API_KEY: ${{ secrets.STEAM_WEB_API_KEY }}
+          IN_WEEKLY: ${{ inputs.force_weekly_summary || false }}
+          IN_RESET: ${{ inputs.reset_discord_channel || false }}
+          IN_TEST: ${{ inputs.send_initial_test || false }}
+        run: |
+          set -euo pipefail
+          if [ -z "${DISCORD_WEBHOOK_URL:-}" ]; then
+            echo "::notice::Configure o secret DISCORD_WEBHOOK_URL em Settings -> Secrets -> Actions."
+            exit 0
+          fi
+
+          ARGS=(--once --verify-discord)
+          [ "${IN_WEEKLY}" = "true" ] && ARGS+=(--force-weekly-summary)
+          [ "${IN_RESET}" = "true" ] && ARGS+=(--reset-discord-channel)
+          python3 coh3.py tracker "${ARGS[@]}"
+
+          if [ "${IN_TEST}" = "true" ]; then
+            PYTHONPATH="$(pwd)" python3 tracker/manage.py test-discord
+          fi
+
+      - name: Persistir estado do Tracker com auditoria de seguranca
+        uses: ./.github/actions/safe-commit-push
+        with:
+          paths: "tracker/coh3_br_matches.db tracker/config.json"
+          commit_message: "chore(tracker): atualizar catalogo de partidas CoH3 BR [skip ci]"
+          sync_portal: "false"

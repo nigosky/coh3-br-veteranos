@@ -1,0 +1,74 @@
+name: "Commit e Push Seguro com Auditoria Anti-Vazamento e Portal Sync"
+description: "Executa security-audit, atualiza portal_data/ (discordveteranos.com.br) e persiste arquivos de estado com rebase seguro."
+
+inputs:
+  paths:
+    description: "Lista de caminhos separados por espaco para git add"
+    required: true
+  commit_message:
+    description: "Mensagem do commit"
+    required: true
+  sync_portal:
+    description: "Sincronizar portal_data/ antes do commit?"
+    required: false
+    default: "true"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Auditar seguranca, sincronizar portal e persistir estado
+      shell: bash
+      env:
+        PYTHONDONTWRITEBYTECODE: "1"
+        ADD_PATHS: ${{ inputs.paths }}
+        COMMIT_MSG: ${{ inputs.commit_message }}
+        DO_PORTAL: ${{ inputs.sync_portal }}
+      run: |
+        set -euo pipefail
+
+        if [ "${DO_PORTAL}" = "true" ]; then
+          python3 coh3.py sync-portal
+        fi
+
+        python3 coh3.py security-audit
+
+        git config user.name "github-actions[bot]"
+        git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+        for p in ${ADD_PATHS}; do
+          if [ -e "${p}" ] && [ ! -L "${p}" ]; then
+            git add -- "${p}"
+          fi
+        done
+        if [ "${DO_PORTAL}" = "true" ] && [ -d "portal_data" ]; then
+          git add -- portal_data/
+        fi
+
+        if git diff --cached --name-only | grep -Ei "(^\.env|\.secret$|escritorio-literario|folio-upload)" >/dev/null 2>&1; then
+          echo "::error::Bloqueio critico de seguranca: arquivo sensivel ou privado no stage!"
+          git reset --quiet
+          exit 1
+        fi
+
+        if git diff --cached --quiet; then
+          echo "Nenhuma alteracao de estado pendente."
+          exit 0
+        fi
+
+        git commit -m "${COMMIT_MSG}"
+
+        PUSHED=0
+        for attempt in 1 2 3; do
+          if git push origin HEAD:main; then
+            echo "Estado persistido em main (tentativa ${attempt}/3)."
+            PUSHED=1
+            break
+          fi
+          git pull --rebase -X theirs origin main || { git rebase --abort || true; }
+          sleep $((attempt * 2))
+        done
+
+        if [ "${PUSHED}" -ne 1 ]; then
+          echo "::error::Falha ao enviar estado para origin/main apos 3 tentativas."
+          exit 1
+        fi

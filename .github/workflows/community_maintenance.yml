@@ -1,0 +1,88 @@
+name: Manutenção da Comunidade BR (Discovery + Verificador VPN)
+
+on:
+  schedule:
+    # Descoberta diaria da comunidade BR (06:15 UTC = 03:15 BRT)
+    - cron: "15 6 * * *"
+    # Verificacao de contas suspeitas VPN (07:15 UTC = 04:15 BRT)
+    - cron: "15 7 * * *"
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "Qual tarefa executar?"
+        required: true
+        default: "both"
+        type: choice
+        options:
+          - both
+          - discovery
+          - verify_foreign
+
+permissions: {}
+
+concurrency:
+  group: coh3-br-community-maintenance
+  cancel-in-progress: false
+
+jobs:
+  community-maintenance:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - name: Checkout seguro (SHA imutavel)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Executar Discovery e/ou Verificador de contas VPN
+        id: maint
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+          STEAM_WEB_API_KEY: ${{ secrets.STEAM_WEB_API_KEY }}
+          EVENT_NAME: ${{ github.event_name }}
+          CRON_EXPR: ${{ github.event.schedule }}
+          IN_TASK: ${{ inputs.task || 'both' }}
+        run: |
+          set -euo pipefail
+          TASK="${IN_TASK}"
+          if [ "${EVENT_NAME}" = "schedule" ]; then
+            if [ "${CRON_EXPR}" = "15 6 * * *" ]; then TASK="discovery"; else TASK="verify_foreign"; fi
+          fi
+
+          BEFORE_HASH="$(sha256sum shared/suspected_foreign_br.json | awk '{print $1}')"
+
+          if [ "${TASK}" = "discovery" ] || [ "${TASK}" = "both" ]; then
+            python3 coh3.py discovery
+          fi
+          if [ "${TASK}" = "verify_foreign" ] || [ "${TASK}" = "both" ]; then
+            python3 coh3.py verify-foreign
+          fi
+
+          AFTER_HASH="$(sha256sum shared/suspected_foreign_br.json | awk '{print $1}')"
+          if [ "${BEFORE_HASH}" != "${AFTER_HASH}" ]; then
+            echo "foreign_changed=true" >> "${GITHUB_OUTPUT}"
+          else
+            echo "foreign_changed=false" >> "${GITHUB_OUTPUT}"
+          fi
+
+      - name: Persistir base da comunidade e portal_data
+        uses: ./.github/actions/safe-commit-push
+        with:
+          paths: "radar/br_community.json radar/alias_history.json shared/suspected_foreign_br.json"
+          commit_message: "chore(community): atualizar descoberta BR e verificacao VPN [skip ci]"
+          sync_portal: "true"
+
+      - name: Propagar mudanca de contas VPN imediatamente para os 3 webhooks
+        if: steps.maint.outputs.foreign_changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh workflow run radar_sync.yml --repo "${GITHUB_REPOSITORY}" --ref main -f force_sync=true -f auto_relay=true
+          gh workflow run tracker_monitor.yml --repo "${GITHUB_REPOSITORY}" --ref main
+          gh workflow run ranking_suite.yml --repo "${GITHUB_REPOSITORY}" --ref main -f job=ranking -f force_update=true

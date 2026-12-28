@@ -1,0 +1,172 @@
+name: Painel Único de Comandos — CoH3 Brasil Veteranos
+
+on:
+  workflow_dispatch:
+    inputs:
+      comando:
+        description: "Comando unificado (afeta o módulo escolhido ou todos os 3 webhooks)"
+        required: true
+        type: choice
+        options:
+          - sync-all-webhooks
+          - radar-force-sync
+          - tracker-run-now
+          - tracker-weekly-summary
+          - tracker-reset-channel
+          - ranking-force-update
+          - ranking-recreate-message
+          - boletim-diario-now
+          - battlegroups-now
+          - roster-add-veterano
+          - roster-remove-veterano
+          - roster-set-country
+          - roster-add-other-br
+          - roster-remove-other-br
+          - roster-validate
+          - discovery-now
+          - verify-foreign-now
+          - sync-portal-now
+      target:
+        description: "Alvo (SteamID64, profile_id ou link coh3stats — apenas para comandos roster-*)"
+        required: false
+        default: ""
+        type: string
+      alias:
+        description: "Apelido preferencial opcional (roster-add-*)"
+        required: false
+        default: ""
+        type: string
+      country:
+        description: "Bandeira ISO-2 opcional (ex.: br, us, pt — obrigatório para roster-set-country)"
+        required: false
+        default: ""
+        type: string
+      exclude_from_ranking:
+        description: "Excluir do Ranking Unificado? (somente roster-add-veterano)"
+        required: false
+        default: false
+        type: boolean
+
+permissions: {}
+
+jobs:
+  executar-comando:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - name: Checkout seguro (SHA imutavel)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Executar comando selecionado
+        id: exec
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CMD: ${{ inputs.comando }}
+          IN_TARGET: ${{ inputs.target }}
+          IN_ALIAS: ${{ inputs.alias }}
+          IN_COUNTRY: ${{ inputs.country }}
+          IN_EXCLUDE: ${{ inputs.exclude_from_ranking }}
+        run: |
+          set -euo pipefail
+          ROSTER_CHANGED=false
+
+          case "${CMD}" in
+            sync-all-webhooks)
+              gh workflow run radar_sync.yml --repo "${GITHUB_REPOSITORY}" --ref main -f force_sync=true -f auto_relay=true
+              gh workflow run tracker_monitor.yml --repo "${GITHUB_REPOSITORY}" --ref main
+              gh workflow run ranking_suite.yml --repo "${GITHUB_REPOSITORY}" --ref main -f job=ranking -f force_update=true
+              ;;
+            radar-force-sync)
+              gh workflow run radar_sync.yml --repo "${GITHUB_REPOSITORY}" --ref main -f force_sync=true -f auto_relay=true
+              ;;
+            tracker-run-now)
+              gh workflow run tracker_monitor.yml --repo "${GITHUB_REPOSITORY}" --ref main
+              ;;
+            tracker-weekly-summary)
+              gh workflow run tracker_monitor.yml --repo "${GITHUB_REPOSITORY}" --ref main -f force_weekly_summary=true
+              ;;
+            tracker-reset-channel)
+              gh workflow run tracker_monitor.yml --repo "${GITHUB_REPOSITORY}" --ref main -f reset_discord_channel=true
+              ;;
+            ranking-force-update)
+              gh workflow run ranking_suite.yml --repo "${GITHUB_REPOSITORY}" --ref main -f job=ranking -f force_update=true
+              ;;
+            ranking-recreate-message)
+              gh workflow run ranking_suite.yml --repo "${GITHUB_REPOSITORY}" --ref main -f job=ranking -f force_update=true -f recreate_message=true
+              ;;
+            boletim-diario-now)
+              gh workflow run ranking_suite.yml --repo "${GITHUB_REPOSITORY}" --ref main -f job=boletim -f force_update=true
+              ;;
+            battlegroups-now)
+              gh workflow run ranking_suite.yml --repo "${GITHUB_REPOSITORY}" --ref main -f job=battlegroups -f force_update=true
+              ;;
+            discovery-now)
+              gh workflow run community_maintenance.yml --repo "${GITHUB_REPOSITORY}" --ref main -f task=discovery
+              ;;
+            verify-foreign-now)
+              gh workflow run community_maintenance.yml --repo "${GITHUB_REPOSITORY}" --ref main -f task=verify_foreign
+              ;;
+            sync-portal-now)
+              python3 coh3.py sync-portal
+              ROSTER_CHANGED=true
+              ;;
+            roster-validate)
+              python3 coh3.py roster validate
+              ;;
+            roster-add-veterano)
+              ARGS=(add-veterano)
+              [ -n "${IN_ALIAS}" ] && ARGS+=(--alias "${IN_ALIAS}")
+              [ -n "${IN_COUNTRY}" ] && ARGS+=(--country "${IN_COUNTRY}")
+              [ "${IN_EXCLUDE}" = "true" ] && ARGS+=(--exclude-from-ranking)
+              ARGS+=(-- "${IN_TARGET}")
+              python3 coh3.py roster "${ARGS[@]}"
+              ROSTER_CHANGED=true
+              ;;
+            roster-remove-veterano)
+              python3 coh3.py roster remove-veterano -- "${IN_TARGET}"
+              ROSTER_CHANGED=true
+              ;;
+            roster-set-country)
+              python3 coh3.py roster set-country --country "${IN_COUNTRY}" -- "${IN_TARGET}"
+              ROSTER_CHANGED=true
+              ;;
+            roster-add-other-br)
+              ARGS=(add-other-br)
+              [ -n "${IN_ALIAS}" ] && ARGS+=(--alias "${IN_ALIAS}")
+              [ -n "${IN_COUNTRY}" ] && ARGS+=(--country "${IN_COUNTRY}")
+              ARGS+=(-- "${IN_TARGET}")
+              python3 coh3.py roster "${ARGS[@]}"
+              ROSTER_CHANGED=true
+              ;;
+            roster-remove-other-br)
+              python3 coh3.py roster remove-other-br -- "${IN_TARGET}"
+              ROSTER_CHANGED=true
+              ;;
+          esac
+
+          echo "roster_changed=${ROSTER_CHANGED}" >> "${GITHUB_OUTPUT}"
+
+      - name: Persistir base compartilhada e portal_data
+        if: steps.exec.outputs.roster_changed == 'true'
+        uses: ./.github/actions/safe-commit-push
+        with:
+          paths: "shared/players_roster.json portal_data/"
+          commit_message: "chore(roster): atualizar base unica via Painel de Comandos [skip ci]"
+          sync_portal: "true"
+
+      - name: Propagar alteracao do roster imediatamente nos 3 webhooks
+        if: steps.exec.outputs.roster_changed == 'true' && startsWith(inputs.comando, 'roster-') && inputs.comando != 'roster-validate'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh workflow run radar_sync.yml --repo "${GITHUB_REPOSITORY}" --ref main -f force_sync=true -f auto_relay=true
+          gh workflow run tracker_monitor.yml --repo "${GITHUB_REPOSITORY}" --ref main
+          gh workflow run ranking_suite.yml --repo "${GITHUB_REPOSITORY}" --ref main -f job=ranking -f force_update=true

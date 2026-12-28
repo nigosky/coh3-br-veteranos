@@ -1,0 +1,43 @@
+name: CI — Testes Unificados e Auditoria de Segurança
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "coh3.py"
+      - "shared/**"
+      - "radar/**.py"
+      - "tracker/**.py"
+      - "ranking/**.py"
+      - "scheduler/**.py"
+      - ".github/workflows/**"
+      - ".github/actions/**"
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  verify-all:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout seguro (SHA imutavel)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+
+      - name: Preparar Pillow e fontes GPG
+        uses: ./.github/actions/setup-render-env
+
+      - name: Auditoria de seguranca anti-vazamento
+        run: python3 coh3.py security-audit
+
+      - name: Validar base unica de jogadores (shared/players_roster.json)
+        run: python3 coh3.py roster validate
+
+      - name: Executar suite completa de testes (Radar + Tracker + Ranking + Scheduler)
+        run: python3 coh3.py test all

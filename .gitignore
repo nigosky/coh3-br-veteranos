@@ -1,0 +1,34 @@
+# Segredos e credenciais locais (NUNCA versionar)
+.env
+.env.*
+*.secret
+*.pem
+*.key
+*.p12
+
+# Projetos privados locais (garantia extra de isolamento)
+escritorio-literario/
+folio-upload/
+
+# Python / caches / temporários
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.tmp
+*.bak
+*.log
+preview/
+*.sqlite-journal
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

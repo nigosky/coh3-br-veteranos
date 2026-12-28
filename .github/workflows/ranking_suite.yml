@@ -1,0 +1,120 @@
+name: Ranking Suite — Unificado, Boletim, Battlegroups e Portal (Webhook 3)
+
+on:
+  schedule:
+    # Ranking Unificado + Times 2v2/3v3/4v4 (00:02 BRT = 03:02 UTC + backup 00:37 BRT)
+    - cron: "2,37 3 * * *"
+    # Boletim Diario dos Veteranos (08:03 BRT = 11:03 UTC)
+    - cron: "3 11 * * *"
+    # Campeoes por Battlegroup (Sabado 12:00 BRT = 15:00 UTC)
+    - cron: "0 15 * * 6"
+    # Rotinas diarias do portal (deltas, modos, retornos e health check as 04:15 UTC = 01:15 BRT)
+    - cron: "15 4 * * *"
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Qual rotina do Ranking executar?"
+        required: true
+        default: "ranking"
+        type: choice
+        options:
+          - ranking
+          - boletim
+          - battlegroups
+          - portal_routines
+          - all
+      force_update:
+        description: "Forcar atualizacao no Discord ignorando janela diaria?"
+        required: false
+        default: false
+        type: boolean
+      recreate_message:
+        description: "Recriar mensagem fixa do Ranking do zero?"
+        required: false
+        default: false
+        type: boolean
+
+permissions: {}
+
+concurrency:
+  group: coh3-br-ranking-suite
+  cancel-in-progress: false
+
+jobs:
+  run-ranking-suite:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout seguro (SHA imutavel)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Preparar Pillow e fontes GPG
+        uses: ./.github/actions/setup-render-env
+
+      - name: Executar rotina de Ranking / Boletim / Battlegroups / Portal
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+          DISCORD_RANKING_WEBHOOK_URL: ${{ secrets.DISCORD_RANKING_WEBHOOK_URL }}
+          DISCORD_DAILY_RECAP_WEBHOOK_URL: ${{ secrets.DISCORD_DAILY_RECAP_WEBHOOK_URL }}
+          DISCORD_BATTLEGROUPS_WEBHOOK_URL: ${{ secrets.DISCORD_BATTLEGROUPS_WEBHOOK_URL }}
+          STEAM_WEB_API_KEY: ${{ secrets.STEAM_WEB_API_KEY }}
+          EVENT_NAME: ${{ github.event_name }}
+          CRON_EXPR: ${{ github.event.schedule }}
+          IN_JOB: ${{ inputs.job || '' }}
+          IN_FORCE: ${{ inputs.force_update || false }}
+          IN_RECREATE: ${{ inputs.recreate_message || false }}
+        run: |
+          set -euo pipefail
+
+          TARGET="${IN_JOB}"
+          if [ "${EVENT_NAME}" = "schedule" ]; then
+            case "${CRON_EXPR}" in
+              "2,37 3 * * *") TARGET="ranking" ;;
+              "3 11 * * *")   TARGET="boletim" ;;
+              "0 15 * * 6")   TARGET="battlegroups" ;;
+              "15 4 * * *")   TARGET="portal_routines" ;;
+              *)              TARGET="ranking" ;;
+            esac
+          fi
+
+          echo "Executando Ranking Suite target=${TARGET}"
+
+          if [ "${TARGET}" = "ranking" ] || [ "${TARGET}" = "all" ]; then
+            ARGS=()
+            [ "${IN_FORCE}" = "true" ] && ARGS+=(--force)
+            [ "${IN_RECREATE}" = "true" ] && ARGS+=(--recreate-message)
+            python3 coh3.py ranking "${ARGS[@]}"
+          fi
+
+          if [ "${TARGET}" = "boletim" ] || [ "${TARGET}" = "all" ]; then
+            ARGS=()
+            [ "${IN_FORCE}" = "true" ] && ARGS+=(--force)
+            python3 coh3.py boletim "${ARGS[@]}"
+          fi
+
+          if [ "${TARGET}" = "battlegroups" ] || [ "${TARGET}" = "all" ]; then
+            ARGS=()
+            [ "${IN_FORCE}" = "true" ] && ARGS+=(--force)
+            python3 coh3.py battlegroups "${ARGS[@]}"
+          fi
+
+          if [ "${TARGET}" = "portal_routines" ] || [ "${TARGET}" = "all" ]; then
+            PYTHONPATH="$(pwd)" python3 ranking/daily_modes_sync.py || echo "::warning::daily_modes_sync falhou"
+            PYTHONPATH="$(pwd)" python3 ranking/community_deltas.py || echo "::warning::community_deltas falhou"
+            PYTHONPATH="$(pwd)" python3 ranking/comebacks.py || echo "::warning::comebacks falhou"
+            PYTHONPATH="$(pwd)" python3 ranking/vac_bans.py || echo "::warning::vac_bans falhou"
+            PYTHONPATH="$(pwd)" python3 ranking/health_check.py || echo "::warning::health_check alertou"
+          fi
+
+      - name: Persistir dados do Ranking e sincronizar portal_data (discordveteranos.com.br)
+        uses: ./.github/actions/safe-commit-push
+        with:
+          paths: "ranking/"
+          commit_message: "chore(ranking): atualizar rankings e base do portal [skip ci]"
+          sync_portal: "true"
