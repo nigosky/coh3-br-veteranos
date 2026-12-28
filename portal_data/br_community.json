@@ -377,16 +377,6 @@
       "steam_id": "76561198194585906",
       "total_matches": 85
     },
-    "1018227": {
-      "alias": "Silverbolt",
-      "br_source": "alias_history",
-      "last_match_date": 1746387944,
-      "last_seen_online_ts": 0,
-      "max_elo": 1051,
-      "profile_id": 1018227,
-      "steam_id": "76561197989663365",
-      "total_matches": 35
-    },
     "1018339": {
       "alias": "prevalx",
       "br_source": "alias_history",
@@ -1133,6 +1123,18 @@
       "profile_id": 1022598,
       "steam_id": "76561198333280111",
       "total_matches": 13
+    },
+    "1022634": {
+      "alias": "RockyBalboa",
+      "avatar_url": "https://avatars.steamstatic.com/9e8b98152f9384b7a94a7d75c735eddfdf2e486c_medium.jpg",
+      "br_source": "alias_history",
+      "last_match_date": 1797116501,
+      "last_seen_ingame_webapi_ts": 1798401973,
+      "last_seen_online_ts": 1798408744,
+      "max_elo": 1000,
+      "profile_id": 1022634,
+      "steam_id": "76561198063963890",
+      "total_matches": 237
     },
     "1022676": {
       "alias": "Vanros",
@@ -2330,6 +2332,7 @@
       "alias": "Saker",
       "avatar_url": "https://avatars.steamstatic.com/1168b48c8e78e66fcea6f2238a7d5ea8cae35825_medium.jpg",
       "br_source": "open_data_lb",
+      "current_alias": "Nemo",
       "last_match_date": 1796322821,
       "last_seen_online_ts": 1797616557,
       "max_elo": 1050,
@@ -2723,7 +2726,6 @@
     "1044207": {
       "alias": "s0mbra",
       "br_source": "steam_friends_br",
-      "current_alias": "@s0mbraev",
       "last_match_date": 1741404816,
       "last_seen_online_ts": 0,
       "max_elo": 1000,
@@ -4623,16 +4625,6 @@
       "steam_id": "76561198285524096",
       "total_matches": 1
     },
-    "1076221": {
-      "alias": "Lucielle (Smurf: Colossus)",
-      "br_source": "alias_history",
-      "last_match_date": 1775008337,
-      "last_seen_online_ts": 0,
-      "max_elo": 1669,
-      "profile_id": 1076221,
-      "steam_id": "76561198815935562",
-      "total_matches": 308
-    },
     "1076376": {
       "alias": "diabo",
       "br_source": "alias_history",
@@ -5801,7 +5793,6 @@
     "1095039": {
       "alias": "MIGRA",
       "br_source": "alias_history",
-      "current_alias": "Ohgeezgui",
       "last_match_date": 1786319367,
       "last_seen_online_ts": 0,
       "max_elo": 0,
@@ -5822,7 +5813,6 @@
     "1095139": {
       "alias": "Ar-Pharazôn",
       "br_source": "alias_history",
-      "current_alias": "Grand Autismo MMMDCCCLXXXVIII",
       "last_match_date": 1745535066,
       "last_seen_online_ts": 0,
       "max_elo": 0,
@@ -5982,16 +5972,6 @@
       "profile_id": 1101221,
       "steam_id": "76561198899070384",
       "total_matches": 11
-    },
-    "110123": {
-      "alias": "Iracnats",
-      "br_source": "alias_history",
-      "last_match_date": 1791759353,
-      "last_seen_online_ts": 0,
-      "max_elo": 1453,
-      "profile_id": 110123,
-      "steam_id": "76561198003329628",
-      "total_matches": 2746
     },
     "1101301": {
       "alias": "ELgeneral",
@@ -6236,16 +6216,6 @@
       "profile_id": 1105205,
       "steam_id": "76561198450062065",
       "total_matches": 2
-    },
-    "1105416": {
-      "alias": "Yzer",
-      "br_source": "alias_history",
-      "last_match_date": 1746573036,
-      "last_seen_online_ts": 0,
-      "max_elo": 1027,
-      "profile_id": 1105416,
-      "steam_id": "76561198055935466",
-      "total_matches": 77
     },
     "1105745": {
       "alias": "Tricktor",
@@ -6893,16 +6863,6 @@
       "profile_id": 1117773,
       "steam_id": "76561198011206304",
       "total_matches": 38
-    },
-    "11180": {
-      "alias": "Brujoga",
-      "br_source": "alias_history",
-      "last_match_date": 1796527313,
-      "last_seen_online_ts": 0,
-      "max_elo": 1400,
-      "profile_id": 11180,
-      "steam_id": "76561197982280686",
-      "total_matches": 353
     },
     "1118133": {
       "alias": "Admiral Burbeh",
@@ -7734,6 +7694,18 @@
       "profile_id": 1136257,
       "steam_id": "76561197991628986",
       "total_matches": 1
+    },
+    "1136396": {
+      "alias": "LFSK8",
+      "avatar_url": "https://avatars.steamstatic.com/2dfa0d79e820b4e23d15d2464fd736c25900b804_medium.jpg",
+      "br_source": "open_data_lb",
+      "last_match_date": 1797104338,
+      "last_seen_ingame_webapi_ts": 1797117914,
+      "last_seen_online_ts": 1797758319,
+      "max_elo": 913,
+      "profile_id": 1136396,
+      "steam_id": "76561199056086587",
+      "total_matches": 448
     },
     "1136448": {
       "alias": "MAJOR",
@@ -9397,6 +9369,19 @@
       "steam_id": "76561198012476219",
       "total_matches": 1
     },
+    "1172044": {
+      "alias": "Krizak",
+      "avatar_url": "https://avatars.steamstatic.com/edff92c2e33c7c942a8240b777123f5acbe9546e_medium.jpg",
+      "br_source": "open_data_matches",
+      "last_match_date": 1797108051,
+      "last_seen_ingame_ts": 1795132094,
+      "last_seen_ingame_webapi_ts": 1798380116,
+      "last_seen_online_ts": 1798401672,
+      "max_elo": 984,
+      "profile_id": 1172044,
+      "steam_id": "76561198046271806",
+      "total_matches": 263
+    },
     "1172064": {
       "alias": "็็็็็ oPeTerSoN ® | ☺☻☺☻☺",
       "br_source": "steam_sister_group_br",
@@ -9625,7 +9610,6 @@
     "1175910": {
       "alias": "SWHomer",
       "br_source": "alias_history",
-      "current_alias": "Só Rusho A",
       "last_match_date": 1757001799,
       "last_seen_online_ts": 0,
       "max_elo": 0,
@@ -11269,16 +11253,6 @@
       "steam_id": "76561199495095852",
       "total_matches": 2
     },
-    "1214336": {
-      "alias": "Carp",
-      "br_source": "alias_history",
-      "last_match_date": 1780376227,
-      "last_seen_online_ts": 0,
-      "max_elo": 1413,
-      "profile_id": 1214336,
-      "steam_id": "76561198358905086",
-      "total_matches": 228
-    },
     "1214689": {
       "alias": "idenorsantos1",
       "br_source": "alias_history",
@@ -12218,16 +12192,6 @@
       "steam_id": "76561198041547205",
       "total_matches": 2
     },
-    "1231517": {
-      "alias": "Mustang7412",
-      "br_source": "alias_history",
-      "last_match_date": 1796008524,
-      "last_seen_online_ts": 0,
-      "max_elo": 1108,
-      "profile_id": 1231517,
-      "steam_id": "76561198132222485",
-      "total_matches": 680
-    },
     "1231831": {
       "alias": "Salazar22",
       "br_source": "alias_history",
@@ -12258,16 +12222,6 @@
       "profile_id": 123208,
       "steam_id": "76561198080977471",
       "total_matches": 1
-    },
-    "123228": {
-      "alias": "Lothar (Smurf: TrueLothar)",
-      "br_source": "alias_history",
-      "last_match_date": 1712411653,
-      "last_seen_online_ts": 0,
-      "max_elo": 1307,
-      "profile_id": 123228,
-      "steam_id": "76561198064278734",
-      "total_matches": 300
     },
     "1232389": {
       "alias": "caralhassauro",
@@ -14621,16 +14575,6 @@
       "steam_id": "76561199270782966",
       "total_matches": 5
     },
-    "1276975": {
-      "alias": "Rozin",
-      "br_source": "alias_history",
-      "last_match_date": 1793136162,
-      "last_seen_online_ts": 0,
-      "max_elo": 1315,
-      "profile_id": 1276975,
-      "steam_id": "76561198062002353",
-      "total_matches": 206
-    },
     "1277393": {
       "alias": "Maxi",
       "br_source": "alias_history",
@@ -15696,16 +15640,6 @@
       "steam_id": "76561198125744685",
       "total_matches": 4
     },
-    "1292305": {
-      "alias": "rafaeldjx42 (Smurf: rafaeldjx)",
-      "br_source": "alias_history",
-      "last_match_date": 1784256296,
-      "last_seen_online_ts": 0,
-      "max_elo": 1053,
-      "profile_id": 1292305,
-      "steam_id": "76561198121355576",
-      "total_matches": 8
-    },
     "1292313": {
       "alias": "Cagarão em sua laje",
       "br_source": "open_data_lb",
@@ -16020,26 +15954,6 @@
       "steam_id": "76561198144418644",
       "total_matches": 14
     },
-    "1297804": {
-      "alias": "Leite Moço (Smurf: 『V』SKOBADARK)",
-      "br_source": "alias_history",
-      "last_match_date": 1792555956,
-      "last_seen_online_ts": 0,
-      "max_elo": 1519,
-      "profile_id": 1297804,
-      "steam_id": "76561198723667226",
-      "total_matches": 255
-    },
-    "1297853": {
-      "alias": "Shadow (Smurf: Alekel)",
-      "br_source": "alias_history",
-      "last_match_date": 1794009820,
-      "last_seen_online_ts": 0,
-      "max_elo": 1427,
-      "profile_id": 1297853,
-      "steam_id": "76561198721980631",
-      "total_matches": 119
-    },
     "1297901": {
       "alias": "Itami",
       "br_source": "alias_history",
@@ -16124,7 +16038,6 @@
     "1299591": {
       "alias": "Gadernal",
       "br_source": "steam_friends_br",
-      "current_alias": "Gadernal - Live ON!",
       "last_match_date": 0,
       "last_seen_online_ts": 0,
       "max_elo": 0,
@@ -16286,17 +16199,6 @@
       "profile_id": 1304256,
       "steam_id": "76561198313653687",
       "total_matches": 3
-    },
-    "1304336": {
-      "alias": "V.I.T.O.X",
-      "br_source": "alias_history",
-      "flag_country": "us",
-      "last_match_date": 1795735503,
-      "last_seen_online_ts": 0,
-      "max_elo": 1060,
-      "profile_id": 1304336,
-      "steam_id": "76561198043710924",
-      "total_matches": 268
     },
     "1304518": {
       "alias": "B4NDEIRA",
@@ -17832,16 +17734,6 @@
       "steam_id": "76561198274199624",
       "total_matches": 7
     },
-    "1332786": {
-      "alias": "Katana Man",
-      "br_source": "alias_history",
-      "last_match_date": 1794619911,
-      "last_seen_online_ts": 0,
-      "max_elo": 1080,
-      "profile_id": 1332786,
-      "steam_id": "76561198093892211",
-      "total_matches": 114
-    },
     "1332882": {
       "alias": "Ivan ᛏ",
       "br_source": "alias_history",
@@ -18454,16 +18346,6 @@
       "steam_id": "76561198076785073",
       "total_matches": 2
     },
-    "135141": {
-      "alias": "[PWA]-ForceMaster",
-      "br_source": "alias_history",
-      "last_match_date": 1794613777,
-      "last_seen_online_ts": 0,
-      "max_elo": 1041,
-      "profile_id": 135141,
-      "steam_id": "76561198039466768",
-      "total_matches": 209
-    },
     "1352130": {
       "alias": "Willdz",
       "br_source": "alias_history",
@@ -18625,16 +18507,6 @@
       "profile_id": 135599,
       "steam_id": "76561198051359925",
       "total_matches": 1
-    },
-    "1356223": {
-      "alias": "Manu-chan",
-      "br_source": "alias_history",
-      "last_match_date": 1796248641,
-      "last_seen_online_ts": 0,
-      "max_elo": 1346,
-      "profile_id": 1356223,
-      "steam_id": "76561198188738303",
-      "total_matches": 375
     },
     "1356742": {
       "alias": "Gabriel Delfino",
@@ -19900,16 +19772,6 @@
       "steam_id": "76561199001734949",
       "total_matches": 1
     },
-    "13934": {
-      "alias": "Duro de Mamar",
-      "br_source": "alias_history",
-      "last_match_date": 1795973719,
-      "last_seen_online_ts": 0,
-      "max_elo": 1139,
-      "profile_id": 13934,
-      "steam_id": "76561198340401196",
-      "total_matches": 453
-    },
     "1393564": {
       "alias": "wenderfraga",
       "br_source": "alias_history",
@@ -20804,16 +20666,6 @@
       "steam_id": "76561198205033345",
       "total_matches": 11
     },
-    "142572": {
-      "alias": "LudoRJ",
-      "br_source": "alias_history",
-      "last_match_date": 1791499689,
-      "last_seen_online_ts": 0,
-      "max_elo": 1029,
-      "profile_id": 142572,
-      "steam_id": "76561198067392182",
-      "total_matches": 1580
-    },
     "1425884": {
       "alias": "Matador",
       "br_source": "alias_history",
@@ -20951,7 +20803,6 @@
     "1428604": {
       "alias": "V8SC0",
       "br_source": "alias_history",
-      "current_alias": "VASCO",
       "last_match_date": 1794024829,
       "last_seen_online_ts": 0,
       "max_elo": 0,
@@ -22123,7 +21974,6 @@
     "1441506": {
       "alias": "Gilbé, o Hidrodinâmico",
       "br_source": "steam_friends_hop2_br",
-      "current_alias": "Gilbé, o Hidrodinâmico SKINS",
       "last_match_date": 0,
       "last_seen_online_ts": 0,
       "max_elo": 0,
@@ -22146,7 +21996,6 @@
       "alias": "acolavite",
       "avatar_url": "https://avatars.steamstatic.com/a5fe0f3275248d6fa43f2c58f1156c0921ad8501_medium.jpg",
       "br_source": "open_data_matches",
-      "current_alias": "corolla XEI 2008 prata",
       "last_match_date": 1794613740,
       "last_seen_ingame_ts": 1795126020,
       "last_seen_ingame_webapi_ts": 1795868566,
@@ -22438,7 +22287,6 @@
       "alias": "⚡😘💙 ☢ Henrique",
       "avatar_url": "https://avatars.steamstatic.com/861ef9939ea5ed4a55314464040f28ffd1a906ef_medium.jpg",
       "br_source": "open_data_matches",
-      "current_alias": "⚡😘💙 ☢ hnrjogos",
       "last_match_date": 1796347173,
       "last_seen_ingame_ts": 1795197263,
       "last_seen_ingame_webapi_ts": 1797295511,
@@ -23276,16 +23124,6 @@
       "steam_id": "76561199801922214",
       "total_matches": 0
     },
-    "1453831": {
-      "alias": "CΛЯИICΣIЯӨ",
-      "br_source": "alias_history",
-      "last_match_date": 1794626102,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 1453831,
-      "steam_id": "76561199528441090",
-      "total_matches": 3
-    },
     "1453846": {
       "alias": "DArtanghan",
       "avatar_url": "https://avatars.steamstatic.com/c8cd0697917f9359264ad75cb0862ee8414fa529_medium.jpg",
@@ -23296,16 +23134,6 @@
       "profile_id": 1453846,
       "steam_id": "76561198058347074",
       "total_matches": 1
-    },
-    "145390": {
-      "alias": "Dr. House",
-      "br_source": "open_data_lb",
-      "last_match_date": 1794771333,
-      "last_seen_online_ts": 0,
-      "max_elo": 1157,
-      "profile_id": 145390,
-      "steam_id": "76561198012596175",
-      "total_matches": 59
     },
     "1453948": {
       "alias": "Lionel Marci",
@@ -23476,7 +23304,6 @@
     "145828": {
       "alias": "Patchon",
       "br_source": "alias_history",
-      "current_alias": "Zapura",
       "last_match_date": 1745879733,
       "last_seen_online_ts": 0,
       "max_elo": 0,
@@ -25405,6 +25232,17 @@
       "steam_id": "76561198851905003",
       "total_matches": 10
     },
+    "1481879": {
+      "alias": "KaiserHuhn",
+      "avatar_url": "https://avatars.steamstatic.com/078f6b331192c45bd8141b675fdc00570cda5ab2_medium.jpg",
+      "br_source": "open_data_matches",
+      "last_match_date": 1797108718,
+      "last_seen_online_ts": 0,
+      "max_elo": 960,
+      "profile_id": 1481879,
+      "steam_id": "76561198022639770",
+      "total_matches": 1
+    },
     "1481967": {
       "alias": "ROCHA",
       "avatar_url": "https://avatars.steamstatic.com/2b1bdc540b9cb1ed5f7a85e85004c5e2ce66f17e_medium.jpg",
@@ -25532,16 +25370,6 @@
       "profile_id": 148388,
       "steam_id": "76561198074710402",
       "total_matches": 7
-    },
-    "148438": {
-      "alias": "SkY",
-      "br_source": "alias_history",
-      "last_match_date": 1761347893,
-      "last_seen_online_ts": 0,
-      "max_elo": 1178,
-      "profile_id": 148438,
-      "steam_id": "76561197972178744",
-      "total_matches": 462
     },
     "1484526": {
       "alias": "LHNSantos",
@@ -25684,16 +25512,6 @@
       "profile_id": 1488181,
       "steam_id": "76561199008933468",
       "total_matches": 4
-    },
-    "148895": {
-      "alias": "kpzeta",
-      "br_source": "alias_history",
-      "last_match_date": 1754954941,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 148895,
-      "steam_id": "76561197998145582",
-      "total_matches": 83
     },
     "1489620": {
       "alias": "MrBigJoe",
@@ -26325,16 +26143,6 @@
       "steam_id": "76561198000503490",
       "total_matches": 2
     },
-    "164152": {
-      "alias": "Sgt.Yoda",
-      "br_source": "alias_history",
-      "last_match_date": 1697669491,
-      "last_seen_online_ts": 0,
-      "max_elo": 1500,
-      "profile_id": 164152,
-      "steam_id": "76561198029749621",
-      "total_matches": 638
-    },
     "165952": {
       "alias": "Misty",
       "br_source": "alias_history",
@@ -26458,16 +26266,6 @@
       "profile_id": 17124,
       "steam_id": "76561198044602171",
       "total_matches": 57
-    },
-    "17169": {
-      "alias": "Guh",
-      "br_source": "alias_history",
-      "last_match_date": 1796493331,
-      "last_seen_online_ts": 0,
-      "max_elo": 1843,
-      "profile_id": 17169,
-      "steam_id": "76561198066101827",
-      "total_matches": 5720
     },
     "17210": {
       "alias": "redpower96",
@@ -26649,16 +26447,6 @@
       "steam_id": "76561197977254103",
       "total_matches": 0
     },
-    "18414": {
-      "alias": "pipiku",
-      "br_source": "alias_history",
-      "last_match_date": 1795925561,
-      "last_seen_online_ts": 0,
-      "max_elo": 1546,
-      "profile_id": 18414,
-      "steam_id": "76561198027958034",
-      "total_matches": 2496
-    },
     "185802": {
       "alias": "Knox123",
       "br_source": "open_data_matches",
@@ -26820,16 +26608,6 @@
       "steam_id": "76561198388667815",
       "total_matches": 492
     },
-    "19635": {
-      "alias": "Brazuca",
-      "br_source": "alias_history",
-      "last_match_date": 1791905230,
-      "last_seen_online_ts": 0,
-      "max_elo": 1246,
-      "profile_id": 19635,
-      "steam_id": "76561197991132744",
-      "total_matches": 6759
-    },
     "196467": {
       "alias": "Bunny",
       "br_source": "alias_history",
@@ -26860,16 +26638,6 @@
       "profile_id": 197824,
       "steam_id": "76561197986348860",
       "total_matches": 0
-    },
-    "198711": {
-      "alias": "Товарищ Mérlin",
-      "br_source": "alias_history",
-      "last_match_date": 1796179420,
-      "last_seen_online_ts": 0,
-      "max_elo": 1114,
-      "profile_id": 198711,
-      "steam_id": "76561198013841424",
-      "total_matches": 182
     },
     "198736": {
       "alias": "SrLeao",
@@ -26979,6 +26747,17 @@
       "steam_id": "76561197978594915",
       "total_matches": 6
     },
+    "20491": {
+      "alias": "Captan_Igor",
+      "avatar_url": "https://avatars.steamstatic.com/fe962656be8c3923fcf37ff3e56386c508ab9417_medium.jpg",
+      "br_source": "alias_history",
+      "last_match_date": 1797107526,
+      "last_seen_online_ts": 1798401973,
+      "max_elo": 1059,
+      "profile_id": 20491,
+      "steam_id": "76561198893359627",
+      "total_matches": 138
+    },
     "205663": {
       "alias": "pontobas",
       "br_source": "alias_history",
@@ -27041,16 +26820,6 @@
       "profile_id": 20700,
       "steam_id": "76561197988009629",
       "total_matches": 7
-    },
-    "207342": {
-      "alias": "AkvaBr",
-      "br_source": "alias_history",
-      "last_match_date": 1796242559,
-      "last_seen_online_ts": 0,
-      "max_elo": 1511,
-      "profile_id": 207342,
-      "steam_id": "76561197961608539",
-      "total_matches": 3121
     },
     "207951": {
       "alias": "≫ Last_Night",
@@ -27318,16 +27087,6 @@
       "steam_id": "76561198044912211",
       "total_matches": 32
     },
-    "2185": {
-      "alias": "BrazilianHunter (Hunter)",
-      "br_source": "alias_history",
-      "last_match_date": 1788577441,
-      "last_seen_online_ts": 0,
-      "max_elo": 1203,
-      "profile_id": 2185,
-      "steam_id": "76561197999712702",
-      "total_matches": 1432
-    },
     "21878": {
       "alias": "Scorpion_RS_BR",
       "br_source": "steam_friends_hop2_br",
@@ -27528,16 +27287,6 @@
       "profile_id": 22693,
       "steam_id": "76561198149238761",
       "total_matches": 515
-    },
-    "227094": {
-      "alias": "Ricardo | Guardian",
-      "br_source": "alias_history",
-      "last_match_date": 1738295600,
-      "last_seen_online_ts": 0,
-      "max_elo": 1103,
-      "profile_id": 227094,
-      "steam_id": "76561198048484613",
-      "total_matches": 20
     },
     "22751": {
       "alias": "Capitão Gozonaro",
@@ -27821,16 +27570,6 @@
       "steam_id": "76561197982835371",
       "total_matches": 62
     },
-    "24660": {
-      "alias": "bonicius10",
-      "br_source": "alias_history",
-      "last_match_date": 1796864490,
-      "last_seen_online_ts": 0,
-      "max_elo": 1005,
-      "profile_id": 24660,
-      "steam_id": "76561198150674760",
-      "total_matches": 74
-    },
     "24963": {
       "alias": "Eduardo A.",
       "br_source": "manual_other_br",
@@ -27958,16 +27697,6 @@
       "steam_gd_checked_ts": 1795380788,
       "steam_id": "76561198035203199",
       "total_matches": 109
-    },
-    "2583": {
-      "alias": "Manupktd",
-      "br_source": "alias_history",
-      "last_match_date": 1796599028,
-      "last_seen_online_ts": 0,
-      "max_elo": 1492,
-      "profile_id": 2583,
-      "steam_id": "76561198142536814",
-      "total_matches": 1883
     },
     "25936": {
       "alias": "Bada.Boom 💣",
@@ -28124,16 +27853,6 @@
       "profile_id": 267262,
       "steam_id": "76561198016779406",
       "total_matches": 1073
-    },
-    "26736": {
-      "alias": "Arkymendes",
-      "br_source": "alias_history",
-      "last_match_date": 1795735503,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 26736,
-      "steam_id": "76561198002634846",
-      "total_matches": 565
     },
     "268904": {
       "alias": "Nasser",
@@ -28399,7 +28118,6 @@
     "27858": {
       "alias": "EddyMort",
       "br_source": "steam_friends_br",
-      "current_alias": "[SKLS] ||TEDY||",
       "last_match_date": 1727647287,
       "last_seen_online_ts": 0,
       "max_elo": 963,
@@ -29038,16 +28756,6 @@
       "steam_id": "76561198074078186",
       "total_matches": 27
     },
-    "31916": {
-      "alias": "El Patada [Br]🦜",
-      "br_source": "alias_history",
-      "last_match_date": 1796703676,
-      "last_seen_online_ts": 0,
-      "max_elo": 1076,
-      "profile_id": 31916,
-      "steam_id": "76561198013738008",
-      "total_matches": 362
-    },
     "31925": {
       "alias": "Xanny",
       "br_source": "alias_history",
@@ -29079,20 +28787,9 @@
       "steam_id": "76561198858324807",
       "total_matches": 21
     },
-    "31992": {
-      "alias": ".:PacMan:.",
-      "br_source": "alias_history",
-      "last_match_date": 1796266545,
-      "last_seen_online_ts": 0,
-      "max_elo": 1037,
-      "profile_id": 31992,
-      "steam_id": "76561198060948936",
-      "total_matches": 679
-    },
     "32005": {
       "alias": "Pseudolukian",
       "br_source": "alias_history",
-      "current_alias": "Jackaltoy",
       "last_match_date": 1741486938,
       "last_seen_online_ts": 0,
       "max_elo": 0,
@@ -29190,16 +28887,6 @@
       "profile_id": 32377,
       "steam_id": "76561198099261723",
       "total_matches": 0
-    },
-    "32423": {
-      "alias": "Mucura",
-      "br_source": "open_data_lb",
-      "last_match_date": 1795033655,
-      "last_seen_online_ts": 0,
-      "max_elo": 1137,
-      "profile_id": 32423,
-      "steam_id": "76561198021045102",
-      "total_matches": 2182
     },
     "324483": {
       "alias": "Freitas",
@@ -29377,6 +29064,17 @@
       "steam_id": "76561198006304468",
       "total_matches": 213
     },
+    "33457": {
+      "alias": "Coriolanus",
+      "avatar_url": "https://avatars.steamstatic.com/8dfe278c7493b6984540e57ecd57b791df13841e_medium.jpg",
+      "br_source": "open_data_lb",
+      "last_match_date": 1797122396,
+      "last_seen_online_ts": 0,
+      "max_elo": 1098,
+      "profile_id": 33457,
+      "steam_id": "76561198103341293",
+      "total_matches": 945
+    },
     "334785": {
       "alias": "VertigoHazelgnash",
       "br_source": "alias_history",
@@ -29537,16 +29235,6 @@
       "profile_id": 33907,
       "steam_id": "76561198154151091",
       "total_matches": 30
-    },
-    "341258": {
-      "alias": "FAOGozalo",
-      "br_source": "alias_history",
-      "last_match_date": 1760226264,
-      "last_seen_online_ts": 0,
-      "max_elo": 1414,
-      "profile_id": 341258,
-      "steam_id": "76561197987415250",
-      "total_matches": 1185
     },
     "342208": {
       "alias": "JVM",
@@ -29744,6 +29432,17 @@
       "profile_id": 35140,
       "steam_id": "76561198084195656",
       "total_matches": 0
+    },
+    "351470": {
+      "alias": "Eng. Camim",
+      "avatar_url": "https://avatars.steamstatic.com/485ac87a89313cc4d38c7d6a1026cefa9e961867_medium.jpg",
+      "br_source": "open_data_matches",
+      "last_match_date": 1797102619,
+      "last_seen_online_ts": 0,
+      "max_elo": 1049,
+      "profile_id": 351470,
+      "steam_id": "76561197992399401",
+      "total_matches": 427
     },
     "351996": {
       "alias": "matheuslfsoares",
@@ -29990,16 +29689,6 @@
       "profile_id": 3620,
       "steam_id": "76561197971425950",
       "total_matches": 14
-    },
-    "36206": {
-      "alias": "Sentinela",
-      "br_source": "alias_history",
-      "last_match_date": 1747787781,
-      "last_seen_online_ts": 0,
-      "max_elo": 1126,
-      "profile_id": 36206,
-      "steam_id": "76561198144804075",
-      "total_matches": 93
     },
     "363403": {
       "alias": "felipe.trevisan.tissot",
@@ -30261,16 +29950,6 @@
       "steam_id": "76561198061092854",
       "total_matches": 14
     },
-    "383796": {
-      "alias": "Vanghoul",
-      "br_source": "alias_history",
-      "last_match_date": 1795752185,
-      "last_seen_online_ts": 0,
-      "max_elo": 1443,
-      "profile_id": 383796,
-      "steam_id": "76561197982976352",
-      "total_matches": 3369
-    },
     "38411": {
       "alias": "☠ 🅺 🆄 🆁 🆃 ☠",
       "br_source": "alias_history",
@@ -30393,16 +30072,6 @@
       "profile_id": 390466,
       "steam_id": "76561198351725166",
       "total_matches": 5
-    },
-    "3917": {
-      "alias": "[IRON] ManchaNegra",
-      "br_source": "alias_history",
-      "last_match_date": 1795367335,
-      "last_seen_online_ts": 0,
-      "max_elo": 1015,
-      "profile_id": 3917,
-      "steam_id": "76561197967668319",
-      "total_matches": 257
     },
     "39258": {
       "alias": "CruxMagnum",
@@ -30615,16 +30284,6 @@
       "profile_id": 407366,
       "steam_id": "76561198053454583",
       "total_matches": 137
-    },
-    "40833": {
-      "alias": "Aston Machan (GOTE)",
-      "br_source": "alias_history",
-      "last_match_date": 1795650536,
-      "last_seen_online_ts": 0,
-      "max_elo": 1533,
-      "profile_id": 40833,
-      "steam_id": "76561198216174113",
-      "total_matches": 758
     },
     "409496": {
       "alias": "Ballotelli Romantico ©",
@@ -30854,16 +30513,6 @@
       "profile_id": 424491,
       "steam_id": "76561198004303174",
       "total_matches": 707
-    },
-    "424813": {
-      "alias": "peace",
-      "br_source": "alias_history",
-      "last_match_date": 1785878884,
-      "last_seen_online_ts": 0,
-      "max_elo": 1428,
-      "profile_id": 424813,
-      "steam_id": "76561198163017219",
-      "total_matches": 2263
     },
     "426192": {
       "alias": "Maz1",
@@ -31319,16 +30968,6 @@
       "steam_id": "76561197983332337",
       "total_matches": 10
     },
-    "448521": {
-      "alias": "icemaker",
-      "br_source": "alias_history",
-      "last_match_date": 1712785105,
-      "last_seen_online_ts": 0,
-      "max_elo": 1578,
-      "profile_id": 448521,
-      "steam_id": "76561198831175531",
-      "total_matches": 1082
-    },
     "449047": {
       "alias": "Nihilus_Sith_Br",
       "br_source": "alias_history",
@@ -31782,16 +31421,6 @@
       "steam_id": "76561198058519964",
       "total_matches": 0
     },
-    "502544": {
-      "alias": "Arthoumadbro",
-      "br_source": "alias_history",
-      "last_match_date": 1794145045,
-      "last_seen_online_ts": 0,
-      "max_elo": 1308,
-      "profile_id": 502544,
-      "steam_id": "76561198049822246",
-      "total_matches": 397
-    },
     "508905": {
       "alias": "Mannerheim",
       "br_source": "steam_friends_hop2_br",
@@ -31912,26 +31541,6 @@
       "profile_id": 527528,
       "steam_id": "76561198062703784",
       "total_matches": 110
-    },
-    "5288": {
-      "alias": "MW (MostWanted)",
-      "br_source": "alias_history",
-      "last_match_date": 0,
-      "last_seen_online_ts": 0,
-      "max_elo": 0,
-      "profile_id": 5288,
-      "steam_id": "76561198010608649",
-      "total_matches": 0
-    },
-    "5296": {
-      "alias": "vasointupido",
-      "br_source": "alias_history",
-      "last_match_date": 1794956036,
-      "last_seen_online_ts": 0,
-      "max_elo": 1368,
-      "profile_id": 5296,
-      "steam_id": "76561198154353245",
-      "total_matches": 1268
     },
     "531718": {
       "alias": "zanfa",
@@ -32064,16 +31673,6 @@
       "profile_id": 543177,
       "steam_id": "76561198857793222",
       "total_matches": 0
-    },
-    "5434": {
-      "alias": "Mazu",
-      "br_source": "alias_history",
-      "last_match_date": 1741136296,
-      "last_seen_online_ts": 0,
-      "max_elo": 1285,
-      "profile_id": 5434,
-      "steam_id": "76561198031004739",
-      "total_matches": 284
     },
     "543923": {
       "alias": "ElementZ",
@@ -32718,16 +32317,6 @@
       "steam_id": "76561198066914953",
       "total_matches": 87
     },
-    "5882": {
-      "alias": "ElektroStomper",
-      "br_source": "alias_history",
-      "last_match_date": 1780975322,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 5882,
-      "steam_id": "76561198034364786",
-      "total_matches": 1179
-    },
     "588459": {
       "alias": "GL#",
       "br_source": "alias_history",
@@ -32737,16 +32326,6 @@
       "profile_id": 588459,
       "steam_id": "76561198025125523",
       "total_matches": 1
-    },
-    "58933": {
-      "alias": "Mister \"Generic\" (Smurf: icemaker)",
-      "br_source": "alias_history",
-      "last_match_date": 1765062424,
-      "last_seen_online_ts": 0,
-      "max_elo": 1452,
-      "profile_id": 58933,
-      "steam_id": "76561198209825195",
-      "total_matches": 1080
     },
     "589580": {
       "alias": "HidDeN 💀",
@@ -33384,6 +32963,19 @@
       "steam_id": "76561198036766911",
       "total_matches": 1
     },
+    "637981": {
+      "alias": "gabrielpd_s",
+      "avatar_url": "https://avatars.steamstatic.com/a2c30aa64433d2624393c30f43c424718908829a_medium.jpg",
+      "br_source": "open_data_lb",
+      "last_match_date": 1797099137,
+      "last_seen_ingame_ts": 1795184691,
+      "last_seen_ingame_webapi_ts": 1798232195,
+      "last_seen_online_ts": 1798335339,
+      "max_elo": 1081,
+      "profile_id": 637981,
+      "steam_id": "76561198139243332",
+      "total_matches": 54
+    },
     "637984": {
       "alias": "☢ Kyo ☢",
       "br_source": "alias_history",
@@ -33788,16 +33380,6 @@
       "steam_id": "76561198117621277",
       "total_matches": 1
     },
-    "653986": {
-      "alias": "brkr1p7on",
-      "br_source": "open_data_lb",
-      "last_match_date": 1794715788,
-      "last_seen_online_ts": 0,
-      "max_elo": 1252,
-      "profile_id": 653986,
-      "steam_id": "76561198026689157",
-      "total_matches": 1513
-    },
     "65475": {
       "alias": "Snoey",
       "br_source": "alias_history",
@@ -33817,16 +33399,6 @@
       "profile_id": 655220,
       "steam_id": "76561198036100549",
       "total_matches": 0
-    },
-    "655548": {
-      "alias": "Garm (Smurf: Galva)",
-      "br_source": "alias_history",
-      "last_match_date": 1705895500,
-      "last_seen_online_ts": 0,
-      "max_elo": 991,
-      "profile_id": 655548,
-      "steam_id": "76561198037528747",
-      "total_matches": 81
     },
     "655717": {
       "alias": "armstrong",
@@ -34050,16 +33622,6 @@
       "steam_id": "76561197989142678",
       "total_matches": 19
     },
-    "661598": {
-      "alias": "Lord Tywin",
-      "br_source": "alias_history",
-      "last_match_date": 1794528568,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 661598,
-      "steam_id": "76561198066255117",
-      "total_matches": 212
-    },
     "662078": {
       "alias": "Discolado",
       "br_source": "alias_history",
@@ -34152,16 +33714,6 @@
       "profile_id": 667494,
       "steam_id": "76561198057223746",
       "total_matches": 5
-    },
-    "667564": {
-      "alias": "Friedhelm Winter",
-      "br_source": "alias_history",
-      "last_match_date": 1795831045,
-      "last_seen_online_ts": 0,
-      "max_elo": 1296,
-      "profile_id": 667564,
-      "steam_id": "76561198258429491",
-      "total_matches": 1587
     },
     "667931": {
       "alias": "OzuM",
@@ -34288,26 +33840,6 @@
       "profile_id": 672009,
       "steam_id": "76561198162096093",
       "total_matches": 0
-    },
-    "673604": {
-      "alias": "MataMOsca",
-      "br_source": "alias_history",
-      "last_match_date": 1781039825,
-      "last_seen_online_ts": 0,
-      "max_elo": 1130,
-      "profile_id": 673604,
-      "steam_id": "76561197975133878",
-      "total_matches": 593
-    },
-    "674379": {
-      "alias": "Galva",
-      "br_source": "alias_history",
-      "last_match_date": 1795836384,
-      "last_seen_online_ts": 0,
-      "max_elo": 1166,
-      "profile_id": 674379,
-      "steam_id": "76561198353482620",
-      "total_matches": 1113
     },
     "674659": {
       "alias": "Edward Lyon",
@@ -34529,16 +34061,6 @@
       "profile_id": 701699,
       "steam_id": "76561199585118184",
       "total_matches": 3
-    },
-    "702745": {
-      "alias": "KSxWOS",
-      "br_source": "alias_history",
-      "last_match_date": 1782174123,
-      "last_seen_online_ts": 0,
-      "max_elo": 1164,
-      "profile_id": 702745,
-      "steam_id": "76561199239019193",
-      "total_matches": 1207
     },
     "702916": {
       "alias": "ChicoDemo",
@@ -34778,16 +34300,6 @@
       "steam_id": "76561198092092480",
       "total_matches": 20
     },
-    "71299": {
-      "alias": "Bruno.s",
-      "br_source": "alias_history",
-      "last_match_date": 1796080319,
-      "last_seen_online_ts": 0,
-      "max_elo": 1599,
-      "profile_id": 71299,
-      "steam_id": "76561198089205644",
-      "total_matches": 1515
-    },
     "717201": {
       "alias": "yagokary1716",
       "avatar_url": "https://avatars.steamstatic.com/148ff422f2245ab66abfeabf3f7506861d6b703b_medium.jpg",
@@ -34830,16 +34342,6 @@
       "profile_id": 71956,
       "steam_id": "76561198138428180",
       "total_matches": 73
-    },
-    "720147": {
-      "alias": "アリス (Smurf: icemaker)",
-      "br_source": "alias_history",
-      "last_match_date": 1740972533,
-      "last_seen_online_ts": 0,
-      "max_elo": 1538,
-      "profile_id": 720147,
-      "steam_id": "76561199667577805",
-      "total_matches": 114
     },
     "723065": {
       "alias": "Coronel Barbosa",
@@ -36357,7 +35859,6 @@
     "742979": {
       "alias": "Dipp",
       "br_source": "alias_history",
-      "current_alias": "Tiro de Leite",
       "last_match_date": 1741297515,
       "last_seen_online_ts": 0,
       "max_elo": 0,
@@ -38789,16 +38290,6 @@
       "steam_id": "76561199652071361",
       "total_matches": 6
     },
-    "779143": {
-      "alias": "Nicolau",
-      "br_source": "alias_history",
-      "last_match_date": 1795739730,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 779143,
-      "steam_id": "76561198874288631",
-      "total_matches": 18
-    },
     "779318": {
       "alias": "⚡⚡ASFUNFUNSE⚡⚡☠",
       "br_source": "steam_friends_br",
@@ -39931,7 +39422,6 @@
     "788833": {
       "alias": "Cabeca de Pintinho",
       "br_source": "alias_history",
-      "current_alias": "Shield of Democracy",
       "last_match_date": 0,
       "last_seen_online_ts": 0,
       "max_elo": 0,
@@ -40478,7 +39968,7 @@
     "797546": {
       "alias": "LUCAS48SC",
       "br_source": "alias_history",
-      "current_alias": "gemini",
+      "current_alias": "𝘉𝘐𝘘 Tio bala",
       "last_match_date": 1715538246,
       "last_seen_online_ts": 0,
       "max_elo": 0,
@@ -40886,16 +40376,6 @@
       "steam_id": "76561198077033737",
       "total_matches": 5
     },
-    "802771": {
-      "alias": "Odin",
-      "br_source": "alias_history",
-      "last_match_date": 1753547982,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 802771,
-      "steam_id": "76561198072811551",
-      "total_matches": 696
-    },
     "802776": {
       "alias": "Bonelli",
       "avatar_url": "https://avatars.steamstatic.com/d67e7936f7b107285a3581c548e802b80055a303_medium.jpg",
@@ -41000,16 +40480,6 @@
       "profile_id": 803377,
       "steam_id": "76561198075258370",
       "total_matches": 2
-    },
-    "803384": {
-      "alias": "DeMarco",
-      "br_source": "alias_history",
-      "last_match_date": 1769049835,
-      "last_seen_online_ts": 0,
-      "max_elo": 1004,
-      "profile_id": 803384,
-      "steam_id": "76561197960926415",
-      "total_matches": 489
     },
     "803407": {
       "alias": "DELTA ALFA",
@@ -43048,16 +42518,6 @@
       "steam_id": "76561198200406217",
       "total_matches": 29
     },
-    "864699": {
-      "alias": "Mael Radec",
-      "br_source": "alias_history",
-      "last_match_date": 1781042159,
-      "last_seen_online_ts": 0,
-      "max_elo": 1436,
-      "profile_id": 864699,
-      "steam_id": "76561198037383807",
-      "total_matches": 1945
-    },
     "864963": {
       "alias": "D'art",
       "br_source": "alias_history",
@@ -43317,16 +42777,6 @@
       "steam_id": "76561198046857556",
       "total_matches": 3
     },
-    "87903": {
-      "alias": "Daniloparre",
-      "br_source": "alias_history",
-      "last_match_date": 1795650998,
-      "last_seen_online_ts": 0,
-      "max_elo": 1068,
-      "profile_id": 87903,
-      "steam_id": "76561199112478566",
-      "total_matches": 199
-    },
     "879943": {
       "alias": "MarcusSathler",
       "br_source": "alias_history",
@@ -43368,16 +42818,6 @@
       "profile_id": 881384,
       "steam_id": "76561198117838807",
       "total_matches": 1
-    },
-    "8838": {
-      "alias": "Saint",
-      "br_source": "alias_history",
-      "last_match_date": 1775600247,
-      "last_seen_online_ts": 0,
-      "max_elo": 1282,
-      "profile_id": 8838,
-      "steam_id": "76561198092565055",
-      "total_matches": 14
     },
     "883859": {
       "alias": "Pedro P. R.",
@@ -43687,16 +43127,6 @@
       "steam_id": "76561198063399201",
       "total_matches": 8
     },
-    "893019": {
-      "alias": "Chuck Norris",
-      "br_source": "alias_history",
-      "last_match_date": 1794506760,
-      "last_seen_online_ts": 0,
-      "max_elo": 1054,
-      "profile_id": 893019,
-      "steam_id": "76561198193551428",
-      "total_matches": 191
-    },
     "893033": {
       "alias": "Wagner",
       "br_source": "alias_history",
@@ -43707,16 +43137,6 @@
       "profile_id": 893033,
       "steam_id": "76561198286712611",
       "total_matches": 1
-    },
-    "893043": {
-      "alias": "Rodrigo Ragagnin",
-      "br_source": "alias_history",
-      "last_match_date": 1764808050,
-      "last_seen_online_ts": 0,
-      "max_elo": 1078,
-      "profile_id": 893043,
-      "steam_id": "76561197974495191",
-      "total_matches": 83
     },
     "893061": {
       "alias": "Minato Namikaze",
@@ -46249,16 +45669,6 @@
       "steam_id": "76561198325414510",
       "total_matches": 0
     },
-    "941524": {
-      "alias": "Colossus",
-      "br_source": "alias_history",
-      "last_match_date": 1781974552,
-      "last_seen_online_ts": 0,
-      "max_elo": 1452,
-      "profile_id": 941524,
-      "steam_id": "76561198162353268",
-      "total_matches": 2172
-    },
     "941565": {
       "alias": "MestreLO",
       "br_source": "alias_history",
@@ -46362,16 +45772,6 @@
       "profile_id": 942911,
       "steam_id": "76561198018893803",
       "total_matches": 4
-    },
-    "942935": {
-      "alias": "SrLmo",
-      "br_source": "alias_history",
-      "last_match_date": 1795391221,
-      "last_seen_online_ts": 0,
-      "max_elo": 1150,
-      "profile_id": 942935,
-      "steam_id": "76561198066317871",
-      "total_matches": 163
     },
     "942942": {
       "alias": "Skydrix",
@@ -47268,6 +46668,18 @@
       "steam_id": "76561198057311982",
       "total_matches": 60
     },
+    "962125": {
+      "alias": "Cap.Clemente",
+      "avatar_url": "https://avatars.steamstatic.com/88e87f146af3777b8e5f20ab5c950e553050487e_medium.jpg",
+      "br_source": "alias_history",
+      "last_match_date": 1797108249,
+      "last_seen_ingame_webapi_ts": 1797883885,
+      "last_seen_online_ts": 1797884784,
+      "max_elo": 1019,
+      "profile_id": 962125,
+      "steam_id": "76561198138023265",
+      "total_matches": 27
+    },
     "962346": {
       "alias": "Lampiaox_x",
       "br_source": "alias_history",
@@ -47759,15 +47171,16 @@
       "steam_id": "76561198036269577",
       "total_matches": 5
     },
-    "970468": {
-      "alias": "Московский метро",
+    "970909": {
+      "alias": "☢GEN☠THIAGO BRILHANTE USTRA",
+      "avatar_url": "https://avatars.steamstatic.com/d7d78f2ec1ec8a593807123c2c58bcd82cf40d7b_medium.jpg",
       "br_source": "alias_history",
-      "last_match_date": 1795055998,
-      "last_seen_online_ts": 0,
-      "max_elo": 1179,
-      "profile_id": 970468,
-      "steam_id": "76561198937445340",
-      "total_matches": 301
+      "last_match_date": 1797116369,
+      "last_seen_online_ts": 1798138191,
+      "max_elo": 1045,
+      "profile_id": 970909,
+      "steam_id": "76561198090637184",
+      "total_matches": 11
     },
     "970976": {
       "alias": "SlugxTBR",
@@ -48559,6 +47972,17 @@
       "steam_id": "76561198079759592",
       "total_matches": 106
     },
+    "989968": {
+      "alias": "Passos",
+      "avatar_url": "https://avatars.steamstatic.com/de7f2221d6f865c41bd96e386e1fd2ab0ed359ba_medium.jpg",
+      "br_source": "steam_sister_group_br",
+      "last_match_date": 1797100924,
+      "last_seen_online_ts": 0,
+      "max_elo": 1066,
+      "profile_id": 989968,
+      "steam_id": "76561198419614487",
+      "total_matches": 9
+    },
     "990060": {
       "alias": "yuricma",
       "br_source": "alias_history",
@@ -48641,16 +48065,6 @@
       "profile_id": 991539,
       "steam_id": "76561198320600890",
       "total_matches": 4
-    },
-    "991551": {
-      "alias": "Caveira-.",
-      "br_source": "alias_history",
-      "last_match_date": 1778956347,
-      "last_seen_online_ts": 0,
-      "max_elo": 1279,
-      "profile_id": 991551,
-      "steam_id": "76561198067968388",
-      "total_matches": 771
     },
     "991640": {
       "alias": "juam236",
@@ -49157,7 +48571,7 @@
       "alias": "Isilmer",
       "avatar_url": "https://avatars.steamstatic.com/340cd122add5731cee55e4f044867a60e3766f88_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798418488,
+      "last_match_date": 1798422989,
       "last_seen_ingame_ts": 1795176067,
       "last_seen_ingame_webapi_ts": 1798405658,
       "last_seen_online_ts": 1798408744,
@@ -49166,14 +48580,14 @@
       "steam_games_hidden": false,
       "steam_gd_checked_ts": 1795393586,
       "steam_id": "76561198051691390",
-      "total_matches": 540
+      "total_matches": 542
     },
     "1004214": {
       "alias": "SHYK - Rafirus",
       "avatar_url": "https://avatars.steamstatic.com/ebb6b091eecbf9a2c819a96f1c4f84a795382d9f_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1797284117,
-      "last_seen_online_ts": 1798416924,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1004214,
       "steam_games_hidden": true,
@@ -49187,22 +48601,12 @@
       "br_source": "open_data_matches",
       "last_match_date": 1798386234,
       "last_seen_ingame_ts": 1795198164,
-      "last_seen_ingame_webapi_ts": 1797985651,
-      "last_seen_online_ts": 1797993316,
+      "last_seen_ingame_webapi_ts": 1798424798,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1088,
       "profile_id": 1006075,
       "steam_id": "76561198991155553",
       "total_matches": 248
-    },
-    "1010793": {
-      "alias": "拉斐爾",
-      "br_source": "alias_history",
-      "last_match_date": 1797101771,
-      "last_seen_online_ts": 0,
-      "max_elo": 1042,
-      "profile_id": 1010793,
-      "steam_id": "76561199641123845",
-      "total_matches": 259
     },
     "1017708": {
       "alias": "[BGD] Anjoss",
@@ -49220,7 +48624,6 @@
       "alias": "quimera",
       "avatar_url": "https://avatars.steamstatic.com/95d8f1c00bbdc43e289e494f3dad027a6f930ac4_medium.jpg",
       "br_source": "alias_history",
-      "current_alias": "Agent∅psy",
       "last_match_date": 1797552536,
       "last_seen_ingame_webapi_ts": 1797618785,
       "last_seen_online_ts": 1798409766,
@@ -49234,7 +48637,7 @@
       "avatar_url": "https://avatars.steamstatic.com/7633d65092a6224ad9de4e5468fb1886e1efa942_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1798414743,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1020290,
       "steam_games_hidden": true,
@@ -49259,7 +48662,7 @@
       "avatar_url": "https://avatars.steamstatic.com/296abd7464558af350d774bf0fc8c4acb0ca3ccb_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1798342534,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1050,
       "profile_id": 1022149,
       "steam_id": "76561198040727538",
@@ -49298,24 +48701,12 @@
       "steam_id": "76561199101183730",
       "total_matches": 219
     },
-    "1022634": {
-      "alias": "RockyBalboa",
-      "avatar_url": "https://avatars.steamstatic.com/9e8b98152f9384b7a94a7d75c735eddfdf2e486c_medium.jpg",
-      "br_source": "alias_history",
-      "last_match_date": 1797116501,
-      "last_seen_ingame_webapi_ts": 1798401973,
-      "last_seen_online_ts": 1798408744,
-      "max_elo": 1000,
-      "profile_id": 1022634,
-      "steam_id": "76561198063963890",
-      "total_matches": 237
-    },
     "1031213": {
       "alias": "Abnadiel",
       "avatar_url": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1797527587,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1043,
       "profile_id": 1031213,
       "steam_games_hidden": true,
@@ -49329,8 +48720,8 @@
       "br_source": "open_data_lb",
       "last_match_date": 1797801657,
       "last_seen_ingame_ts": 1795529220,
-      "last_seen_ingame_webapi_ts": 1798404758,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_ingame_webapi_ts": 1798426599,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1035227,
       "steam_id": "76561198097431966",
@@ -49354,7 +48745,7 @@
       "avatar_url": "https://avatars.steamstatic.com/f4f2fc58620a769dfcc51defda89ed5cb8fa7d75_medium.jpg",
       "br_source": "open_data_matches",
       "last_match_date": 1798414158,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1041591,
       "steam_games_hidden": true,
@@ -49386,16 +48777,6 @@
       "steam_id": "76561198961247689",
       "total_matches": 582
     },
-    "1056541": {
-      "alias": "YOUMORREU",
-      "br_source": "alias_history",
-      "last_match_date": 1798346677,
-      "last_seen_online_ts": 0,
-      "max_elo": 1041,
-      "profile_id": 1056541,
-      "steam_id": "76561198064149997",
-      "total_matches": 903
-    },
     "1062103": {
       "alias": "t.t",
       "avatar_url": "https://avatars.steamstatic.com/d7f514574ccd76a51bf4b590add5cc44ff5cd01e_medium.jpg",
@@ -49424,12 +48805,12 @@
       "alias": "ISYPatch",
       "avatar_url": "https://avatars.steamstatic.com/7739d841bfd53555192846d349d00cd102ae1bfe_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798317647,
+      "last_match_date": 1798422271,
       "last_seen_online_ts": 0,
       "max_elo": 1000,
       "profile_id": 1067293,
       "steam_id": "76561198241238722",
-      "total_matches": 559
+      "total_matches": 567
     },
     "106869": {
       "alias": "Micaelis",
@@ -49448,8 +48829,8 @@
       "avatar_url": "https://avatars.steamstatic.com/0d9ef6aee58ce985c546a8985bc6a5bf3d47b268_medium.jpg",
       "br_source": "alias_history",
       "current_alias": "Petista é td burro",
-      "last_match_date": 1798413791,
-      "last_seen_online_ts": 1798418124,
+      "last_match_date": 1798425190,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1000,
       "profile_id": 1070574,
       "steam_id": "76561198015380666",
@@ -49459,16 +48840,16 @@
       "alias": "GianJack",
       "avatar_url": "https://avatars.steamstatic.com/a26a2aa52e4c995158db51e3c11b49038ac8f48e_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798418869,
+      "last_match_date": 1798425411,
       "last_seen_ingame_ts": 1795115200,
       "last_seen_ingame_webapi_ts": 1798417224,
-      "last_seen_online_ts": 1798419024,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1287,
       "profile_id": 1073970,
       "steam_games_hidden": false,
       "steam_gd_checked_ts": 1795484556,
       "steam_id": "76561199439739714",
-      "total_matches": 1991
+      "total_matches": 1994
     },
     "1074099": {
       "alias": "GbSLI",
@@ -49497,13 +48878,13 @@
       "alias": "Chito8785",
       "avatar_url": "https://avatars.steamstatic.com/ce0cdfc1f78ca16d23bd84cc8b7eaccac57b3ba5_medium.jpg",
       "br_source": "alias_history",
-      "last_match_date": 1798261526,
-      "last_seen_ingame_webapi_ts": 1798258177,
-      "last_seen_online_ts": 1798418124,
+      "last_match_date": 1798427567,
+      "last_seen_ingame_webapi_ts": 1798425098,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1091,
       "profile_id": 108355,
       "steam_id": "76561198075362055",
-      "total_matches": 158
+      "total_matches": 160
     },
     "1086495": {
       "alias": "kamirk",
@@ -49569,7 +48950,7 @@
       "current_alias": "PRN_FPS -_-",
       "last_match_date": 1797969726,
       "last_seen_ingame_webapi_ts": 1798384097,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1095781,
       "steam_id": "76561198846390191",
@@ -49581,7 +48962,7 @@
       "br_source": "open_data_matches",
       "last_match_date": 1797970497,
       "last_seen_ingame_webapi_ts": 1798415901,
-      "last_seen_online_ts": 1798419024,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1000,
       "profile_id": 110281,
       "steam_id": "76561199005805929",
@@ -49592,7 +48973,7 @@
       "avatar_url": "https://avatars.steamstatic.com/dc11375b808e3ecfb140197756406b5a9722c698_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1797217205,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1110,
       "profile_id": 110317,
       "steam_games_hidden": true,
@@ -49616,12 +48997,12 @@
       "avatar_url": "https://avatars.steamstatic.com/3a7acdb86f03ec352fd39000092476b6abd104ae_medium.jpg",
       "br_source": "manual_other_br",
       "flag_country": "us",
-      "last_match_date": 1798251332,
+      "last_match_date": 1798423065,
       "last_seen_online_ts": 1798418124,
       "max_elo": 1000,
       "profile_id": 110593,
       "steam_id": "76561198414864681",
-      "total_matches": 883
+      "total_matches": 884
     },
     "1107913": {
       "alias": "LordClaus",
@@ -49630,21 +49011,11 @@
       "last_match_date": 1797652795,
       "last_seen_ingame_ts": 1795194799,
       "last_seen_ingame_webapi_ts": 1798410965,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1134,
       "profile_id": 1107913,
       "steam_id": "76561198205024009",
       "total_matches": 278
-    },
-    "11112": {
-      "alias": "RazumAzul",
-      "br_source": "alias_history",
-      "last_match_date": 1798071399,
-      "last_seen_online_ts": 0,
-      "max_elo": 1082,
-      "profile_id": 11112,
-      "steam_id": "76561198024371602",
-      "total_matches": 228
     },
     "1113578": {
       "alias": ".",
@@ -49664,8 +49035,8 @@
       "br_source": "alias_history",
       "current_alias": "Dot[Rec.Hk]",
       "last_match_date": 1797392511,
-      "last_seen_ingame_webapi_ts": 1798330051,
-      "last_seen_online_ts": 1798339032,
+      "last_seen_ingame_webapi_ts": 1798424798,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1045,
       "profile_id": 1114613,
       "steam_id": "76561198003001806",
@@ -49720,13 +49091,13 @@
       "alias": "✬✬✬ VBelotto",
       "avatar_url": "https://avatars.steamstatic.com/3206e822354b4769c1af7f96d2d6400313e5d445_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798417629,
+      "last_match_date": 1798423953,
       "last_seen_ingame_webapi_ts": 1798408444,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1000,
       "profile_id": 1120507,
       "steam_id": "76561198369341765",
-      "total_matches": 549
+      "total_matches": 550
     },
     "1123904": {
       "alias": "Major Firmino",
@@ -49738,16 +49109,6 @@
       "profile_id": 1123904,
       "steam_id": "76561198012874973",
       "total_matches": 74
-    },
-    "1123905": {
-      "alias": "Wintermute",
-      "br_source": "alias_history",
-      "last_match_date": 1797362481,
-      "last_seen_online_ts": 0,
-      "max_elo": 1049,
-      "profile_id": 1123905,
-      "steam_id": "76561198020133377",
-      "total_matches": 722
     },
     "1127202": {
       "alias": "Zeus",
@@ -49761,17 +49122,6 @@
       "steam_gd_checked_ts": 1795377131,
       "steam_id": "76561199387616471",
       "total_matches": 291
-    },
-    "1134857": {
-      "alias": "guilhermemariano20",
-      "br_source": "alias_history",
-      "current_alias": "Minas Tirith",
-      "last_match_date": 1798350140,
-      "last_seen_online_ts": 0,
-      "max_elo": 1209,
-      "profile_id": 1134857,
-      "steam_id": "76561198818470958",
-      "total_matches": 2168
     },
     "1135051": {
       "alias": "Hoo Lee Sheet",
@@ -49789,16 +49139,16 @@
       "alias": "KS",
       "avatar_url": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "br_source": "open_data_matches",
-      "last_match_date": 1798393272,
+      "last_match_date": 1798421050,
       "last_seen_ingame_ts": 1795145393,
       "last_seen_ingame_webapi_ts": 1798413501,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1043,
       "profile_id": 1135322,
       "steam_games_hidden": false,
       "steam_gd_checked_ts": 1795198463,
       "steam_id": "76561199557427423",
-      "total_matches": 275
+      "total_matches": 278
     },
     "1135750": {
       "alias": "checkmate",
@@ -49807,7 +49157,7 @@
       "last_match_date": 1797670540,
       "last_seen_ingame_ts": 1795150361,
       "last_seen_ingame_webapi_ts": 1797832000,
-      "last_seen_online_ts": 1797842166,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1067,
       "profile_id": 1135750,
       "steam_games_hidden": true,
@@ -49815,25 +49165,13 @@
       "steam_id": "76561197976616267",
       "total_matches": 181
     },
-    "1136396": {
-      "alias": "LFSK8",
-      "avatar_url": "https://avatars.steamstatic.com/2dfa0d79e820b4e23d15d2464fd736c25900b804_medium.jpg",
-      "br_source": "open_data_lb",
-      "last_match_date": 1797104338,
-      "last_seen_ingame_webapi_ts": 1797117914,
-      "last_seen_online_ts": 1797758319,
-      "max_elo": 913,
-      "profile_id": 1136396,
-      "steam_id": "76561199056086587",
-      "total_matches": 448
-    },
     "11376": {
       "alias": "Fantasma2000",
       "avatar_url": "https://avatars.steamstatic.com/9756cc57ed4ffe27984293b4d821926bb1117702_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1797355771,
       "last_seen_ingame_webapi_ts": 1798343012,
-      "last_seen_online_ts": 1798417825,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1083,
       "profile_id": 11376,
       "steam_games_hidden": false,
@@ -49899,16 +49237,6 @@
       "steam_id": "76561199055383287",
       "total_matches": 75
     },
-    "1156831": {
-      "alias": "DAk120",
-      "br_source": "alias_history",
-      "last_match_date": 1798346085,
-      "last_seen_online_ts": 0,
-      "max_elo": 1348,
-      "profile_id": 1156831,
-      "steam_id": "76561198135522044",
-      "total_matches": 440
-    },
     "1157401": {
       "alias": "F.E.B_BRASIL_COH",
       "avatar_url": "https://avatars.steamstatic.com/fe962656be8c3923fcf37ff3e56386c508ab9417_medium.jpg",
@@ -49919,16 +49247,6 @@
       "profile_id": 1157401,
       "steam_id": "76561198096999667",
       "total_matches": 186
-    },
-    "1162890": {
-      "alias": "Fauzix",
-      "br_source": "alias_history",
-      "last_match_date": 1797690674,
-      "last_seen_online_ts": 0,
-      "max_elo": 1373,
-      "profile_id": 1162890,
-      "steam_id": "76561198117168962",
-      "total_matches": 543
     },
     "1169231": {
       "alias": "Baby Shark",
@@ -49952,46 +49270,23 @@
       "steam_id": "76561198849162463",
       "total_matches": 1882
     },
-    "11710": {
-      "alias": "Correia",
-      "br_source": "alias_history",
-      "last_match_date": 1797709137,
-      "last_seen_online_ts": 0,
-      "max_elo": 1585,
-      "profile_id": 11710,
-      "steam_id": "76561198129851471",
-      "total_matches": 440
-    },
     "1171910": {
       "alias": "sYNC",
       "avatar_url": "https://avatars.steamstatic.com/956eae287ff124247e0a8b86ec5780c725281000_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1797970426,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 978,
       "profile_id": 1171910,
       "steam_id": "76561198045211041",
       "total_matches": 297
-    },
-    "1172044": {
-      "alias": "Krizak",
-      "avatar_url": "https://avatars.steamstatic.com/edff92c2e33c7c942a8240b777123f5acbe9546e_medium.jpg",
-      "br_source": "open_data_matches",
-      "last_match_date": 1797108051,
-      "last_seen_ingame_ts": 1795132094,
-      "last_seen_ingame_webapi_ts": 1798380116,
-      "last_seen_online_ts": 1798401672,
-      "max_elo": 984,
-      "profile_id": 1172044,
-      "steam_id": "76561198046271806",
-      "total_matches": 263
     },
     "1176897": {
       "alias": "kombokilll",
       "avatar_url": "https://avatars.steamstatic.com/abec156217d320824ec12d1e9dace8070369dd85_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1797446248,
-      "last_seen_online_ts": 1798173775,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1014,
       "profile_id": 1176897,
       "steam_id": "76561198102931549",
@@ -50012,22 +49307,12 @@
       "steam_id": "76561199498924314",
       "total_matches": 37
     },
-    "1178218": {
-      "alias": "joauleonardo",
-      "br_source": "alias_history",
-      "last_match_date": 1798128843,
-      "last_seen_online_ts": 0,
-      "max_elo": 1938,
-      "profile_id": 1178218,
-      "steam_id": "76561199219878733",
-      "total_matches": 2970
-    },
     "1180172": {
       "alias": "Micaelzudo",
       "avatar_url": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1798406033,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1180172,
       "steam_games_hidden": true,
@@ -50204,14 +49489,14 @@
       "alias": "KANDEAS",
       "avatar_url": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798342109,
+      "last_match_date": 1798424074,
       "last_seen_online_ts": 1798343312,
       "max_elo": 954,
       "profile_id": 1203490,
       "steam_games_hidden": true,
       "steam_gd_checked_ts": 1795305821,
       "steam_id": "76561198048730251",
-      "total_matches": 277
+      "total_matches": 279
     },
     "1205647": {
       "alias": "sanctusflamen",
@@ -50265,7 +49550,7 @@
       "br_source": "open_data_lb",
       "current_alias": "Ffner",
       "last_match_date": 1797905016,
-      "last_seen_online_ts": 1798417825,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1071,
       "profile_id": 1209303,
       "steam_games_hidden": true,
@@ -50297,27 +49582,13 @@
       "steam_id": "76561199481091199",
       "total_matches": 115
     },
-    "1213403": {
-      "alias": "KV1 (Smurf: Baldi)",
-      "br_source": "open_data_lb",
-      "last_match_date": 1798341220,
-      "last_seen_ingame_ts": 1795194799,
-      "last_seen_ingame_webapi_ts": 1797190393,
-      "last_seen_online_ts": 1797189089,
-      "max_elo": 1170,
-      "profile_id": 1213403,
-      "steam_games_hidden": false,
-      "steam_gd_checked_ts": 1795201503,
-      "steam_id": "76561199827505463",
-      "total_matches": 825
-    },
     "1213751": {
       "alias": "Zera",
       "avatar_url": "https://avatars.steamstatic.com/b2c0f6ee35e24dd0c577dfc3d873ea005e0da8c2_medium.jpg",
       "br_source": "open_data_lb",
       "current_alias": "4 Queijos",
       "last_match_date": 1798391196,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1044,
       "profile_id": 1213751,
       "steam_games_hidden": true,
@@ -50329,19 +49600,19 @@
       "alias": "VFzada",
       "avatar_url": "https://avatars.steamstatic.com/b3e733d393678ff0cd4e8a296173de7b5914e3ab_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1797904626,
+      "last_match_date": 1798419223,
       "last_seen_online_ts": 0,
       "max_elo": 981,
       "profile_id": 1213971,
       "steam_id": "76561198352389639",
-      "total_matches": 278
+      "total_matches": 283
     },
     "1214004": {
       "alias": "Major Caveira",
       "avatar_url": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1798403759,
-      "last_seen_online_ts": 1798407844,
+      "last_seen_online_ts": 1798427199,
       "max_elo": 1013,
       "profile_id": 1214004,
       "steam_games_hidden": true,
@@ -50349,33 +49620,13 @@
       "steam_id": "76561198854581943",
       "total_matches": 835
     },
-    "1216477": {
-      "alias": "FinalGATE-2",
-      "br_source": "alias_history",
-      "last_match_date": 1798344696,
-      "last_seen_online_ts": 0,
-      "max_elo": 1417,
-      "profile_id": 1216477,
-      "steam_id": "76561199105792679",
-      "total_matches": 1096
-    },
-    "1216912": {
-      "alias": "[KoFu] Might_lloll",
-      "br_source": "alias_history",
-      "last_match_date": 1798328560,
-      "last_seen_online_ts": 0,
-      "max_elo": 1393,
-      "profile_id": 1216912,
-      "steam_id": "76561198269605156",
-      "total_matches": 889
-    },
     "1218239": {
       "alias": "pão",
       "avatar_url": "https://avatars.steamstatic.com/917566a4b162eb898563e321b33716c116620432_medium.jpg",
       "br_source": "alias_history",
-      "last_match_date": 1798127243,
+      "last_match_date": 1798417636,
       "last_seen_ingame_webapi_ts": 1798414701,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1112,
       "profile_id": 1218239,
       "steam_id": "76561198261262754",
@@ -50399,7 +49650,7 @@
       "last_match_date": 1797905968,
       "last_seen_ingame_ts": 1795197263,
       "last_seen_ingame_webapi_ts": 1798418124,
-      "last_seen_online_ts": 1798417825,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1230,
       "profile_id": 1218872,
       "steam_id": "76561198262550192",
@@ -50446,23 +49697,13 @@
       "avatar_url": "https://avatars.steamstatic.com/65a404a8b459694cd2d9e7a84f906c5f6da19b51_medium.jpg",
       "br_source": "open_data_matches",
       "last_match_date": 1797807967,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1085,
       "profile_id": 1221687,
       "steam_games_hidden": true,
       "steam_gd_checked_ts": 1795382028,
       "steam_id": "76561198067095015",
       "total_matches": 207
-    },
-    "122829": {
-      "alias": "Guardiola de Peruca",
-      "br_source": "alias_history",
-      "last_match_date": 1798380021,
-      "last_seen_online_ts": 0,
-      "max_elo": 1131,
-      "profile_id": 122829,
-      "steam_id": "76561198061075119",
-      "total_matches": 1659
     },
     "1228444": {
       "alias": "321Zac SKINS",
@@ -50483,7 +49724,7 @@
       "last_match_date": 1797811825,
       "last_seen_ingame_ts": 1795495277,
       "last_seen_ingame_webapi_ts": 1798417524,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1256,
       "profile_id": 1228682,
       "steam_id": "76561198077573287",
@@ -50496,7 +49737,7 @@
       "last_match_date": 1798262300,
       "last_seen_ingame_ts": 1795135870,
       "last_seen_ingame_webapi_ts": 1798412465,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1229124,
       "steam_games_hidden": false,
@@ -50510,7 +49751,7 @@
       "br_source": "steam_friends_br",
       "last_match_date": 1798341941,
       "last_seen_ingame_webapi_ts": 1798390584,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1217,
       "profile_id": 1230581,
       "steam_id": "76561198354806744",
@@ -50522,24 +49763,14 @@
       "br_source": "open_data_matches",
       "last_match_date": 1798344344,
       "last_seen_ingame_ts": 1795138571,
-      "last_seen_ingame_webapi_ts": 1798323854,
-      "last_seen_online_ts": 1798419024,
+      "last_seen_ingame_webapi_ts": 1798424798,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1083,
       "profile_id": 12320,
       "steam_games_hidden": false,
       "steam_gd_checked_ts": 1795203004,
       "steam_id": "76561198086816865",
       "total_matches": 41
-    },
-    "12326": {
-      "alias": "HEROI",
-      "br_source": "alias_history",
-      "last_match_date": 1797176697,
-      "last_seen_online_ts": 0,
-      "max_elo": 1049,
-      "profile_id": 12326,
-      "steam_id": "76561199046113981",
-      "total_matches": 271
     },
     "1242273": {
       "alias": "LeoCoSi",
@@ -50602,7 +49833,7 @@
       "last_match_date": 1798341940,
       "last_seen_ingame_ts": 1795495277,
       "last_seen_ingame_webapi_ts": 1798386892,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1247230,
       "steam_games_hidden": false,
@@ -50610,45 +49841,13 @@
       "steam_id": "76561198351347890",
       "total_matches": 172
     },
-    "124729": {
-      "alias": "Mawll",
-      "br_source": "alias_history",
-      "last_match_date": 1797990074,
-      "last_seen_online_ts": 0,
-      "max_elo": 1089,
-      "profile_id": 124729,
-      "steam_id": "76561198015179885",
-      "total_matches": 746
-    },
-    "12522": {
-      "alias": "Caramez",
-      "br_source": "alias_history",
-      "last_match_date": 1797967221,
-      "last_seen_online_ts": 0,
-      "max_elo": 1383,
-      "profile_id": 12522,
-      "steam_id": "76561198108513961",
-      "total_matches": 4514
-    },
-    "1252534": {
-      "alias": "Baldi",
-      "br_source": "open_data_lb",
-      "last_match_date": 1798336514,
-      "last_seen_online_ts": 1797357889,
-      "max_elo": 1225,
-      "profile_id": 1252534,
-      "steam_games_hidden": true,
-      "steam_gd_checked_ts": 1795465211,
-      "steam_id": "76561197986354381",
-      "total_matches": 459
-    },
     "1253798": {
       "alias": "Rexona",
       "avatar_url": "https://avatars.steamstatic.com/8896fe2a855fbb58ff1950e505477baefe5744ca_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1797793123,
       "last_seen_ingame_webapi_ts": 1798379516,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1253798,
       "steam_id": "76561198026559966",
@@ -50661,7 +49860,7 @@
       "last_match_date": 1797284117,
       "last_seen_ingame_ts": 1795191733,
       "last_seen_ingame_webapi_ts": 1798382216,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1257087,
       "steam_id": "76561198452502623",
@@ -50672,7 +49871,7 @@
       "avatar_url": "https://avatars.steamstatic.com/939f82b7034a86f4387cce78b4722fb45296c319_medium.jpg",
       "br_source": "open_data_matches",
       "last_match_date": 1797811881,
-      "last_seen_online_ts": 1798396453,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1048,
       "profile_id": 1261562,
       "steam_id": "76561199671133327",
@@ -50694,7 +49893,7 @@
       "avatar_url": "https://avatars.steamstatic.com/97617cb87be9f86a0169fd083677f22562f1b520_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1798387233,
-      "last_seen_online_ts": 1798402272,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1262347,
       "steam_id": "76561199127911600",
@@ -50706,7 +49905,7 @@
       "br_source": "open_data_lb",
       "current_alias": "Moura216",
       "last_match_date": 1797990074,
-      "last_seen_online_ts": 1798407844,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 126239,
       "steam_games_hidden": true,
@@ -50795,21 +49994,11 @@
       "br_source": "alias_history",
       "last_match_date": 1798316622,
       "last_seen_ingame_webapi_ts": 1798409465,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1058,
       "profile_id": 1273432,
       "steam_id": "76561198048574068",
       "total_matches": 369
-    },
-    "1279100": {
-      "alias": "Tiagod",
-      "br_source": "alias_history",
-      "last_match_date": 1798315209,
-      "last_seen_online_ts": 0,
-      "max_elo": 1151,
-      "profile_id": 1279100,
-      "steam_id": "76561198117204290",
-      "total_matches": 679
     },
     "1279710": {
       "alias": "davinasc.40",
@@ -50822,16 +50011,6 @@
       "profile_id": 1279710,
       "steam_id": "76561198985428623",
       "total_matches": 27
-    },
-    "128231": {
-      "alias": "E5p4rTaN0",
-      "br_source": "alias_history",
-      "last_match_date": 1798345453,
-      "last_seen_online_ts": 0,
-      "max_elo": 1045,
-      "profile_id": 128231,
-      "steam_id": "76561198022850599",
-      "total_matches": 2855
     },
     "1282829": {
       "alias": "Dr Christian Troy",
@@ -50852,7 +50031,7 @@
       "br_source": "open_data_lb",
       "last_match_date": 1798087752,
       "last_seen_ingame_webapi_ts": 1798086487,
-      "last_seen_online_ts": 1798087386,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1046,
       "profile_id": 128365,
       "steam_games_hidden": false,
@@ -50887,14 +50066,14 @@
       "alias": "Albe.sks",
       "avatar_url": "https://avatars.steamstatic.com/f7cb1e14b7a80cf0258cfce7ed15293353f14c14_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798416340,
+      "last_match_date": 1798419779,
       "last_seen_online_ts": 1798417825,
       "max_elo": 1000,
       "profile_id": 1285189,
       "steam_games_hidden": true,
       "steam_gd_checked_ts": 1795471319,
       "steam_id": "76561198026862041",
-      "total_matches": 666
+      "total_matches": 667
     },
     "1285477": {
       "alias": "Draco",
@@ -50975,7 +50154,7 @@
       "br_source": "relic_sa_lb",
       "current_alias": "ROCHLADE",
       "last_match_date": 1797603082,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1077,
       "profile_id": 128789,
       "steam_games_hidden": true,
@@ -51046,7 +50225,7 @@
       "br_source": "alias_history",
       "last_match_date": 1797178928,
       "last_seen_ingame_webapi_ts": 1798381017,
-      "last_seen_online_ts": 1798417825,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1020,
       "profile_id": 1293382,
       "steam_id": "76561198795866795",
@@ -51077,16 +50256,6 @@
       "steam_id": "76561198044377151",
       "total_matches": 351
     },
-    "1295138": {
-      "alias": "Salïty",
-      "br_source": "alias_history",
-      "last_match_date": 1798056262,
-      "last_seen_online_ts": 0,
-      "max_elo": 1397,
-      "profile_id": 1295138,
-      "steam_id": "76561198959730121",
-      "total_matches": 1174
-    },
     "1295461": {
       "alias": "matklug",
       "avatar_url": "https://avatars.steamstatic.com/491d99dd8ec806af6011cbeb54c94361b159d001_medium.jpg",
@@ -51094,7 +50263,7 @@
       "last_match_date": 1798316622,
       "last_seen_ingame_ts": 1795188956,
       "last_seen_ingame_webapi_ts": 1798418424,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1059,
       "profile_id": 1295461,
       "steam_games_hidden": false,
@@ -51107,7 +50276,7 @@
       "avatar_url": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1798412270,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 998,
       "profile_id": 1297284,
       "steam_games_hidden": true,
@@ -51128,33 +50297,13 @@
       "steam_id": "76561198027869465",
       "total_matches": 43
     },
-    "1297821": {
-      "alias": "General Winter (Smurf: General Winter)",
-      "br_source": "alias_history",
-      "last_match_date": 1797638348,
-      "last_seen_online_ts": 0,
-      "max_elo": 1792,
-      "profile_id": 1297821,
-      "steam_id": "76561198722284920",
-      "total_matches": 703
-    },
-    "1297870": {
-      "alias": "AVESTRUZ TE SEDUZ",
-      "br_source": "open_data_lb",
-      "last_match_date": 1797556951,
-      "last_seen_online_ts": 0,
-      "max_elo": 1305,
-      "profile_id": 1297870,
-      "steam_id": "76561198047131936",
-      "total_matches": 1927
-    },
     "1299957": {
       "alias": "Caxeta",
       "avatar_url": "https://avatars.steamstatic.com/7bcf6c3f68343da04c81aea7ca1722e7f8b637d6_medium.jpg",
       "br_source": "steam_friends_hop2_br",
       "last_match_date": 1797327907,
       "last_seen_ingame_webapi_ts": 1798331358,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 0,
       "profile_id": 1299957,
       "steam_id": "76561198083752211",
@@ -51165,7 +50314,7 @@
       "avatar_url": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1798251737,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 958,
       "profile_id": 1302538,
       "steam_games_hidden": true,
@@ -51188,7 +50337,7 @@
       "alias": "snykard",
       "avatar_url": "https://avatars.steamstatic.com/ca65ae12a4145ce59148ca5c6c06ea2f37592729_medium.jpg",
       "br_source": "alias_history",
-      "last_match_date": 1797993622,
+      "last_match_date": 1798398955,
       "last_seen_online_ts": 0,
       "max_elo": 1000,
       "profile_id": 1303108,
@@ -51206,18 +50355,6 @@
       "profile_id": 1303260,
       "steam_id": "76561198106946754",
       "total_matches": 19
-    },
-    "1304125": {
-      "alias": "LordBaconBR",
-      "br_source": "open_data_lb",
-      "last_match_date": 1797857733,
-      "last_seen_online_ts": 1795707670,
-      "max_elo": 1012,
-      "profile_id": 1304125,
-      "steam_games_hidden": true,
-      "steam_gd_checked_ts": 1795453031,
-      "steam_id": "76561199482244877",
-      "total_matches": 874
     },
     "1305431": {
       "alias": "Sarodimista",
@@ -51314,23 +50451,13 @@
       "steam_id": "76561198187613078",
       "total_matches": 481
     },
-    "1318162": {
-      "alias": "General Winter (Smurf: General Winter)",
-      "br_source": "alias_history",
-      "last_match_date": 1797345488,
-      "last_seen_online_ts": 0,
-      "max_elo": 1863,
-      "profile_id": 1318162,
-      "steam_id": "76561198708550887",
-      "total_matches": 644
-    },
     "1319559": {
       "alias": "BaconzitoS",
       "avatar_url": "https://avatars.steamstatic.com/f542652f55739c869852cf8632268a3cee91ffbd_medium.jpg",
       "br_source": "steam_friends_br",
       "last_match_date": 1797648954,
       "last_seen_ingame_webapi_ts": 1798411266,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1319559,
       "steam_id": "76561197998227493",
@@ -51354,7 +50481,7 @@
       "br_source": "alias_history",
       "current_alias": "School of Rock",
       "last_match_date": 1798128670,
-      "last_seen_online_ts": 1798417825,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1323708,
       "steam_id": "76561197985886312",
@@ -51389,8 +50516,8 @@
       "br_source": "open_data_matches",
       "last_match_date": 1797695440,
       "last_seen_ingame_ts": 1795184990,
-      "last_seen_ingame_webapi_ts": 1798335640,
-      "last_seen_online_ts": 1798354126,
+      "last_seen_ingame_webapi_ts": 1798424798,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1048,
       "profile_id": 1324869,
       "steam_id": "76561198320719836",
@@ -51425,7 +50552,7 @@
       "last_match_date": 1797986435,
       "last_seen_ingame_ts": 1795137670,
       "last_seen_ingame_webapi_ts": 1798414101,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 963,
       "profile_id": 1326632,
       "steam_games_hidden": false,
@@ -51471,16 +50598,6 @@
       "steam_id": "76561198063600378",
       "total_matches": 98
     },
-    "1330031": {
-      "alias": "Thinkker",
-      "br_source": "alias_history",
-      "last_match_date": 1798257320,
-      "last_seen_online_ts": 0,
-      "max_elo": 1255,
-      "profile_id": 1330031,
-      "steam_id": "76561198076583881",
-      "total_matches": 516
-    },
     "1331590": {
       "alias": "Nelso Pique",
       "avatar_url": "https://avatars.steamstatic.com/07e67fcfd2dd4165169d1ad59fc564bd9262dc1e_medium.jpg",
@@ -51488,7 +50605,7 @@
       "current_alias": "Pig Nelso",
       "last_match_date": 1797710764,
       "last_seen_ingame_webapi_ts": 1798409766,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1045,
       "profile_id": 1331590,
       "steam_id": "76561198407064812",
@@ -51542,16 +50659,6 @@
       "steam_id": "76561198156539043",
       "total_matches": 5
     },
-    "13450": {
-      "alias": "7 DIVISAO PHANTOM",
-      "br_source": "alias_history",
-      "last_match_date": 1798327383,
-      "last_seen_online_ts": 0,
-      "max_elo": 1050,
-      "profile_id": 13450,
-      "steam_id": "76561198284234077",
-      "total_matches": 4179
-    },
     "1346160": {
       "alias": "IZI",
       "avatar_url": "https://avatars.steamstatic.com/ed1e11bb3143b9d0d3db581c8befea617650fa9f_medium.jpg",
@@ -51563,26 +50670,6 @@
       "steam_id": "76561198039712637",
       "total_matches": 519
     },
-    "135138": {
-      "alias": "WeliWest",
-      "br_source": "alias_history",
-      "last_match_date": 1798231227,
-      "last_seen_online_ts": 0,
-      "max_elo": 1007,
-      "profile_id": 135138,
-      "steam_id": "76561198028166152",
-      "total_matches": 593
-    },
-    "13516": {
-      "alias": "NEBADON",
-      "br_source": "alias_history",
-      "last_match_date": 1798242962,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 13516,
-      "steam_id": "76561198000943380",
-      "total_matches": 2456
-    },
     "1359516": {
       "alias": "DetonaitorV1",
       "avatar_url": "https://avatars.steamstatic.com/9be2bdd8bf7286d54fbad7cc853264f0537e23a4_medium.jpg",
@@ -51590,7 +50677,7 @@
       "last_match_date": 1797799664,
       "last_seen_ingame_ts": 1795516007,
       "last_seen_ingame_webapi_ts": 1798414701,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1000,
       "profile_id": 1359516,
       "steam_games_hidden": false,
@@ -51604,7 +50691,7 @@
       "br_source": "alias_history",
       "last_match_date": 1798261532,
       "last_seen_ingame_webapi_ts": 1798414101,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1090,
       "profile_id": 1361626,
       "steam_id": "76561198155881999",
@@ -51650,8 +50737,8 @@
       "br_source": "open_data_lb",
       "last_match_date": 1798253208,
       "last_seen_ingame_ts": 1795188956,
-      "last_seen_ingame_webapi_ts": 1798403858,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_ingame_webapi_ts": 1798425698,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1041,
       "profile_id": 137848,
       "steam_id": "76561198083666457",
@@ -51673,7 +50760,7 @@
       "avatar_url": "https://avatars.steamstatic.com/af6a683a6b239c01e7d3c9ce9b67814286e42a81_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1798006732,
-      "last_seen_online_ts": 1798358410,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1380462,
       "steam_games_hidden": true,
@@ -51710,12 +50797,12 @@
       "alias": "Freak2805",
       "avatar_url": "https://avatars.steamstatic.com/8dfe278c7493b6984540e57ecd57b791df13841e_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798329461,
+      "last_match_date": 1798427831,
       "last_seen_online_ts": 0,
       "max_elo": 1180,
       "profile_id": 1383062,
       "steam_id": "76561198029447360",
-      "total_matches": 765
+      "total_matches": 768
     },
     "1385115": {
       "alias": "Lvas",
@@ -51758,7 +50845,7 @@
       "avatar_url": "https://avatars.steamstatic.com/f7a4eaad09c07c142656b364b7b94d046ff31fd3_medium.jpg",
       "br_source": "steam_friends_br",
       "last_match_date": 1797734717,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1388456,
       "steam_id": "76561197991872201",
@@ -51815,23 +50902,13 @@
       "steam_id": "76561198013876150",
       "total_matches": 162
     },
-    "1402500": {
-      "alias": "MiiNu <3",
-      "br_source": "alias_history",
-      "last_match_date": 1798297109,
-      "last_seen_online_ts": 0,
-      "max_elo": 1317,
-      "profile_id": 1402500,
-      "steam_id": "76561198274006807",
-      "total_matches": 243
-    },
     "1405513": {
       "alias": "VERTIGO",
       "avatar_url": "https://avatars.steamstatic.com/7fbab9bb9e64fea4d608a8cddab000c1f87ea55a_medium.jpg",
       "br_source": "open_data_matches",
       "last_match_date": 1798416982,
       "last_seen_ingame_webapi_ts": 1798415301,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426899,
       "max_elo": 1000,
       "profile_id": 1405513,
       "steam_id": "76561198891476688",
@@ -51856,7 +50933,7 @@
       "br_source": "alias_history",
       "last_match_date": 1797161620,
       "last_seen_ingame_webapi_ts": 1798418124,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 0,
       "profile_id": 1408995,
       "steam_id": "76561198039112632",
@@ -51877,12 +50954,12 @@
       "alias": "Osorkon",
       "avatar_url": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "br_source": "open_data_matches",
-      "last_match_date": 1798335594,
+      "last_match_date": 1798424031,
       "last_seen_online_ts": 0,
       "max_elo": 1000,
       "profile_id": 1413975,
       "steam_id": "76561199243081669",
-      "total_matches": 332
+      "total_matches": 336
     },
     "1414133": {
       "alias": "LAVIM",
@@ -52050,7 +51127,7 @@
       "br_source": "open_data_matches",
       "last_match_date": 1797793123,
       "last_seen_ingame_webapi_ts": 1797800464,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1436298,
       "steam_id": "76561198118590171",
@@ -52149,7 +51226,7 @@
       "br_source": "steam_friends_br",
       "last_match_date": 1797829291,
       "last_seen_ingame_webapi_ts": 1798351624,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1454704,
       "steam_id": "76561198015242836",
@@ -52160,7 +51237,7 @@
       "avatar_url": "https://avatars.steamstatic.com/69dfe45e0e0feafd6c16bba96e0f6526b994d079_medium.jpg",
       "br_source": "open_data_matches",
       "last_match_date": 1797392544,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1041,
       "profile_id": 1454779,
       "steam_games_hidden": true,
@@ -52175,7 +51252,7 @@
       "last_match_date": 1798419051,
       "last_seen_ingame_ts": 1795523058,
       "last_seen_ingame_webapi_ts": 1798414401,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1050,
       "profile_id": 1456842,
       "steam_id": "76561198272287621",
@@ -52194,23 +51271,13 @@
       "steam_id": "76561198081857594",
       "total_matches": 57
     },
-    "1461766": {
-      "alias": "Hugola",
-      "br_source": "alias_history",
-      "last_match_date": 1798318619,
-      "last_seen_online_ts": 0,
-      "max_elo": 1084,
-      "profile_id": 1461766,
-      "steam_id": "76561198067634756",
-      "total_matches": 63
-    },
     "1463040": {
       "alias": "Alicon",
       "avatar_url": "https://avatars.steamstatic.com/58ee55769a918f570db081b643dcf191c724a22e_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1798139980,
       "last_seen_ingame_webapi_ts": 1798405959,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1463040,
       "steam_id": "76561198332979804",
@@ -52255,16 +51322,6 @@
       "steam_id": "76561198012155119",
       "total_matches": 185
     },
-    "1467829": {
-      "alias": "XAMPUZINHO (Smurf: Xampoo)",
-      "br_source": "alias_history",
-      "last_match_date": 1797899653,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 1467829,
-      "steam_id": "76561198650067332",
-      "total_matches": 36
-    },
     "1468259": {
       "alias": "GOABorracheiro",
       "avatar_url": "https://avatars.steamstatic.com/f4673b2e905d446d7142fbb3b6b9d6b346219c85_medium.jpg",
@@ -52283,7 +51340,7 @@
       "br_source": "open_data_matches",
       "last_match_date": 1798256924,
       "last_seen_ingame_webapi_ts": 1798253289,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1476048,
       "steam_games_hidden": false,
@@ -52301,17 +51358,6 @@
       "profile_id": 1476162,
       "steam_id": "76561198213197036",
       "total_matches": 22
-    },
-    "1481879": {
-      "alias": "KaiserHuhn",
-      "avatar_url": "https://avatars.steamstatic.com/078f6b331192c45bd8141b675fdc00570cda5ab2_medium.jpg",
-      "br_source": "open_data_matches",
-      "last_match_date": 1797108718,
-      "last_seen_online_ts": 0,
-      "max_elo": 960,
-      "profile_id": 1481879,
-      "steam_id": "76561198022639770",
-      "total_matches": 1
     },
     "1481993": {
       "alias": "japawe",
@@ -52375,16 +51421,16 @@
       "alias": "L-Ricken",
       "avatar_url": "https://avatars.steamstatic.com/30c28b7d6eb3217d7076c99324be6663197ef7ea_medium.jpg",
       "br_source": "open_data_matches",
-      "last_match_date": 1798341126,
+      "last_match_date": 1798427599,
       "last_seen_ingame_ts": 1795526139,
-      "last_seen_ingame_webapi_ts": 1798338039,
-      "last_seen_online_ts": 1798383797,
+      "last_seen_ingame_webapi_ts": 1798424798,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1487795,
       "steam_games_hidden": true,
       "steam_gd_checked_ts": 1795462151,
       "steam_id": "76561198220271097",
-      "total_matches": 14
+      "total_matches": 17
     },
     "1490": {
       "alias": "CH1CK3NW1NGZ",
@@ -52427,7 +51473,7 @@
       "avatar_url": "https://avatars.steamstatic.com/883f2697f5b2dc4affda2d47eedc1cbec8cfb657_medium.jpg",
       "br_source": "open_data_matches",
       "last_match_date": 1798229782,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1000,
       "profile_id": 1492272,
       "steam_id": "76561198091365093",
@@ -52438,7 +51484,7 @@
       "avatar_url": "https://avatars.steamstatic.com/146825d00458a35fba5c2471071046da5eb2bed1_medium.jpg",
       "br_source": "open_data_matches",
       "last_match_date": 1798393694,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1000,
       "profile_id": 1492672,
       "steam_id": "76561198170819285",
@@ -52449,7 +51495,7 @@
       "avatar_url": "https://avatars.steamstatic.com/811ae56ae823b6e66540e453fbaab985f60fc5e8_medium.jpg",
       "br_source": "steam_friends_br",
       "last_match_date": 1797807931,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1047,
       "profile_id": 1492683,
       "steam_id": "76561198027571302",
@@ -52472,8 +51518,8 @@
       "avatar_url": "https://avatars.steamstatic.com/933860e5e7817b0fcb301f52c49fe266328fec3d_medium.jpg",
       "br_source": "open_data_matches",
       "last_match_date": 1797392511,
-      "last_seen_ingame_webapi_ts": 1798361515,
-      "last_seen_online_ts": 1798412765,
+      "last_seen_ingame_webapi_ts": 1798426599,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1492744,
       "steam_id": "76561199165808129",
@@ -52495,7 +51541,7 @@
       "avatar_url": "https://avatars.steamstatic.com/3f5e9daea59216d7fe13df4e031d3537580e5e21_medium.jpg",
       "br_source": "relic_custom_br",
       "last_match_date": 1798256373,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1071,
       "profile_id": 1493435,
       "steam_id": "76561198128555055",
@@ -52505,19 +51551,19 @@
       "alias": "Kastelan",
       "avatar_url": "https://avatars.steamstatic.com/7b900add7f70a3df5bf7f173225d820fa85e8b71_medium.jpg",
       "br_source": "open_data_matches",
-      "last_match_date": 1798419084,
-      "last_seen_online_ts": 1798418725,
+      "last_match_date": 1798427505,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1069,
       "profile_id": 1494080,
       "steam_id": "76561198207737645",
-      "total_matches": 54
+      "total_matches": 57
     },
     "1494205": {
       "alias": "KabulosoDF",
       "avatar_url": "https://avatars.steamstatic.com/ee05e21c6f54c9950c5674ace388ff8a4e63f61f_medium.jpg",
       "br_source": "open_data_matches",
       "last_match_date": 1798132828,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1494205,
       "steam_id": "76561199165683822",
@@ -52529,7 +51575,7 @@
       "br_source": "open_data_matches",
       "last_match_date": 1797546837,
       "last_seen_ingame_webapi_ts": 1798413501,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1053,
       "profile_id": 1494330,
       "steam_id": "76561198033261196",
@@ -52540,7 +51586,7 @@
       "avatar_url": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "br_source": "open_data_matches",
       "last_match_date": 1798065575,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 865,
       "profile_id": 1495934,
       "steam_id": "76561199806318579",
@@ -52564,7 +51610,7 @@
       "br_source": "open_data_matches",
       "last_match_date": 1798244740,
       "last_seen_ingame_webapi_ts": 1798410066,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1089,
       "profile_id": 1496219,
       "steam_id": "76561198365168287",
@@ -52586,24 +51632,24 @@
       "alias": "DEMONTERE",
       "avatar_url": "https://avatars.steamstatic.com/e57560614c2b999330274b7ab5319cf71beffb3e_medium.jpg",
       "br_source": "steam_friends_br",
-      "last_match_date": 1798314706,
+      "last_match_date": 1798423374,
       "last_seen_ingame_webapi_ts": 1798417825,
       "last_seen_online_ts": 1798418725,
       "max_elo": 1065,
       "profile_id": 1496289,
       "steam_id": "76561197989832734",
-      "total_matches": 15
+      "total_matches": 17
     },
     "1496984": {
       "alias": "Viking",
       "avatar_url": "https://avatars.steamstatic.com/ec470f014c9898db00d1f12ff42b020738ce6854_medium.jpg",
       "br_source": "steam_group_br",
-      "last_match_date": 1798417491,
-      "last_seen_online_ts": 1798418725,
+      "last_match_date": 1798426982,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1168,
       "profile_id": 1496984,
       "steam_id": "76561198076481066",
-      "total_matches": 24
+      "total_matches": 28
     },
     "1497576": {
       "alias": "Kommandant",
@@ -52611,7 +51657,7 @@
       "br_source": "open_data_matches",
       "last_match_date": 1797638741,
       "last_seen_ingame_webapi_ts": 1798224547,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1497576,
       "steam_id": "76561198992722559",
@@ -52644,13 +51690,13 @@
       "alias": "Oliveira",
       "avatar_url": "https://avatars.steamstatic.com/98725ebaf0ccac03fc3f91b8a1a859e797e8602d_medium.jpg",
       "br_source": "relic_sa_lb",
-      "last_match_date": 1798333618,
+      "last_match_date": 1798424211,
       "last_seen_ingame_webapi_ts": 1798418725,
       "last_seen_online_ts": 1798417825,
       "max_elo": 1084,
       "profile_id": 1499147,
       "steam_id": "76561199065721359",
-      "total_matches": 63
+      "total_matches": 77
     },
     "1499983": {
       "alias": "Zyzz Legacy",
@@ -52690,7 +51736,7 @@
       "avatar_url": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "br_source": "steam_group_br",
       "last_match_date": 1798229782,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1501306,
       "steam_id": "76561198867043905",
@@ -52713,7 +51759,7 @@
       "br_source": "open_data_matches",
       "last_match_date": 1798144809,
       "last_seen_ingame_webapi_ts": 1798331252,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1043,
       "profile_id": 1502161,
       "steam_id": "76561199002898642",
@@ -52770,7 +51816,7 @@
       "avatar_url": "https://avatars.steamstatic.com/46e6ed7bc4bbdf24b212f725b704b124e61bae2d_medium.jpg",
       "br_source": "open_data_matches",
       "last_match_date": 1798407980,
-      "last_seen_online_ts": 1798415601,
+      "last_seen_online_ts": 1798427199,
       "max_elo": 1017,
       "profile_id": 1505188,
       "steam_id": "76561199063105688",
@@ -52782,21 +51828,11 @@
       "br_source": "open_data_matches",
       "last_match_date": 1798254344,
       "last_seen_ingame_webapi_ts": 1798411865,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 1505572,
       "steam_id": "76561198088926980",
       "total_matches": 1
-    },
-    "15063": {
-      "alias": "WaffeR",
-      "br_source": "alias_history",
-      "last_match_date": 1798087752,
-      "last_seen_online_ts": 0,
-      "max_elo": 1043,
-      "profile_id": 15063,
-      "steam_id": "76561198017157095",
-      "total_matches": 1247
     },
     "15129": {
       "alias": "Smiloudont",
@@ -52810,16 +51846,6 @@
       "steam_gd_checked_ts": 1795316217,
       "steam_id": "76561198448198622",
       "total_matches": 387
-    },
-    "153485": {
-      "alias": "Juninho",
-      "br_source": "alias_history",
-      "last_match_date": 1798380021,
-      "last_seen_online_ts": 0,
-      "max_elo": 1153,
-      "profile_id": 153485,
-      "steam_id": "76561198060873557",
-      "total_matches": 321
     },
     "16028": {
       "alias": "galoManco",
@@ -52845,46 +51871,6 @@
       "steam_id": "76561198148061132",
       "total_matches": 765
     },
-    "16507": {
-      "alias": "Honest Copper Dealer (Honesto Vendedor De Cobre)",
-      "br_source": "alias_history",
-      "last_match_date": 1798375497,
-      "last_seen_online_ts": 0,
-      "max_elo": 1517,
-      "profile_id": 16507,
-      "steam_id": "76561198064299508",
-      "total_matches": 5069
-    },
-    "167270": {
-      "alias": "CPU - Wrong one to garden with",
-      "br_source": "alias_history",
-      "last_match_date": 1798310683,
-      "last_seen_online_ts": 0,
-      "max_elo": 1098,
-      "profile_id": 167270,
-      "steam_id": "76561198149193970",
-      "total_matches": 786
-    },
-    "16867": {
-      "alias": "Golden Cobra",
-      "br_source": "alias_history",
-      "last_match_date": 1798145813,
-      "last_seen_online_ts": 0,
-      "max_elo": 1583,
-      "profile_id": 16867,
-      "steam_id": "76561198874381986",
-      "total_matches": 6452
-    },
-    "1707": {
-      "alias": "Anhangá",
-      "br_source": "alias_history",
-      "last_match_date": 1798133527,
-      "last_seen_online_ts": 0,
-      "max_elo": 1389,
-      "profile_id": 1707,
-      "steam_id": "76561197998487466",
-      "total_matches": 9340
-    },
     "172356": {
       "alias": "ledwarden",
       "avatar_url": "https://avatars.steamstatic.com/44bd178a83cbc4bcbf8f68a66f7d3c3e5f446b41_medium.jpg",
@@ -52896,16 +51882,6 @@
       "profile_id": 172356,
       "steam_id": "76561198046181818",
       "total_matches": 839
-    },
-    "173761": {
-      "alias": "EUSOU",
-      "br_source": "alias_history",
-      "last_match_date": 1797555769,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 173761,
-      "steam_id": "76561198873253024",
-      "total_matches": 900
     },
     "175384": {
       "alias": "Dr.Eidel",
@@ -52947,7 +51923,7 @@
       "br_source": "open_data_matches",
       "last_match_date": 1798332351,
       "last_seen_ingame_webapi_ts": 1798412166,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1229,
       "profile_id": 18050,
       "steam_id": "76561198879175961",
@@ -52957,12 +51933,12 @@
       "alias": "War Daddy",
       "avatar_url": "https://avatars.steamstatic.com/2bb1d12afc91f0170ba8b6ac7e9e7789e77382b1_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1797793234,
+      "last_match_date": 1798389698,
       "last_seen_online_ts": 0,
       "max_elo": 1039,
       "profile_id": 183505,
       "steam_id": "76561198033504614",
-      "total_matches": 491
+      "total_matches": 493
     },
     "18699": {
       "alias": "RoG",
@@ -52998,38 +51974,6 @@
       "steam_id": "76561198007738668",
       "total_matches": 808
     },
-    "19747": {
-      "alias": "twitch.tv/luck22ai",
-      "br_source": "alias_history",
-      "last_match_date": 1798254709,
-      "last_seen_online_ts": 0,
-      "max_elo": 1424,
-      "profile_id": 19747,
-      "steam_id": "76561198058548575",
-      "total_matches": 1252
-    },
-    "197937": {
-      "alias": "Armaddin",
-      "br_source": "alias_history",
-      "last_match_date": 1798379366,
-      "last_seen_online_ts": 0,
-      "max_elo": 1547,
-      "profile_id": 197937,
-      "steam_id": "76561198066944603",
-      "total_matches": 1324
-    },
-    "19840": {
-      "alias": "[DOOM INTENSIFIES]",
-      "br_source": "open_data_matches",
-      "last_match_date": 1798322204,
-      "last_seen_online_ts": 1795653918,
-      "max_elo": 1286,
-      "profile_id": 19840,
-      "steam_games_hidden": true,
-      "steam_gd_checked_ts": 1795475396,
-      "steam_id": "76561197972423172",
-      "total_matches": 4875
-    },
     "20262": {
       "alias": "MADRUGA",
       "avatar_url": "https://avatars.steamstatic.com/180c76d45e34d97cc8d641c4635c86d358e9c628_medium.jpg",
@@ -53042,28 +51986,6 @@
       "steam_gd_checked_ts": 1795398449,
       "steam_id": "76561198010663263",
       "total_matches": 842
-    },
-    "20491": {
-      "alias": "Captan_Igor",
-      "avatar_url": "https://avatars.steamstatic.com/fe962656be8c3923fcf37ff3e56386c508ab9417_medium.jpg",
-      "br_source": "alias_history",
-      "last_match_date": 1797107526,
-      "last_seen_online_ts": 1798401973,
-      "max_elo": 1059,
-      "profile_id": 20491,
-      "steam_id": "76561198893359627",
-      "total_matches": 138
-    },
-    "20523": {
-      "alias": "Goa Trance Mix",
-      "br_source": "alias_history",
-      "current_alias": "Fire_Mushroom",
-      "last_match_date": 1798337327,
-      "last_seen_online_ts": 0,
-      "max_elo": 1081,
-      "profile_id": 20523,
-      "steam_id": "76561198044964084",
-      "total_matches": 2529
     },
     "20836": {
       "alias": "Tsunami",
@@ -53123,17 +52045,6 @@
       "steam_id": "76561198013380017",
       "total_matches": 21
     },
-    "212034": {
-      "alias": "XAPA KENTE",
-      "br_source": "alias_history",
-      "flag_country": "ca",
-      "last_match_date": 1798382947,
-      "last_seen_online_ts": 0,
-      "max_elo": 1343,
-      "profile_id": 212034,
-      "steam_id": "76561198207565088",
-      "total_matches": 4016
-    },
     "21255": {
       "alias": "Blue Six",
       "avatar_url": "https://avatars.steamstatic.com/d698b5a4a8b241d88705cc2dfef13ccc84b1d6b8_medium.jpg",
@@ -53146,16 +52057,6 @@
       "steam_gd_checked_ts": 1795485828,
       "steam_id": "76561198007696647",
       "total_matches": 966
-    },
-    "21639": {
-      "alias": "Tuzão, o Verme",
-      "br_source": "alias_history",
-      "last_match_date": 1797648726,
-      "last_seen_online_ts": 0,
-      "max_elo": 1032,
-      "profile_id": 21639,
-      "steam_id": "76561198003743715",
-      "total_matches": 221
     },
     "217817": {
       "alias": "GIOVANNA96_ADV",
@@ -53194,16 +52095,6 @@
       "profile_id": 21883,
       "steam_id": "76561198368569818",
       "total_matches": 30
-    },
-    "22246": {
-      "alias": "Açucar Macabro",
-      "br_source": "alias_history",
-      "last_match_date": 1798353678,
-      "last_seen_online_ts": 0,
-      "max_elo": 1333,
-      "profile_id": 22246,
-      "steam_id": "76561197971282128",
-      "total_matches": 3031
     },
     "22472": {
       "alias": "Annatar_BR",
@@ -53274,16 +52165,6 @@
       "steam_id": "76561198106929445",
       "total_matches": 4069
     },
-    "23250": {
-      "alias": "Nargoth",
-      "br_source": "alias_history",
-      "last_match_date": 1797648683,
-      "last_seen_online_ts": 0,
-      "max_elo": 1188,
-      "profile_id": 23250,
-      "steam_id": "76561198028378060",
-      "total_matches": 64
-    },
     "23278": {
       "alias": "Colidio",
       "avatar_url": "https://avatars.steamstatic.com/046fa2c99730f1cf9970273d053b4f6b435ce234_medium.jpg",
@@ -53309,16 +52190,6 @@
       "steam_id": "76561197985115203",
       "total_matches": 1791
     },
-    "24539": {
-      "alias": "VONPESTER",
-      "br_source": "alias_history",
-      "last_match_date": 1798087752,
-      "last_seen_online_ts": 0,
-      "max_elo": 1064,
-      "profile_id": 24539,
-      "steam_id": "76561198020353566",
-      "total_matches": 2118
-    },
     "247218": {
       "alias": "Roberto",
       "avatar_url": "https://avatars.steamstatic.com/3a1845ea098e12e3ca80410092df4ba3ed092ff7_medium.jpg",
@@ -53336,8 +52207,8 @@
       "br_source": "open_data_lb",
       "last_match_date": 1797711198,
       "last_seen_ingame_ts": 1795197198,
-      "last_seen_ingame_webapi_ts": 1798401372,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_ingame_webapi_ts": 1798427199,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1072,
       "profile_id": 24999,
       "steam_id": "76561198975314948",
@@ -53371,7 +52242,7 @@
       "br_source": "manual_other_br",
       "flag_country": "us",
       "last_match_date": 1798266479,
-      "last_seen_online_ts": 1798417825,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1066,
       "profile_id": 26237,
       "steam_id": "76561198036822207",
@@ -53384,7 +52255,7 @@
       "last_match_date": 1797808674,
       "last_seen_ingame_ts": 1795153124,
       "last_seen_ingame_webapi_ts": 1798409344,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1112,
       "profile_id": 26373,
       "steam_id": "76561198941629351",
@@ -53402,16 +52273,6 @@
       "steam_gd_checked_ts": 1795444489,
       "steam_id": "76561198071909183",
       "total_matches": 774
-    },
-    "27052": {
-      "alias": "gleison-luan",
-      "br_source": "alias_history",
-      "last_match_date": 1797386541,
-      "last_seen_online_ts": 0,
-      "max_elo": 1157,
-      "profile_id": 27052,
-      "steam_id": "76561199055548856",
-      "total_matches": 279
     },
     "27803": {
       "alias": "Thornen",
@@ -53446,27 +52307,6 @@
       "steam_id": "76561198006078129",
       "total_matches": 327
     },
-    "2821": {
-      "alias": "Shark",
-      "br_source": "alias_history",
-      "last_match_date": 1798326482,
-      "last_seen_online_ts": 0,
-      "max_elo": 1306,
-      "profile_id": 2821,
-      "steam_id": "76561198051332729",
-      "total_matches": 1763
-    },
-    "2834": {
-      "alias": "Xampoo",
-      "br_source": "alias_history",
-      "current_alias": "Xxampoo",
-      "last_match_date": 1798087752,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 2834,
-      "steam_id": "76561198091708083",
-      "total_matches": 7329
-    },
     "28773": {
       "alias": "vhpbrasil",
       "avatar_url": "https://avatars.steamstatic.com/57d83e2ce7b38ab2d577968171f6ba6debee7903_medium.jpg",
@@ -53479,16 +52319,6 @@
       "steam_gd_checked_ts": 1795391717,
       "steam_id": "76561198031348976",
       "total_matches": 1067
-    },
-    "28937": {
-      "alias": "Mjr Bruno",
-      "br_source": "alias_history",
-      "last_match_date": 1798333996,
-      "last_seen_online_ts": 0,
-      "max_elo": 1276,
-      "profile_id": 28937,
-      "steam_id": "76561198089948995",
-      "total_matches": 510
     },
     "29001": {
       "alias": "PDRR",
@@ -53511,26 +52341,6 @@
       "profile_id": 29251,
       "steam_id": "76561198101905418",
       "total_matches": 760
-    },
-    "29436": {
-      "alias": "edergabriel",
-      "br_source": "alias_history",
-      "last_match_date": 1797385219,
-      "last_seen_online_ts": 0,
-      "max_elo": 1046,
-      "profile_id": 29436,
-      "steam_id": "76561198048274930",
-      "total_matches": 493
-    },
-    "29557": {
-      "alias": "Rylanor",
-      "br_source": "alias_history",
-      "last_match_date": 1798262300,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 29557,
-      "steam_id": "76561198144606355",
-      "total_matches": 41
     },
     "29737": {
       "alias": "PABLO FLEXCOBAR",
@@ -53581,17 +52391,6 @@
       "steam_id": "76561198103686875",
       "total_matches": 540
     },
-    "304013": {
-      "alias": "Napa",
-      "br_source": "alias_history",
-      "flag_country": "us",
-      "last_match_date": 1798128525,
-      "last_seen_online_ts": 0,
-      "max_elo": 1358,
-      "profile_id": 304013,
-      "steam_id": "76561197984619024",
-      "total_matches": 1220
-    },
     "304905": {
       "alias": "Eric Hutter",
       "avatar_url": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
@@ -53616,38 +52415,17 @@
       "steam_id": "76561198146843652",
       "total_matches": 45
     },
-    "31504": {
-      "alias": "Fioti",
-      "br_source": "alias_history",
-      "current_alias": "Kagaru Nosako",
-      "last_match_date": 1797375395,
-      "last_seen_online_ts": 0,
-      "max_elo": 1028,
-      "profile_id": 31504,
-      "steam_id": "76561198095301909",
-      "total_matches": 2121
-    },
     "31660": {
       "alias": "Genghis Chan",
       "avatar_url": "https://avatars.steamstatic.com/885c4029fff92a6978617e0b730bcf245df812bb_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1798256373,
-      "last_seen_ingame_webapi_ts": 1798404758,
-      "last_seen_online_ts": 1798417825,
+      "last_seen_ingame_webapi_ts": 1798426599,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1118,
       "profile_id": 31660,
       "steam_id": "76561198006773535",
       "total_matches": 55
-    },
-    "316794": {
-      "alias": "Masguer",
-      "br_source": "alias_history",
-      "last_match_date": 1797983241,
-      "last_seen_online_ts": 0,
-      "max_elo": 1337,
-      "profile_id": 316794,
-      "steam_id": "76561198086650941",
-      "total_matches": 517
     },
     "31751": {
       "alias": "Colonel_Moss",
@@ -53664,57 +52442,25 @@
       "alias": "xVELHOBARREIROx",
       "avatar_url": "https://avatars.steamstatic.com/b93f04b9194fba8980a2dc74947d47d0087ba113_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798377191,
-      "last_seen_online_ts": 1798418124,
+      "last_match_date": 1798426579,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1190,
       "profile_id": 326061,
       "steam_games_hidden": true,
       "steam_gd_checked_ts": 1795439041,
       "steam_id": "76561197982839318",
-      "total_matches": 1157
+      "total_matches": 1160
     },
     "32671": {
       "alias": "Ravagge",
       "avatar_url": "https://avatars.steamstatic.com/e64e2d9437aa563733f53a87e8ed5b271a76f941_medium.jpg",
       "br_source": "open_data_matches",
-      "last_match_date": 1798335259,
+      "last_match_date": 1798423065,
       "last_seen_online_ts": 0,
       "max_elo": 1000,
       "profile_id": 32671,
       "steam_id": "76561198333897634",
-      "total_matches": 1548
-    },
-    "33457": {
-      "alias": "Coriolanus",
-      "avatar_url": "https://avatars.steamstatic.com/8dfe278c7493b6984540e57ecd57b791df13841e_medium.jpg",
-      "br_source": "open_data_lb",
-      "last_match_date": 1797122396,
-      "last_seen_online_ts": 0,
-      "max_elo": 1098,
-      "profile_id": 33457,
-      "steam_id": "76561198103341293",
-      "total_matches": 945
-    },
-    "33487": {
-      "alias": "Generick",
-      "br_source": "alias_history",
-      "flag_country": "us",
-      "last_match_date": 1798155547,
-      "last_seen_online_ts": 0,
-      "max_elo": 1546,
-      "profile_id": 33487,
-      "steam_id": "76561197995712470",
-      "total_matches": 7964
-    },
-    "3414": {
-      "alias": "[SE:VH] Queiroz",
-      "br_source": "alias_history",
-      "last_match_date": 1797916342,
-      "last_seen_online_ts": 0,
-      "max_elo": 1123,
-      "profile_id": 3414,
-      "steam_id": "76561198111168811",
-      "total_matches": 3156
+      "total_matches": 1549
     },
     "345895": {
       "alias": "Strid",
@@ -53722,7 +52468,7 @@
       "br_source": "alias_history",
       "last_match_date": 1797154226,
       "last_seen_ingame_webapi_ts": 1798408144,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1048,
       "profile_id": 345895,
       "steam_id": "76561197966851462",
@@ -53740,17 +52486,6 @@
       "steam_gd_checked_ts": 1795230462,
       "steam_id": "76561198031829436",
       "total_matches": 743
-    },
-    "351470": {
-      "alias": "Eng. Camim",
-      "avatar_url": "https://avatars.steamstatic.com/485ac87a89313cc4d38c7d6a1026cefa9e961867_medium.jpg",
-      "br_source": "open_data_matches",
-      "last_match_date": 1797102619,
-      "last_seen_online_ts": 0,
-      "max_elo": 1049,
-      "profile_id": 351470,
-      "steam_id": "76561197992399401",
-      "total_matches": 427
     },
     "351821": {
       "alias": "aldivx",
@@ -53771,21 +52506,11 @@
       "br_source": "open_data_lb",
       "last_match_date": 1798409858,
       "last_seen_ingame_webapi_ts": 1798393667,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 356392,
       "steam_id": "76561198257098572",
       "total_matches": 313
-    },
-    "357310": {
-      "alias": "Sleeping Sheep (Pet Shop)",
-      "br_source": "alias_history",
-      "last_match_date": 1798027786,
-      "last_seen_online_ts": 0,
-      "max_elo": 1598,
-      "profile_id": 357310,
-      "steam_id": "76561197994129168",
-      "total_matches": 5531
     },
     "35925": {
       "alias": "GUIA",
@@ -53847,36 +52572,6 @@
       "steam_id": "76561198023372641",
       "total_matches": 76
     },
-    "38270": {
-      "alias": "[CoBrA] Shadow*",
-      "br_source": "alias_history",
-      "last_match_date": 1798346677,
-      "last_seen_online_ts": 0,
-      "max_elo": 1092,
-      "profile_id": 38270,
-      "steam_id": "76561197984468206",
-      "total_matches": 824
-    },
-    "3888": {
-      "alias": "Pepe Popo",
-      "br_source": "alias_history",
-      "last_match_date": 1798256924,
-      "last_seen_online_ts": 0,
-      "max_elo": 1222,
-      "profile_id": 3888,
-      "steam_id": "76561198854785478",
-      "total_matches": 831
-    },
-    "3895": {
-      "alias": "Liquid",
-      "br_source": "alias_history",
-      "last_match_date": 1798254709,
-      "last_seen_online_ts": 0,
-      "max_elo": 1295,
-      "profile_id": 3895,
-      "steam_id": "76561198054318813",
-      "total_matches": 1653
-    },
     "389855": {
       "alias": "R Y S A M ®",
       "avatar_url": "https://avatars.steamstatic.com/60f0b804c598e6db155fc6f5af730533bb86217b_medium.jpg",
@@ -53893,7 +52588,7 @@
       "avatar_url": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_medium.jpg",
       "br_source": "open_data_matches",
       "last_match_date": 1798418976,
-      "last_seen_online_ts": 1798417224,
+      "last_seen_online_ts": 1798427799,
       "max_elo": 1011,
       "profile_id": 390399,
       "steam_games_hidden": true,
@@ -53914,54 +52609,24 @@
       "steam_id": "76561198073574177",
       "total_matches": 68
     },
-    "396850": {
-      "alias": "Thiklitsa",
-      "br_source": "alias_history",
-      "last_match_date": 1798291055,
-      "last_seen_online_ts": 0,
-      "max_elo": 1481,
-      "profile_id": 396850,
-      "steam_id": "76561198148238879",
-      "total_matches": 4762
-    },
-    "39939": {
-      "alias": "Romioul",
-      "br_source": "alias_history",
-      "last_match_date": 1797140816,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 39939,
-      "steam_id": "76561198008329858",
-      "total_matches": 3041
-    },
-    "4005": {
-      "alias": "JuniorLimaa",
-      "br_source": "alias_history",
-      "last_match_date": 1798326482,
-      "last_seen_online_ts": 0,
-      "max_elo": 1229,
-      "profile_id": 4005,
-      "steam_id": "76561197999564490",
-      "total_matches": 1369
-    },
     "40060": {
       "alias": "Soli Invictvs",
       "avatar_url": "https://avatars.steamstatic.com/4acdaf5fd3f307e3b0f887476674b2ba9a472209_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798310171,
+      "last_match_date": 1798427831,
       "last_seen_online_ts": 0,
       "max_elo": 1180,
       "profile_id": 40060,
       "steam_id": "76561198133838878",
-      "total_matches": 700
+      "total_matches": 703
     },
     "401438": {
       "alias": "Danbri",
       "avatar_url": "https://avatars.steamstatic.com/77e287b1edbf4c6727fb11143ecb1a5ffc83c9f5_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1797817069,
-      "last_seen_ingame_webapi_ts": 1797813987,
-      "last_seen_online_ts": 1797819876,
+      "last_seen_ingame_webapi_ts": 1798424798,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 401438,
       "steam_id": "76561198098312703",
@@ -53979,16 +52644,6 @@
       "profile_id": 401816,
       "steam_id": "76561198027013841",
       "total_matches": 1026
-    },
-    "409715": {
-      "alias": "Rapo",
-      "br_source": "alias_history",
-      "last_match_date": 1797539029,
-      "last_seen_online_ts": 0,
-      "max_elo": 1387,
-      "profile_id": 409715,
-      "steam_id": "76561198083043687",
-      "total_matches": 2625
     },
     "413276": {
       "alias": "Boy Magia",
@@ -54008,39 +52663,13 @@
       "last_match_date": 1798338783,
       "last_seen_ingame_ts": 1795140487,
       "last_seen_ingame_webapi_ts": 1798336539,
-      "last_seen_online_ts": 1798417825,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1040,
       "profile_id": 413363,
       "steam_games_hidden": false,
       "steam_gd_checked_ts": 1795218891,
       "steam_id": "76561198350041112",
       "total_matches": 269
-    },
-    "4138": {
-      "alias": "pdf1234300",
-      "br_source": "open_data_lb",
-      "last_match_date": 1798084453,
-      "last_seen_ingame_ts": 1795135757,
-      "last_seen_ingame_webapi_ts": 1795575256,
-      "last_seen_online_ts": 1795643743,
-      "max_elo": 1129,
-      "profile_id": 4138,
-      "steam_games_hidden": true,
-      "steam_gd_checked_ts": 1795207287,
-      "steam_id": "76561198047913620",
-      "total_matches": 1472
-    },
-    "428227": {
-      "alias": "COSMONAUTA",
-      "br_source": "open_data_lb",
-      "last_match_date": 1798068564,
-      "last_seen_online_ts": 1795708571,
-      "max_elo": 1046,
-      "profile_id": 428227,
-      "steam_games_hidden": true,
-      "steam_gd_checked_ts": 1795458194,
-      "steam_id": "76561198008039971",
-      "total_matches": 1671
     },
     "438312": {
       "alias": "MIIIKU39",
@@ -54110,26 +52739,16 @@
       "steam_id": "76561198014178394",
       "total_matches": 581
     },
-    "4517": {
-      "alias": "The Collector (Catador de papelão e latinha)",
-      "br_source": "alias_history",
-      "last_match_date": 1798343117,
-      "last_seen_online_ts": 0,
-      "max_elo": 1223,
-      "profile_id": 4517,
-      "steam_id": "76561198033317439",
-      "total_matches": 4177
-    },
     "453230": {
       "alias": "paulorui1",
       "avatar_url": "https://avatars.steamstatic.com/7944209868b1e254c2f52bcb6822791982008ebf_medium.jpg",
       "br_source": "alias_history",
-      "last_match_date": 1798335812,
-      "last_seen_online_ts": 1798414701,
+      "last_match_date": 1798424577,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1054,
       "profile_id": 453230,
       "steam_id": "76561198076845393",
-      "total_matches": 421
+      "total_matches": 422
     },
     "45445": {
       "alias": "老汤姆裤裆劈大树丶",
@@ -54153,16 +52772,6 @@
       "steam_id": "76561197987972857",
       "total_matches": 1399
     },
-    "462597": {
-      "alias": "General Winter",
-      "br_source": "alias_history",
-      "last_match_date": 1797632744,
-      "last_seen_online_ts": 0,
-      "max_elo": 1890,
-      "profile_id": 462597,
-      "steam_id": "76561198133760614",
-      "total_matches": 5599
-    },
     "464601": {
       "alias": "CH4RB3L",
       "avatar_url": "https://avatars.steamstatic.com/38655bb510647691bc7b6312f1a894ca783a6d48_medium.jpg",
@@ -54179,7 +52788,7 @@
       "avatar_url": "https://avatars.steamstatic.com/d14a3edeadedf316ebcbb82cb018270be710f282_medium.jpg",
       "br_source": "open_data_matches",
       "current_alias": "Adobe Ritler",
-      "last_match_date": 1798406806,
+      "last_match_date": 1798423305,
       "last_seen_ingame_ts": 1795526139,
       "last_seen_ingame_webapi_ts": 1798392084,
       "last_seen_online_ts": 1798419325,
@@ -54188,7 +52797,7 @@
       "steam_games_hidden": false,
       "steam_gd_checked_ts": 1795198463,
       "steam_id": "76561198037914162",
-      "total_matches": 661
+      "total_matches": 662
     },
     "467469": {
       "alias": "SaBbAtH",
@@ -54216,12 +52825,12 @@
       "alias": "Cap.BOOT",
       "avatar_url": "https://avatars.steamstatic.com/b49cb9c8ec528cb4dddda7b1cd90f7128e5f9517_medium.jpg",
       "br_source": "alias_history",
-      "last_match_date": 1798419405,
-      "last_seen_online_ts": 1798418725,
+      "last_match_date": 1798425923,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1000,
       "profile_id": 488417,
       "steam_id": "76561198016933440",
-      "total_matches": 591
+      "total_matches": 592
     },
     "508115": {
       "alias": "Geladeira eletrolux",
@@ -54234,16 +52843,6 @@
       "steam_id": "76561198203397500",
       "total_matches": 1136
     },
-    "509690": {
-      "alias": "Alekel",
-      "br_source": "alias_history",
-      "last_match_date": 1798382950,
-      "last_seen_online_ts": 0,
-      "max_elo": 1800,
-      "profile_id": 509690,
-      "steam_id": "76561198053226112",
-      "total_matches": 11951
-    },
     "51059": {
       "alias": "S3np41",
       "avatar_url": "https://avatars.steamstatic.com/be65902c43f582d8c064c0fed73dceaf885b6455_medium.jpg",
@@ -54255,16 +52854,6 @@
       "profile_id": 51059,
       "steam_id": "76561198218888943",
       "total_matches": 244
-    },
-    "5128": {
-      "alias": "rafaeldjx",
-      "br_source": "alias_history",
-      "last_match_date": 1798335688,
-      "last_seen_online_ts": 0,
-      "max_elo": 1183,
-      "profile_id": 5128,
-      "steam_id": "76561198047280225",
-      "total_matches": 941
     },
     "522168": {
       "alias": "kaikybfr",
@@ -54307,16 +52896,16 @@
       "alias": "Vretiel Barman",
       "avatar_url": "https://avatars.steamstatic.com/d3eb39d70f297a4191bea908797cd7972a77ad86_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798408431,
+      "last_match_date": 1798426829,
       "last_seen_ingame_ts": 1795180745,
       "last_seen_ingame_webapi_ts": 1798405358,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 555887,
       "steam_games_hidden": false,
       "steam_gd_checked_ts": 1795198763,
       "steam_id": "76561198329286532",
-      "total_matches": 238
+      "total_matches": 239
     },
     "56883": {
       "alias": "sulimark",
@@ -54329,28 +52918,18 @@
       "steam_id": "76561198020768905",
       "total_matches": 849
     },
-    "5768": {
-      "alias": "The Dog",
-      "br_source": "alias_history",
-      "last_match_date": 1798292143,
-      "last_seen_online_ts": 0,
-      "max_elo": 1183,
-      "profile_id": 5768,
-      "steam_id": "76561198205052385",
-      "total_matches": 5219
-    },
     "593274": {
       "alias": "Andrews [Hk]",
       "avatar_url": "https://avatars.steamstatic.com/7b4b27babe01fb3dec0da9d4348e2ee8d677965a_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798399889,
+      "last_match_date": 1798420694,
       "last_seen_online_ts": 1798417825,
       "max_elo": 1133,
       "profile_id": 593274,
       "steam_games_hidden": true,
       "steam_gd_checked_ts": 1795468560,
       "steam_id": "76561198006484037",
-      "total_matches": 1062
+      "total_matches": 1064
     },
     "605555": {
       "alias": "GustavoGFB51",
@@ -54380,16 +52959,6 @@
       "steam_id": "76561198163402095",
       "total_matches": 675
     },
-    "624624": {
-      "alias": "Filho Brasil (Coronel Jesuino)",
-      "br_source": "alias_history",
-      "last_match_date": 1798343117,
-      "last_seen_online_ts": 0,
-      "max_elo": 1398,
-      "profile_id": 624624,
-      "steam_id": "76561198072467801",
-      "total_matches": 3829
-    },
     "628581": {
       "alias": "kxxpz",
       "avatar_url": "https://avatars.steamstatic.com/1466d6fc1456ac35f547d8305fb4eae4394af703_medium.jpg",
@@ -54403,29 +52972,16 @@
       "steam_id": "76561198367331097",
       "total_matches": 112
     },
-    "637981": {
-      "alias": "gabrielpd_s",
-      "avatar_url": "https://avatars.steamstatic.com/a2c30aa64433d2624393c30f43c424718908829a_medium.jpg",
-      "br_source": "open_data_lb",
-      "last_match_date": 1797099137,
-      "last_seen_ingame_ts": 1795184691,
-      "last_seen_ingame_webapi_ts": 1798232195,
-      "last_seen_online_ts": 1798335339,
-      "max_elo": 1081,
-      "profile_id": 637981,
-      "steam_id": "76561198139243332",
-      "total_matches": 54
-    },
     "640299": {
       "alias": "Hollow",
       "avatar_url": "https://avatars.steamstatic.com/24bd7ed377a195c05a4d97eef14f2c8a01b9a6c5_medium.jpg",
       "br_source": "alias_history",
-      "last_match_date": 1798409825,
-      "last_seen_online_ts": 1798409766,
+      "last_match_date": 1798427212,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1184,
       "profile_id": 640299,
       "steam_id": "76561198095781295",
-      "total_matches": 986
+      "total_matches": 987
     },
     "64634": {
       "alias": "Gr1ma.",
@@ -54442,22 +52998,12 @@
       "alias": "SilitO",
       "avatar_url": "https://avatars.steamstatic.com/543bb32f9249e6738288c0d3ac6987ee25983c41_medium.jpg",
       "br_source": "relic_sa_lb",
-      "last_match_date": 1798418869,
+      "last_match_date": 1798425563,
       "last_seen_online_ts": 0,
       "max_elo": 1228,
       "profile_id": 649133,
       "steam_id": "76561197963687291",
-      "total_matches": 1305
-    },
-    "649535": {
-      "alias": "pensss",
-      "br_source": "alias_history",
-      "last_match_date": 1798303585,
-      "last_seen_online_ts": 0,
-      "max_elo": 1530,
-      "profile_id": 649535,
-      "steam_id": "76561197974916464",
-      "total_matches": 4831
+      "total_matches": 1308
     },
     "653919": {
       "alias": "serggon [BR]",
@@ -54474,22 +53020,12 @@
       "steam_id": "76561198379837783",
       "total_matches": 135
     },
-    "656815": {
-      "alias": "Botson",
-      "br_source": "alias_history",
-      "last_match_date": 1797369435,
-      "last_seen_online_ts": 0,
-      "max_elo": 1167,
-      "profile_id": 656815,
-      "steam_id": "76561199366015251",
-      "total_matches": 884
-    },
     "657172": {
       "alias": "meu piru",
       "avatar_url": "https://avatars.steamstatic.com/7db346f7efb1d69d31764b391491268bff3d13c7_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1798398260,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1092,
       "profile_id": 657172,
       "steam_id": "76561198373970544",
@@ -54499,12 +53035,12 @@
       "alias": "edsonteno",
       "avatar_url": "https://avatars.steamstatic.com/d534fe8ba72d3332b1d4d0da16c54e40a184ba9c_medium.jpg",
       "br_source": "alias_history",
-      "last_match_date": 1798383520,
+      "last_match_date": 1798428136,
       "last_seen_online_ts": 0,
       "max_elo": 1081,
       "profile_id": 658882,
       "steam_id": "76561198263216403",
-      "total_matches": 1105
+      "total_matches": 1106
     },
     "663787": {
       "alias": "FellipeSL",
@@ -54517,48 +53053,18 @@
       "steam_id": "76561198122818165",
       "total_matches": 1637
     },
-    "664781": {
-      "alias": "Flatline🔰",
-      "br_source": "alias_history",
-      "last_match_date": 1797257891,
-      "last_seen_online_ts": 0,
-      "max_elo": 1094,
-      "profile_id": 664781,
-      "steam_id": "76561198412321280",
-      "total_matches": 867
-    },
-    "6696": {
-      "alias": "Roda",
-      "br_source": "alias_history",
-      "last_match_date": 1798341941,
-      "last_seen_online_ts": 0,
-      "max_elo": 1312,
-      "profile_id": 6696,
-      "steam_id": "76561198182964383",
-      "total_matches": 732
-    },
     "677039": {
       "alias": "Batman",
       "avatar_url": "https://avatars.steamstatic.com/f2fbc425bccb97163ddf7fb62dfe9e99bce9853f_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798417505,
-      "last_seen_online_ts": 1798418124,
+      "last_match_date": 1798426690,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 978,
       "profile_id": 677039,
       "steam_games_hidden": true,
       "steam_gd_checked_ts": 1795474624,
       "steam_id": "76561198116456200",
-      "total_matches": 926
-    },
-    "677441": {
-      "alias": "Resilient",
-      "br_source": "alias_history",
-      "last_match_date": 1798059535,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 677441,
-      "steam_id": "76561198013484803",
-      "total_matches": 1406
+      "total_matches": 927
     },
     "678874": {
       "alias": "lucio valadares",
@@ -54573,24 +53079,14 @@
       "steam_id": "76561198091573568",
       "total_matches": 1967
     },
-    "6880": {
-      "alias": "ArguS (VonDun)",
-      "br_source": "alias_history",
-      "last_match_date": 1797088487,
-      "last_seen_online_ts": 0,
-      "max_elo": 1441,
-      "profile_id": 6880,
-      "steam_id": "76561198078150897",
-      "total_matches": 1231
-    },
     "69491": {
       "alias": "Kaiser Wilhelm II",
       "avatar_url": "https://avatars.steamstatic.com/27ffdc4f72c99104e19f8bfb6839c268e9dde4ef_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1797718918,
       "last_seen_ingame_ts": 1795195098,
-      "last_seen_ingame_webapi_ts": 1798329751,
-      "last_seen_online_ts": 1798335339,
+      "last_seen_ingame_webapi_ts": 1798424798,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1108,
       "profile_id": 69491,
       "steam_id": "76561198125798560",
@@ -54609,16 +53105,6 @@
       "steam_id": "76561199036457538",
       "total_matches": 471
     },
-    "703146": {
-      "alias": "viperking",
-      "br_source": "alias_history",
-      "last_match_date": 1798326482,
-      "last_seen_online_ts": 0,
-      "max_elo": 1230,
-      "profile_id": 703146,
-      "steam_id": "76561198217753836",
-      "total_matches": 2644
-    },
     "716150": {
       "alias": "Waguera",
       "avatar_url": "https://avatars.steamstatic.com/3874978b9391219e66fd487532c843ec89a8ceab_medium.jpg",
@@ -54629,16 +53115,6 @@
       "profile_id": 716150,
       "steam_id": "76561198081100998",
       "total_matches": 71
-    },
-    "716376": {
-      "alias": "TrueLothar",
-      "br_source": "alias_history",
-      "last_match_date": 1798380021,
-      "last_seen_online_ts": 0,
-      "max_elo": 1361,
-      "profile_id": 716376,
-      "steam_id": "76561198099054871",
-      "total_matches": 814
     },
     "71782": {
       "alias": "Chadolf Rizzler",
@@ -54668,16 +53144,6 @@
       "steam_id": "76561198000943624",
       "total_matches": 414
     },
-    "7375": {
-      "alias": "pigote",
-      "br_source": "alias_history",
-      "last_match_date": 1798323023,
-      "last_seen_online_ts": 0,
-      "max_elo": 1462,
-      "profile_id": 7375,
-      "steam_id": "76561198047826077",
-      "total_matches": 1432
-    },
     "737667": {
       "alias": "Polart",
       "avatar_url": "https://avatars.steamstatic.com/74c9326644ab6634092bace0174be1e517eee44f_medium.jpg",
@@ -54693,16 +53159,16 @@
       "alias": "forsakkenSoul",
       "avatar_url": "https://avatars.steamstatic.com/34a49ec97d014a1d22ab7d12b3215a30778c10b0_medium.jpg",
       "br_source": "open_data_matches",
-      "last_match_date": 1798417459,
+      "last_match_date": 1798421828,
       "last_seen_ingame_ts": 1795185590,
       "last_seen_ingame_webapi_ts": 1798416625,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1000,
       "profile_id": 737838,
       "steam_games_hidden": false,
       "steam_gd_checked_ts": 1795198763,
       "steam_id": "76561198065026528",
-      "total_matches": 453
+      "total_matches": 455
     },
     "738405": {
       "alias": "criptojudeu",
@@ -54710,7 +53176,7 @@
       "br_source": "alias_history",
       "last_match_date": 1798410308,
       "last_seen_ingame_webapi_ts": 1798406345,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1157,
       "profile_id": 738405,
       "steam_id": "76561197962783113",
@@ -54720,13 +53186,13 @@
       "alias": "Reich",
       "avatar_url": "https://avatars.steamstatic.com/acfeb35368053fc492fea73249f317f03fba3767_medium.jpg",
       "br_source": "open_data_matches",
-      "last_match_date": 1798379856,
+      "last_match_date": 1798390627,
       "last_seen_ingame_webapi_ts": 1797711674,
       "last_seen_online_ts": 1797711674,
       "max_elo": 1000,
       "profile_id": 738792,
       "steam_id": "76561198030165552",
-      "total_matches": 475
+      "total_matches": 476
     },
     "738999": {
       "alias": "T34110487",
@@ -54748,7 +53214,7 @@
       "avatar_url": "https://avatars.steamstatic.com/c3ef151fa88bc9b7540bccaf78d7199cbe6c0130_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1798146748,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 739465,
       "steam_id": "76561198137310605",
@@ -54770,7 +53236,7 @@
       "avatar_url": "https://avatars.steamstatic.com/feb6e7b46851a868dda8153e63f4fc68bc6122e8_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1797969431,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1456,
       "profile_id": 739693,
       "steam_games_hidden": true,
@@ -54808,14 +53274,14 @@
       "alias": "Rudel",
       "avatar_url": "https://avatars.steamstatic.com/227bdf5b522699329118c21d4e7f41215e7828bc_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798230358,
-      "last_seen_online_ts": 1798419325,
+      "last_match_date": 1798427525,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1250,
       "profile_id": 739986,
       "steam_games_hidden": true,
       "steam_gd_checked_ts": 1795388717,
       "steam_id": "76561197991945409",
-      "total_matches": 1085
+      "total_matches": 1087
     },
     "740888": {
       "alias": "Pedrohht",
@@ -54868,7 +53334,7 @@
       "br_source": "alias_history",
       "last_match_date": 1798385991,
       "last_seen_ingame_webapi_ts": 1798385991,
-      "last_seen_online_ts": 1798419024,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 741011,
       "steam_id": "76561198046868242",
@@ -54892,7 +53358,7 @@
       "avatar_url": "https://avatars.steamstatic.com/7401353c553e275fbb636bdb95340cfdd0715c25_medium.jpg",
       "br_source": "steam_friends_hop2_br",
       "last_match_date": 1798318180,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 741464,
       "steam_id": "76561198197523266",
@@ -54905,7 +53371,7 @@
       "last_match_date": 1797854447,
       "last_seen_ingame_ts": 1795499175,
       "last_seen_ingame_webapi_ts": 1798255389,
-      "last_seen_online_ts": 1798284112,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1089,
       "profile_id": 742572,
       "steam_id": "76561198053169063",
@@ -54924,23 +53390,12 @@
       "steam_id": "76561198101839104",
       "total_matches": 98
     },
-    "7448": {
-      "alias": "icewarp",
-      "br_source": "alias_history",
-      "flag_country": "za",
-      "last_match_date": 1797807953,
-      "last_seen_online_ts": 0,
-      "max_elo": 1104,
-      "profile_id": 7448,
-      "steam_id": "76561198002516537",
-      "total_matches": 4222
-    },
     "744908": {
       "alias": "Monarca",
       "avatar_url": "https://avatars.steamstatic.com/83a30c0e992c36d080fcaabbd4178e5dcca87458_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1797723800,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1000,
       "profile_id": 744908,
       "steam_games_hidden": true,
@@ -55035,23 +53490,13 @@
       "steam_id": "76561198144623339",
       "total_matches": 33
     },
-    "765837": {
-      "alias": "Southland",
-      "br_source": "alias_history",
-      "last_match_date": 1798350140,
-      "last_seen_online_ts": 0,
-      "max_elo": 1489,
-      "profile_id": 765837,
-      "steam_id": "76561197990946349",
-      "total_matches": 1906
-    },
     "765961": {
       "alias": "Nilotrix",
       "avatar_url": "https://avatars.steamstatic.com/e6fd518f874dd79985ac50344f9ec2e461fda5eb_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1797877982,
-      "last_seen_ingame_webapi_ts": 1798394867,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_ingame_webapi_ts": 1798424798,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1004,
       "profile_id": 765961,
       "steam_id": "76561198405400570",
@@ -55073,37 +53518,27 @@
       "alias": "4NT-CHE4T",
       "avatar_url": "https://avatars.steamstatic.com/a76587b77d6b95bfb8b23e7685c85ab8195ca07a_medium.jpg",
       "br_source": "alias_history",
-      "last_match_date": 1798406278,
-      "last_seen_online_ts": 1798418725,
-      "max_elo": 1085,
+      "last_match_date": 1798427696,
+      "last_seen_online_ts": 1798426599,
+      "max_elo": 1146,
       "profile_id": 767299,
       "steam_id": "76561198011430736",
-      "total_matches": 779
-    },
-    "767932": {
-      "alias": "Ritalino",
-      "br_source": "alias_history",
-      "last_match_date": 1797214651,
-      "last_seen_online_ts": 0,
-      "max_elo": 1018,
-      "profile_id": 767932,
-      "steam_id": "76561198166203065",
-      "total_matches": 233
+      "total_matches": 782
     },
     "768410": {
       "alias": "ᵛᵘˡᵍᵒ Nunes",
-      "avatar_url": "https://avatars.steamstatic.com/fd7ea33d98bacea7e1628007ae18c98a24956d6a_medium.jpg",
+      "avatar_url": "https://avatars.steamstatic.com/eb447c74ea82f87f317dcb8530e32ebd1cbcabeb_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798334412,
+      "last_match_date": 1798427517,
       "last_seen_ingame_ts": 1795523058,
       "last_seen_ingame_webapi_ts": 1798417224,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1194,
       "profile_id": 768410,
       "steam_games_hidden": false,
       "steam_gd_checked_ts": 1795216434,
       "steam_id": "76561198066105144",
-      "total_matches": 1109
+      "total_matches": 1114
     },
     "769728": {
       "alias": "Splinter",
@@ -55183,22 +53618,22 @@
       "alias": "❋Guildam❋",
       "avatar_url": "https://avatars.steamstatic.com/a18bd3c970571d88975ac548a29568eca984c2de_medium.jpg",
       "br_source": "relic_sa_lb",
-      "last_match_date": 1798344636,
-      "last_seen_ingame_webapi_ts": 1798406044,
-      "last_seen_online_ts": 1798418124,
-      "max_elo": 1173,
+      "last_match_date": 1798423667,
+      "last_seen_ingame_webapi_ts": 1798427799,
+      "last_seen_online_ts": 1798426599,
+      "max_elo": 1178,
       "profile_id": 783630,
       "steam_games_hidden": false,
       "steam_gd_checked_ts": 1795381088,
       "steam_id": "76561198004330330",
-      "total_matches": 955
+      "total_matches": 957
     },
     "785175": {
       "alias": "BismarcK",
       "avatar_url": "https://avatars.steamstatic.com/bc63b8c2234d2d3335c2d9878f58d3c19fd830b6_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1798411078,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 785175,
       "steam_id": "76561198014815540",
@@ -55251,16 +53686,6 @@
       "steam_id": "76561198866747591",
       "total_matches": 613
     },
-    "81751": {
-      "alias": "Razi",
-      "br_source": "alias_history",
-      "last_match_date": 1798333996,
-      "last_seen_online_ts": 0,
-      "max_elo": 1361,
-      "profile_id": 81751,
-      "steam_id": "76561198080023560",
-      "total_matches": 2603
-    },
     "820419": {
       "alias": "Mithrandir",
       "avatar_url": "https://avatars.steamstatic.com/548d737e729e9bc267c2b0001f6b32f55b6566f5_medium.jpg",
@@ -55271,26 +53696,6 @@
       "profile_id": 820419,
       "steam_id": "76561198019059444",
       "total_matches": 874
-    },
-    "821542": {
-      "alias": "belfort",
-      "br_source": "alias_history",
-      "last_match_date": 1798070758,
-      "last_seen_online_ts": 0,
-      "max_elo": 1341,
-      "profile_id": 821542,
-      "steam_id": "76561198028624206",
-      "total_matches": 885
-    },
-    "83244": {
-      "alias": "PROMETHEUS",
-      "br_source": "alias_history",
-      "last_match_date": 1798335688,
-      "last_seen_online_ts": 0,
-      "max_elo": 1137,
-      "profile_id": 83244,
-      "steam_id": "76561198064709981",
-      "total_matches": 1807
     },
     "83276": {
       "alias": "noxxsan",
@@ -55308,7 +53713,7 @@
       "avatar_url": "https://avatars.steamstatic.com/138c0adfe04ce3affe11bc0f856bab65580f3458_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1798326701,
-      "last_seen_online_ts": 1798410365,
+      "last_seen_online_ts": 1798428099,
       "max_elo": 1000,
       "profile_id": 83351,
       "steam_games_hidden": true,
@@ -55327,16 +53732,6 @@
       "steam_id": "76561197991415747",
       "total_matches": 584
     },
-    "838813": {
-      "alias": "heitorcorrea",
-      "br_source": "alias_history",
-      "last_match_date": 1798355978,
-      "last_seen_online_ts": 0,
-      "max_elo": 1000,
-      "profile_id": 838813,
-      "steam_id": "76561198022258604",
-      "total_matches": 1166
-    },
     "839": {
       "alias": "ligerinho(BR)",
       "avatar_url": "https://avatars.steamstatic.com/66a60d4ee5b9e22637c1c3f1be8dc9d0e26c6478_medium.jpg",
@@ -55350,23 +53745,13 @@
       "steam_id": "76561198062979258",
       "total_matches": 3326
     },
-    "840769": {
-      "alias": "Ricardin_ihuull",
-      "br_source": "alias_history",
-      "last_match_date": 1798145045,
-      "last_seen_online_ts": 0,
-      "max_elo": 1129,
-      "profile_id": 840769,
-      "steam_id": "76561198082125321",
-      "total_matches": 1429
-    },
     "84298": {
       "alias": "RAMBO",
       "avatar_url": "https://avatars.steamstatic.com/ef6f2caac6aabb8066e8f930b92d2ee84b45595d_medium.jpg",
       "br_source": "open_data_matches",
       "current_alias": "Noel Nóia",
       "last_match_date": 1798398560,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1081,
       "profile_id": 84298,
       "steam_id": "76561198016270796",
@@ -55386,58 +53771,18 @@
       "steam_id": "76561198074595261",
       "total_matches": 806
     },
-    "844225": {
-      "alias": "『V』SKOBADARK",
-      "br_source": "alias_history",
-      "last_match_date": 1798231114,
-      "last_seen_online_ts": 0,
-      "max_elo": 1561,
-      "profile_id": 844225,
-      "steam_id": "76561198009000654",
-      "total_matches": 2032
-    },
     "844464": {
       "alias": "richardwnunes",
       "avatar_url": "https://avatars.steamstatic.com/4f9c709e236a37c7847aea5bf1aa0e438bba2f89_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798418512,
+      "last_match_date": 1798421539,
       "last_seen_online_ts": 1798418725,
       "max_elo": 1042,
       "profile_id": 844464,
       "steam_games_hidden": true,
       "steam_gd_checked_ts": 1795362842,
       "steam_id": "76561198346938570",
-      "total_matches": 1744
-    },
-    "845669": {
-      "alias": "PH0BB05",
-      "br_source": "alias_history",
-      "last_match_date": 1798376193,
-      "last_seen_online_ts": 0,
-      "max_elo": 1821,
-      "profile_id": 845669,
-      "steam_id": "76561199696199477",
-      "total_matches": 5435
-    },
-    "84816": {
-      "alias": "ChadVader",
-      "br_source": "alias_history",
-      "last_match_date": 1798329041,
-      "last_seen_online_ts": 0,
-      "max_elo": 1333,
-      "profile_id": 84816,
-      "steam_id": "76561198159203637",
-      "total_matches": 928
-    },
-    "85670": {
-      "alias": "Stig",
-      "br_source": "alias_history",
-      "last_match_date": 1798247089,
-      "last_seen_online_ts": 0,
-      "max_elo": 1123,
-      "profile_id": 85670,
-      "steam_id": "76561198025162176",
-      "total_matches": 1084
+      "total_matches": 1745
     },
     "862258": {
       "alias": "[s/conversa] ESQUILÃO",
@@ -55450,26 +53795,6 @@
       "profile_id": 862258,
       "steam_id": "76561198013189003",
       "total_matches": 1
-    },
-    "869772": {
-      "alias": "Tazi",
-      "br_source": "alias_history",
-      "last_match_date": 1798333996,
-      "last_seen_online_ts": 0,
-      "max_elo": 1268,
-      "profile_id": 869772,
-      "steam_id": "76561198874552921",
-      "total_matches": 1253
-    },
-    "87314": {
-      "alias": "Pedro Jedi",
-      "br_source": "alias_history",
-      "last_match_date": 1798351360,
-      "last_seen_online_ts": 0,
-      "max_elo": 1407,
-      "profile_id": 87314,
-      "steam_id": "76561197986521921",
-      "total_matches": 5234
     },
     "87372": {
       "alias": "Anael",
@@ -55487,7 +53812,7 @@
       "alias": "☠︎Destroyer-Tu-Culo☠",
       "avatar_url": "https://avatars.steamstatic.com/f43e0aa433c37838e289f32f392bbede007a2c29_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1797554280,
+      "last_match_date": 1798421057,
       "last_seen_ingame_webapi_ts": 1798411266,
       "last_seen_online_ts": 1798418725,
       "max_elo": 1194,
@@ -55495,27 +53820,7 @@
       "steam_games_hidden": true,
       "steam_gd_checked_ts": 1795388717,
       "steam_id": "76561199257565094",
-      "total_matches": 1161
-    },
-    "8764": {
-      "alias": "Maverick",
-      "br_source": "alias_history",
-      "last_match_date": 1797111579,
-      "last_seen_online_ts": 0,
-      "max_elo": 1248,
-      "profile_id": 8764,
-      "steam_id": "76561198155662761",
-      "total_matches": 437
-    },
-    "890394": {
-      "alias": "TheKat",
-      "br_source": "alias_history",
-      "last_match_date": 1797978520,
-      "last_seen_online_ts": 0,
-      "max_elo": 1425,
-      "profile_id": 890394,
-      "steam_id": "76561198049023794",
-      "total_matches": 2661
+      "total_matches": 1164
     },
     "892597": {
       "alias": "Martins",
@@ -55540,16 +53845,6 @@
       "profile_id": 892928,
       "steam_id": "76561198003489289",
       "total_matches": 301
-    },
-    "892947": {
-      "alias": "Macfly2001",
-      "br_source": "alias_history",
-      "last_match_date": 1798326176,
-      "last_seen_online_ts": 0,
-      "max_elo": 1328,
-      "profile_id": 892947,
-      "steam_id": "76561198121504561",
-      "total_matches": 1271
     },
     "895100": {
       "alias": "Tonani",
@@ -55578,7 +53873,7 @@
       "avatar_url": "https://avatars.steamstatic.com/65322cd4c08dccf90636520c35a9462b8f1e9c76_medium.jpg",
       "br_source": "open_data_matches",
       "last_match_date": 1798327306,
-      "last_seen_online_ts": 1798419624,
+      "last_seen_online_ts": 1798424798,
       "max_elo": 1042,
       "profile_id": 895162,
       "steam_games_hidden": true,
@@ -55593,7 +53888,7 @@
       "current_alias": "Riska",
       "last_match_date": 1797661590,
       "last_seen_ingame_webapi_ts": 1798419325,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 895186,
       "steam_id": "76561198433485180",
@@ -55632,7 +53927,7 @@
       "br_source": "open_data_lb",
       "last_match_date": 1798341940,
       "last_seen_ingame_webapi_ts": 1798419024,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1069,
       "profile_id": 898722,
       "steam_games_hidden": false,
@@ -55657,12 +53952,12 @@
       "alias": "bergcalado",
       "avatar_url": "https://avatars.steamstatic.com/c27b4e6381286c9ea2e940ec42bca5e7ef3e16da_medium.jpg",
       "br_source": "alias_history",
-      "last_match_date": 1798419039,
+      "last_match_date": 1798423144,
       "last_seen_online_ts": 0,
       "max_elo": 1039,
       "profile_id": 900666,
       "steam_id": "76561198049568960",
-      "total_matches": 111
+      "total_matches": 113
     },
     "906896": {
       "alias": "rodrigo.eisen895",
@@ -55681,14 +53976,14 @@
       "alias": "Jail Bolsonaro 22",
       "avatar_url": "https://avatars.steamstatic.com/ba5f508491e64e2190edb516525ebedf1df293d1_medium.jpg",
       "br_source": "open_data_matches",
-      "last_match_date": 1798410493,
-      "last_seen_online_ts": 1798407544,
+      "last_match_date": 1798422490,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1062,
       "profile_id": 907800,
       "steam_games_hidden": true,
       "steam_gd_checked_ts": 1795460351,
       "steam_id": "76561199065598388",
-      "total_matches": 2665
+      "total_matches": 2666
     },
     "908063": {
       "alias": "DRAKORS",
@@ -55697,7 +53992,7 @@
       "last_match_date": 1798388550,
       "last_seen_ingame_ts": 1795495277,
       "last_seen_ingame_webapi_ts": 1798399572,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1057,
       "profile_id": 908063,
       "steam_id": "76561197994594033",
@@ -55715,16 +54010,6 @@
       "steam_gd_checked_ts": 1795474624,
       "steam_id": "76561199613620197",
       "total_matches": 1386
-    },
-    "911313": {
-      "alias": "El Pollo Diablo",
-      "br_source": "alias_history",
-      "last_match_date": 1798076447,
-      "last_seen_online_ts": 0,
-      "max_elo": 1258,
-      "profile_id": 911313,
-      "steam_id": "76561198010387961",
-      "total_matches": 1080
     },
     "918684": {
       "alias": "Forg",
@@ -55744,7 +54029,7 @@
       "avatar_url": "https://avatars.steamstatic.com/3887050a84205d34a3d64c737f1e1e9403177616_medium.jpg",
       "br_source": "steam_friends_hop2_br",
       "last_match_date": 1797754494,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 923115,
       "steam_id": "76561197992488993",
@@ -55781,7 +54066,7 @@
       "br_source": "steam_friends_hop2_br",
       "last_match_date": 1797754494,
       "last_seen_ingame_webapi_ts": 1797913852,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 924735,
       "steam_id": "76561198247745198",
@@ -55802,14 +54087,14 @@
       "alias": "charles_BRA",
       "avatar_url": "https://avatars.steamstatic.com/50668fb501050bbf1484779c94a157deb83f083c_medium.jpg",
       "br_source": "open_data_lb",
-      "last_match_date": 1798419363,
+      "last_match_date": 1798423144,
       "last_seen_online_ts": 1798419024,
       "max_elo": 1113,
       "profile_id": 925764,
       "steam_games_hidden": true,
       "steam_gd_checked_ts": 1795462511,
       "steam_id": "76561198086888156",
-      "total_matches": 2995
+      "total_matches": 2997
     },
     "926395": {
       "alias": "Mundo 70",
@@ -55838,7 +54123,7 @@
       "avatar_url": "https://avatars.steamstatic.com/ec861fd1ac3cf55fc208c3eaaaf3f332d9ca14a4_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1798378758,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 926849,
       "steam_id": "76561198091687864",
@@ -55925,7 +54210,7 @@
       "avatar_url": "https://avatars.steamstatic.com/fd43c4a25e5f71cfbb78f694337946859e51e076_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1798396728,
-      "last_seen_online_ts": 1798418725,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 929569,
       "steam_games_hidden": true,
@@ -55949,13 +54234,13 @@
       "alias": "GabrielBaggio13",
       "avatar_url": "https://avatars.steamstatic.com/d88acc428c729cb0cf6189186219b9dee33e2c40_medium.jpg",
       "br_source": "open_data_matches",
-      "last_match_date": 1798341126,
-      "last_seen_ingame_webapi_ts": 1798338039,
-      "last_seen_online_ts": 1798339932,
+      "last_match_date": 1798427599,
+      "last_seen_ingame_webapi_ts": 1798424798,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 930307,
       "steam_id": "76561198171276226",
-      "total_matches": 31
+      "total_matches": 34
     },
     "930336": {
       "alias": "leolek",
@@ -55963,7 +54248,7 @@
       "br_source": "alias_history",
       "last_match_date": 1797566660,
       "last_seen_ingame_webapi_ts": 1798413201,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 930336,
       "steam_id": "76561198319774976",
@@ -56026,7 +54311,7 @@
       "current_alias": "Westty",
       "last_match_date": 1797888530,
       "last_seen_ingame_webapi_ts": 1798418124,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 944403,
       "steam_id": "76561198439387037",
@@ -56049,32 +54334,12 @@
       "alias": "Avatar God",
       "avatar_url": "https://avatars.steamstatic.com/94ef3b56ef5355413531e799b537e6111588338b_medium.jpg",
       "br_source": "open_data_matches",
-      "last_match_date": 1798324324,
+      "last_match_date": 1798410493,
       "last_seen_online_ts": 0,
       "max_elo": 1000,
       "profile_id": 9449,
       "steam_id": "76561198053436960",
-      "total_matches": 354
-    },
-    "946312": {
-      "alias": "colgatti",
-      "br_source": "alias_history",
-      "last_match_date": 1798347842,
-      "last_seen_online_ts": 0,
-      "max_elo": 1440,
-      "profile_id": 946312,
-      "steam_id": "76561198259733766",
-      "total_matches": 826
-    },
-    "946322": {
-      "alias": "phconzatti",
-      "br_source": "alias_history",
-      "last_match_date": 1798347842,
-      "last_seen_online_ts": 0,
-      "max_elo": 1412,
-      "profile_id": 946322,
-      "steam_id": "76561198135260753",
-      "total_matches": 894
+      "total_matches": 356
     },
     "946411": {
       "alias": "Mr.Smoke",
@@ -56118,7 +54383,7 @@
       "last_match_date": 1798397002,
       "last_seen_ingame_ts": 1795192032,
       "last_seen_ingame_webapi_ts": 1798417224,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 949601,
       "steam_id": "76561198256042477",
@@ -56162,23 +54427,13 @@
       "avatar_url": "https://avatars.steamstatic.com/d00f8aefe7d0f52e913512eab473b9bcec380472_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1798082493,
-      "last_seen_online_ts": 1798418424,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1125,
       "profile_id": 952169,
       "steam_games_hidden": true,
       "steam_gd_checked_ts": 1795470720,
       "steam_id": "76561199150201581",
       "total_matches": 1106
-    },
-    "956645": {
-      "alias": "Magraiver",
-      "br_source": "alias_history",
-      "last_match_date": 1798086468,
-      "last_seen_online_ts": 0,
-      "max_elo": 1185,
-      "profile_id": 956645,
-      "steam_id": "76561198119663404",
-      "total_matches": 634
     },
     "957597": {
       "alias": "Tavinho",
@@ -56212,7 +54467,7 @@
       "br_source": "alias_history",
       "last_match_date": 1797196762,
       "last_seen_ingame_webapi_ts": 1798419325,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1049,
       "profile_id": 958372,
       "steam_id": "76561198828809203",
@@ -56238,23 +54493,11 @@
       "last_match_date": 1798160128,
       "last_seen_ingame_ts": 1795130294,
       "last_seen_ingame_webapi_ts": 1798413501,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1218,
       "profile_id": 961602,
       "steam_id": "76561198120093374",
       "total_matches": 323
-    },
-    "962125": {
-      "alias": "Cap.Clemente",
-      "avatar_url": "https://avatars.steamstatic.com/88e87f146af3777b8e5f20ab5c950e553050487e_medium.jpg",
-      "br_source": "alias_history",
-      "last_match_date": 1797108249,
-      "last_seen_ingame_webapi_ts": 1797883885,
-      "last_seen_online_ts": 1797884784,
-      "max_elo": 1019,
-      "profile_id": 962125,
-      "steam_id": "76561198138023265",
-      "total_matches": 27
     },
     "963782": {
       "alias": "Destruidor_BRZ",
@@ -56316,17 +54559,6 @@
       "steam_id": "76561198023693363",
       "total_matches": 4273
     },
-    "970909": {
-      "alias": "☢GEN☠THIAGO BRILHANTE USTRA",
-      "avatar_url": "https://avatars.steamstatic.com/d7d78f2ec1ec8a593807123c2c58bcd82cf40d7b_medium.jpg",
-      "br_source": "alias_history",
-      "last_match_date": 1797116369,
-      "last_seen_online_ts": 1798138191,
-      "max_elo": 1045,
-      "profile_id": 970909,
-      "steam_id": "76561198090637184",
-      "total_matches": 11
-    },
     "974476": {
       "alias": "Idulim",
       "avatar_url": "https://avatars.steamstatic.com/4efe1e4699f427f3dac9a9bf9d66c9968d91db66_medium.jpg",
@@ -56343,22 +54575,12 @@
       "avatar_url": "https://avatars.steamstatic.com/0b8561e352244c75f80f18c099c9019b11b487d5_medium.jpg",
       "br_source": "open_data_lb",
       "last_match_date": 1798409840,
-      "last_seen_ingame_webapi_ts": 1798405959,
-      "last_seen_online_ts": 1798409344,
+      "last_seen_ingame_webapi_ts": 1798427799,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1003,
       "profile_id": 974544,
       "steam_id": "76561199045425326",
       "total_matches": 1174
-    },
-    "975900": {
-      "alias": "[COHBR/RJ]Roney",
-      "br_source": "alias_history",
-      "last_match_date": 1797114994,
-      "last_seen_online_ts": 0,
-      "max_elo": 1539,
-      "profile_id": 975900,
-      "steam_id": "76561198326055603",
-      "total_matches": 3818
     },
     "978315": {
       "alias": "Flávio",
@@ -56366,21 +54588,11 @@
       "br_source": "alias_history",
       "current_alias": "ELX-Flávio",
       "last_match_date": 1798139868,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 978315,
       "steam_id": "76561198155406193",
       "total_matches": 31
-    },
-    "9799": {
-      "alias": "✠ Führercoach ®",
-      "br_source": "alias_history",
-      "last_match_date": 1797905016,
-      "last_seen_online_ts": 0,
-      "max_elo": 1186,
-      "profile_id": 9799,
-      "steam_id": "76561198097076285",
-      "total_matches": 1307
     },
     "988": {
       "alias": "Lucas Azevedo",
@@ -56418,17 +54630,6 @@
       "steam_id": "76561198332643293",
       "total_matches": 129
     },
-    "989968": {
-      "alias": "Passos",
-      "avatar_url": "https://avatars.steamstatic.com/de7f2221d6f865c41bd96e386e1fd2ab0ed359ba_medium.jpg",
-      "br_source": "steam_sister_group_br",
-      "last_match_date": 1797100924,
-      "last_seen_online_ts": 0,
-      "max_elo": 1066,
-      "profile_id": 989968,
-      "steam_id": "76561198419614487",
-      "total_matches": 9
-    },
     "990226": {
       "alias": "Kenobi",
       "avatar_url": "https://avatars.steamstatic.com/cf40e8cc2e27572fef9f97ac1371bca9c5a12f70_medium.jpg",
@@ -56436,7 +54637,7 @@
       "last_match_date": 1798317472,
       "last_seen_ingame_ts": 1795526139,
       "last_seen_ingame_webapi_ts": 1798398852,
-      "last_seen_online_ts": 1798418124,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1042,
       "profile_id": 990226,
       "steam_games_hidden": false,
@@ -56449,7 +54650,7 @@
       "avatar_url": "https://avatars.steamstatic.com/34474c2ebe9101701fdba567a43007cf344e234e_medium.jpg",
       "br_source": "alias_history",
       "last_match_date": 1797912843,
-      "last_seen_online_ts": 1798419325,
+      "last_seen_online_ts": 1798426599,
       "max_elo": 1000,
       "profile_id": 991847,
       "steam_id": "76561198134220612",
@@ -56469,16 +54670,6 @@
       "steam_gd_checked_ts": 1795257965,
       "steam_id": "76561198049685752",
       "total_matches": 338
-    },
-    "993209": {
-      "alias": "BobGon",
-      "br_source": "alias_history",
-      "last_match_date": 1798322359,
-      "last_seen_online_ts": 0,
-      "max_elo": 1031,
-      "profile_id": 993209,
-      "steam_id": "76561198053754717",
-      "total_matches": 1039
     },
     "993956": {
       "alias": "Yunivor",
@@ -56530,7 +54721,7 @@
     }
   },
   "schema_version": 3,
-  "source": "steamcharts_valve_telemetry+open_data_lb+open_data_matches+relic_sa+steam_groups+manual_other_br+steam_friends",
+  "source": "open_data+relic_sa",
   "top50_br_pids": [
     1178218,
     462597,
@@ -56583,5 +54774,5 @@
     890394,
     19747
   ],
-  "updated_at": 1798382622
+  "updated_at": 1798425999
 }
