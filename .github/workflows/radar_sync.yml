@@ -140,14 +140,19 @@ jobs:
           sync_portal: "true"
 
       - name: Auto-relay seguro da proxima sessao de 60 min
-        if: always() && !cancelled()
+        if: always() && !cancelled() && steps.sync.outcome == 'success'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DISCORD_LOBBY_WEBHOOK_URL: ${{ secrets.DISCORD_LOBBY_WEBHOOK_URL }}
           RELAY_ENABLED_VAR: ${{ vars.RADAR_AUTO_RELAY_ENABLED }}
           AUTO_RELAY_INPUT: ${{ github.event_name == 'workflow_dispatch' && inputs.auto_relay }}
           EVENT_NAME: ${{ github.event_name }}
         run: |
           set -euo pipefail
+          if [ -z "${DISCORD_LOBBY_WEBHOOK_URL:-}" ]; then
+            echo "Secret DISCORD_LOBBY_WEBHOOK_URL ainda nao configurado; encerrando sem auto-relay."
+            exit 0
+          fi
           if [ "${RELAY_ENABLED_VAR:-true}" = "false" ] || ([ "${EVENT_NAME}" = "workflow_dispatch" ] && [ "${AUTO_RELAY_INPUT:-true}" = "false" ]); then
             exit 0
           fi

@@ -163,8 +163,7 @@ def main(argv: list[str] | None = None) -> int:
         ("discovery", "Executa descoberta diária da comunidade BR (discover_br_community.py)"),
         ("verify-foreign", "Verifica contas VPN/estrangeiras (foreign_br_verifier.py)"),
     ):
-        p = sub.add_parser(name, help=help_text)
-        p.add_argument("args", nargs=argparse.REMAINDER, help="Argumentos repassados ao módulo")
+        sub.add_parser(name, help=help_text, add_help=False)
 
     p_portal = sub.add_parser("sync-portal", help="Sincroniza todos os JSONs públicos em portal_data/ para discordveteranos.com.br")
     p_portal.set_defaults(_handler="sync-portal")
@@ -177,7 +176,7 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("security-audit", help="Executa auditoria completa anti-vazamento e integridade")
 
-    ns = parser.parse_args(argv)
+    ns, unknown_args = parser.parse_known_args(argv)
     cmd = ns.command
 
     if cmd == "test":
@@ -205,7 +204,7 @@ def main(argv: list[str] | None = None) -> int:
         "verify-foreign": (RADAR_DIR, "foreign_br_verifier.py"),
     }
     cwd, script = dispatch_map[cmd]
-    extra = list(ns.args)
+    extra = list(unknown_args)
     if extra and extra[0] == "--":
         extra = extra[1:]
     return _run_module(cwd, script, extra)
