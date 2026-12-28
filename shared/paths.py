@@ -30,3 +30,6 @@ MAPS_DIR = SHARED_ASSETS_DIR / "maps"
 VETERANOS_BADGE_PATH = SHARED_ASSETS_DIR / "discord_veteranos_patente.png"
 BATTLEGROUPS_TRACKER_DIR = SHARED_ASSETS_DIR / "battlegroups_tracker"
 BATTLEGROUPS_RANKING_DIR = SHARED_ASSETS_DIR / "battlegroups_ranking"
+
+# Avatar oficial dos bots no Discord (ícone da patente/tag dos Veteranos)
+BOT_AVATAR_URL = "https://raw.githubusercontent.com/nigosky/coh3-br-veteranos/main/shared/assets/discord_veteranos_patente.png"

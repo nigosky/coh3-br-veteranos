@@ -33,7 +33,7 @@ logger = logging.getLogger("coh3_br.discord")
 
 COLOR_SUMMARY = 0x1D7DFA  # Azul Lista Horizontal de Partidas
 
-BOT_AVATAR_URL = "https://coh3stats.com/logo/android-icon-192x192.png"
+BOT_AVATAR_URL = "https://raw.githubusercontent.com/nigosky/coh3-br-veteranos/main/shared/assets/discord_veteranos_patente.png"
 
 SNOWFLAKE_ID_RE = re.compile(r"^\d{15,25}$")
 DISCORD_MD_ESCAPE_RE = re.compile(r"([\\*_~`|\[\]()<>@#])")

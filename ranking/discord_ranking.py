@@ -36,7 +36,7 @@ from security import (
 logger = logging.getLogger("coh3_ranking.discord")
 
 COLOR_RANKING = 0xEAB308  # Ouro Ranking Unificado BR
-BOT_AVATAR_URL = "https://coh3stats.com/logo/android-icon-192x192.png"
+BOT_AVATAR_URL = "https://raw.githubusercontent.com/nigosky/coh3-br-veteranos/main/shared/assets/discord_veteranos_patente.png"
 SNOWFLAKE_ID_RE = re.compile(r"^\d{15,22}$")
 SAFE_ALLOWED_MENTIONS: dict[str, list[str]] = {"parse": []}
 MAX_DISCORD_RESPONSE_BYTES = 1 * 1024 * 1024  # 1 MB

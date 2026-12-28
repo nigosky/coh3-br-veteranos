@@ -35,7 +35,7 @@ COLOR_LOBBY_GAME = 0x22C55E    # Verde Em Jogo no CoH3
 COLOR_LOBBY_ONLINE = 0x38BDF8  # Azul-Celeste Online na Steam
 COLOR_LOBBY_IDLE = 0xEAB308    # Ouro Lobby Calmo
 
-BOT_AVATAR_URL = "https://coh3stats.com/logo/android-icon-192x192.png"
+BOT_AVATAR_URL = "https://raw.githubusercontent.com/nigosky/coh3-br-veteranos/main/shared/assets/discord_veteranos_patente.png"
 
 SNOWFLAKE_ID_RE = re.compile(r"^\d{15,25}$")
 DISCORD_MD_ESCAPE_RE = re.compile(r"([\\*_~`|\[\]()<>@#])")
