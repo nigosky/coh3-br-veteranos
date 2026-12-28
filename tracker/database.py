@@ -3216,6 +3216,8 @@ class MatchDatabase:
             SELECT rm.match_id, rm.tracked_profile_id, rm.tracked_alias, rm.tracked_steam_id,
                    rm.tracked_faction_short, rm.win, rm.mode, rm.map_raw, rm.map_clean,
                    rm.completion_time, rm.duration_sec, rm.old_elo, rm.new_elo,
+                   COALESCE(rm.battlegroups_json, '') AS battlegroups_json,
+                   COALESCE(rm.opponents_json, '[]') AS opponents_json,
                    COALESCE(NULLIF(tp.alias, ''), rm.tracked_alias) AS resolved_alias,
                    COALESCE(NULLIF(rm.tracked_steam_id, ''), tp.steam_id, '') AS resolved_steam_id
             FROM recorded_matches rm
@@ -3232,6 +3234,8 @@ class MatchDatabase:
         match_sides_seen: dict[int, set[bool]] = {}
         map_counts: dict[str, list[int]] = {}       # map_clean -> [unique_games, wins]
         faction_counts: dict[str, list[int]] = {}   # faction_short -> [rows, wins]
+        bg_counts: dict[str, list[int]] = {}        # bg_name -> [picks, wins]
+        rivalry_counts: dict[tuple[int, int], dict[str, Any]] = {}  # (canon_pid, opp_pid) -> stats
         per_player: dict[int, dict[str, Any]] = {}
         seen_canonical_match: set[tuple[int, int]] = set()
         seen_map_match: set[tuple[str, int]] = set()
@@ -3303,6 +3307,62 @@ class MatchDatabase:
                 if int(new_e) > rec["peak_new_elo"]:
                     rec["peak_new_elo"] = int(new_e)
 
+            # Battlegroup mais letal da semana entre os Veteranos
+            raw_bg_json = str(r["battlegroups_json"] or "").strip()
+            if raw_bg_json and raw_bg_json not in ("{}", "[]"):
+                try:
+                    bg_obj = json.loads(raw_bg_json)
+                    if isinstance(bg_obj, dict):
+                        bg_val = bg_obj.get(str(raw_pid)) or bg_obj.get(str(canon_pid))
+                        bg_name = ""
+                        if isinstance(bg_val, str):
+                            bg_name = bg_val.strip()
+                        elif isinstance(bg_val, dict):
+                            bg_name = str(bg_val.get("name") or bg_val.get("label") or "").strip()
+                        if bg_name:
+                            bslot = bg_counts.setdefault(bg_name, [0, 0])
+                            bslot[0] += 1
+                            if win_bool:
+                                bslot[1] += 1
+                except Exception:
+                    pass
+
+            # Rivalidades / reviravoltas da semana (Automatch)
+            if str(r["mode"] or "").strip().lower() in ("1v1", "2v2", "3v3", "4v4"):
+                raw_opps = str(r["opponents_json"] or "").strip()
+                if raw_opps and raw_opps != "[]":
+                    try:
+                        opps_list = json.loads(raw_opps)
+                        if isinstance(opps_list, list):
+                            for opp in opps_list:
+                                if not isinstance(opp, dict):
+                                    continue
+                                opp_pid = int(opp.get("profile_id", 0) or 0)
+                                if opp_pid <= 0 or opp_pid == canon_pid:
+                                    continue
+                                opp_alias = str(opp.get("alias") or f"Player {opp_pid}").strip()
+                                rslot = rivalry_counts.setdefault(
+                                    (canon_pid, opp_pid),
+                                    {
+                                        "tracked_profile_id": canon_pid,
+                                        "tracked_alias": meta["alias"],
+                                        "opponent_profile_id": opp_pid,
+                                        "opponent_alias": opp_alias,
+                                        "wins": 0,
+                                        "losses": 0,
+                                        "games": 0,
+                                    },
+                                )
+                                rslot["games"] += 1
+                                if win_bool:
+                                    rslot["wins"] += 1
+                                else:
+                                    rslot["losses"] += 1
+                                if opp_alias:
+                                    rslot["opponent_alias"] = opp_alias
+                    except Exception:
+                        pass
+
         players_list: list[dict[str, Any]] = []
         for p in per_player.values():
             g = int(p["games"])
@@ -3351,11 +3411,63 @@ class MatchDatabase:
 
         br_duels_count = sum(1 for sides in match_sides_seen.values() if True in sides and False in sides)
 
+        # Comparativo com a semana anterior
+        prev_since_ts = since_ts - days * 86400
+        prev_row = conn.execute(
+            """
+            SELECT COUNT(DISTINCT rm.match_id) AS cnt
+            FROM recorded_matches rm
+            JOIN tracked_players tp ON tp.profile_id = rm.tracked_profile_id
+            WHERE tp.active = 1
+              AND rm.completion_time >= ?
+              AND rm.completion_time < ?
+            """,
+            (prev_since_ts, since_ts),
+        ).fetchone()
+        prev_unique_matches = int(prev_row["cnt"] or 0) if prev_row else 0
+        matches_delta_pct = (
+            int(round(((len(unique_matches) - prev_unique_matches) * 100.0) / prev_unique_matches))
+            if prev_unique_matches > 0
+            else None
+        )
+
+        # Battlegroup mais letal da semana (maior WR com >= 4 jogos; fallback >= 2)
+        top_battlegroup = None
+        bg_candidates = [(k, v[0], v[1]) for k, v in bg_counts.items() if v[0] >= 4]
+        if not bg_candidates:
+            bg_candidates = [(k, v[0], v[1]) for k, v in bg_counts.items() if v[0] >= 2]
+        if bg_candidates:
+            best_bg = max(bg_candidates, key=lambda x: ((x[2] / x[1]), x[1], x[2]))
+            top_battlegroup = {
+                "name": best_bg[0],
+                "games": best_bg[1],
+                "wins": best_bg[2],
+                "win_rate": int(round((best_bg[2] * 100.0) / best_bg[1])),
+            }
+
+        # Rivalidade / Reviravolta da Semana
+        weekly_rivalry = None
+        riv_candidates = [rv for rv in rivalry_counts.values() if rv["games"] >= 2]
+        if riv_candidates:
+            # Prioriza duelos com vitórias e derrotas equilibradas ou maior volume de confrontos na semana
+            best_riv = max(
+                riv_candidates,
+                key=lambda x: (
+                    1 if (x["wins"] >= 1 and x["losses"] >= 1) else 0,
+                    x["games"],
+                    x["wins"],
+                ),
+            )
+            riv_kind = "reviravolta" if (best_riv["wins"] >= 1 and best_riv["losses"] >= 2) else "rivalidade"
+            weekly_rivalry = {**best_riv, "kind": riv_kind}
+
         return {
             "since_ts": since_ts,
             "until_ts": now,
             "window_days": days,
             "unique_matches_count": len(unique_matches),
+            "prev_unique_matches_count": prev_unique_matches,
+            "matches_delta_pct": matches_delta_pct,
             "active_players_with_games": len(players_list),
             "br_duels_count": br_duels_count,
             "most_active_player": players_by_activity[0] if players_by_activity else None,
@@ -3364,6 +3476,8 @@ class MatchDatabase:
             "top_winrate_player": top_winrate_player,
             "top_map": top_map,
             "top_faction": top_faction,
+            "top_battlegroup": top_battlegroup,
+            "weekly_rivalry": weekly_rivalry,
             "leaderboard": players_by_activity[:10],
         }
 

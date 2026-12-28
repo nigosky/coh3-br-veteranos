@@ -421,6 +421,122 @@ def _resolve_weekly_summary_webhook() -> str:
     return ""
 
 
+def evaluate_match_milestones(
+    db: MatchDatabase,
+    grp: dict[str, Any],
+) -> list[dict[str, Any]]:
+    """Detecta marcos especiais da partida (Automatch): NOVO PEAK ELO, EM CHAMAS (5V+ seg.) e ZEBRA/UPSET (+200 ELO)."""
+    recs = grp.get("records") or [grp.get("primary") or grp]
+    primary = grp.get("primary") or (recs[0] if recs else {})
+    mode = str(primary.get("mode") or "").strip().lower()
+    if mode not in ("1v1", "2v2", "3v3", "4v4"):
+        return []
+
+    match_id = int(grp.get("match_id") or primary.get("match_id") or 0)
+    milestones: list[dict[str, Any]] = []
+    seen_keys: set[tuple[str, int]] = set()
+    conn = db._connect()
+
+    # Pré-calcula médias de ELO dos times para detecção de Zebra/Upset (+200 ELO)
+    players = primary.get("players") or []
+    team_elos: dict[int, list[int]] = {}
+    for p in players:
+        if not isinstance(p, dict):
+            continue
+        tid = int(p.get("team_id", -1))
+        elo = int(p.get("old_elo") or p.get("elo") or 0)
+        if tid in (0, 1) and elo > 0:
+            team_elos.setdefault(tid, []).append(elo)
+
+    for rec in recs:
+        if not isinstance(rec, dict):
+            continue
+        pid = int(rec.get("tracked_profile_id", 0) or 0)
+        if pid <= 0:
+            continue
+        alias = str(rec.get("tracked_alias") or f"Player {pid}").strip()
+        win = bool(rec.get("win"))
+        new_elo = int(rec.get("new_elo") or 0)
+
+        # 1) NOVO PEAK ELO (exige >= 3 partidas ranqueadas anteriores no mesmo modo)
+        if win and new_elo > 0 and ("peak_elo", pid) not in seen_keys:
+            row = conn.execute(
+                """
+                SELECT COUNT(*) AS cnt, MAX(new_elo) AS max_elo
+                FROM recorded_matches
+                WHERE tracked_profile_id = ? AND LOWER(mode) = ? AND match_id != ? AND new_elo > 0
+                """,
+                (pid, mode, match_id),
+            ).fetchone()
+            prior_cnt = int(row["cnt"] or 0) if row else 0
+            prior_max = int(row["max_elo"] or 0) if row else 0
+            if prior_cnt >= 3 and prior_max > 0 and new_elo > prior_max:
+                seen_keys.add(("peak_elo", pid))
+                milestones.append(
+                    {
+                        "kind": "peak_elo",
+                        "badge": "NOVO PEAK ELO",
+                        "alias": alias,
+                        "detail": f"{new_elo} ELO em {mode.upper()} (+{new_elo - prior_max} acima do recorde)",
+                    }
+                )
+
+        # 2) EM CHAMAS (>= 5 vitórias seguidas)
+        if win and ("hot_streak", pid) not in seen_keys:
+            hist = conn.execute(
+                """
+                SELECT win FROM recorded_matches
+                WHERE tracked_profile_id = ? AND LOWER(mode) IN ('1v1','2v2','3v3','4v4')
+                ORDER BY completion_time DESC, match_id DESC
+                LIMIT 15
+                """,
+                (pid,),
+            ).fetchall()
+            streak = 0
+            for hr in hist:
+                if bool(hr["win"]):
+                    streak += 1
+                else:
+                    break
+            if streak >= 5:
+                seen_keys.add(("hot_streak", pid))
+                milestones.append(
+                    {
+                        "kind": "hot_streak",
+                        "badge": f"EM CHAMAS • {streak}V SEG.",
+                        "alias": alias,
+                        "detail": f"{streak} vitórias seguidas no Automatch!",
+                    }
+                )
+
+        # 3) ZEBRA / UPSET (vitória contra adversário/time >= +200 ELO acima)
+        if win and ("upset", pid) not in seen_keys and len(team_elos) == 2:
+            my_tid = next(
+                (int(p.get("team_id", -1)) for p in players if isinstance(p, dict) and int(p.get("profile_id", 0) or 0) == pid),
+                -1,
+            )
+            if my_tid in (0, 1):
+                opp_tid = 1 - my_tid
+                if team_elos.get(my_tid) and team_elos.get(opp_tid):
+                    my_avg = sum(team_elos[my_tid]) / len(team_elos[my_tid])
+                    opp_avg = sum(team_elos[opp_tid]) / len(team_elos[opp_tid])
+                    gap = int(round(opp_avg - my_avg))
+                    if gap >= 200:
+                        seen_keys.add(("upset", pid))
+                        milestones.append(
+                            {
+                                "kind": "upset",
+                                "badge": "ZEBRA / UPSET",
+                                "alias": alias,
+                                "detail": f"Venceu +{gap} ELO acima ({int(round(my_avg))} vs {int(round(opp_avg))} ELO)",
+                            }
+                        )
+
+    if milestones:
+        grp["milestones"] = milestones[:2]
+    return milestones[:2]
+
+
 def maybe_post_weekly_summary(
     db: MatchDatabase,
     discord: DiscordWebhookClient,
@@ -459,8 +575,14 @@ def maybe_post_weekly_summary(
         return None
 
     try:
+        prev_weekly_msg_id = (db.get_state("last_weekly_summary_message_id") or "").strip()
         msg_id = target_discord.send_weekly_summary_card(stats)
         if msg_id:
+            if dedicated_wh and prev_weekly_msg_id and prev_weekly_msg_id != msg_id:
+                try:
+                    target_discord.delete_message(prev_weekly_msg_id)
+                except Exception as del_exc:
+                    logger.debug("[RESUMO SEMANAL] Não foi possível apagar versão anterior (%s): %s", prev_weekly_msg_id, redact_secrets(del_exc))
             if not dedicated_wh:
                 db.record_ephemeral_message(msg_id, kind="weekly_summary")
             db.set_state("last_weekly_summary_message_id", msg_id)
@@ -2847,6 +2969,18 @@ def run_cycle(
                         extra_k,
                         grp["match_id"],
                     )
+                try:
+                    ms_list = evaluate_match_milestones(db, grp)
+                    for ms in ms_list:
+                        logger.info(
+                            "[MARCO] %s -> %s: %s [#%d]",
+                            ms.get("badge"),
+                            ms.get("alias"),
+                            ms.get("detail"),
+                            grp["match_id"],
+                        )
+                except Exception as exc:
+                    logger.warning("[MARCO] Falha ao avaliar marcos da partida #%d: %s", grp["match_id"], redact_secrets(exc))
                 if smurf_ctx is not None:
                     try:
                         smurf_list = enrich_group_with_smurf_alerts(db, relic, grp, ctx=smurf_ctx)

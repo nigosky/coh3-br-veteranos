@@ -2489,6 +2489,51 @@ def _draw_kryptonite_footer_bar(
         draw.text((cursor_x, ty_score), l_str, font=score_fnt, fill=(248, 113, 113, 255))
 
 
+def _draw_milestone_footer_bar(
+    draw: ImageDraw.ImageDraw,
+    width: int,
+    y_bar: int,
+    bar_h: int,
+    milestone_entries: list[dict[str, Any]],
+) -> None:
+    """Desenha a faixa tática de marcos da partida (NOVO PEAK ELO, EM CHAMAS, ZEBRA / UPSET)."""
+    if not milestone_entries:
+        return
+    visible = milestone_entries[:2]
+    row_h = bar_h // len(visible)
+    palette = {
+        "peak_elo": ((38, 30, 12, 255), (245, 184, 46, 255), (253, 224, 71, 255)),
+        "hot_streak": ((44, 22, 12, 255), (249, 115, 22, 255), (253, 186, 116, 255)),
+        "upset": ((34, 20, 48, 255), (168, 85, 247, 255), (216, 180, 254, 255)),
+    }
+    badge_fnt = pick_font("NOVO PEAK ELO", size=12, bold=True, condensed=True)
+    alias_fnt = pick_font("Veterano", size=14, bold=True)
+    det_fnt = pick_font("Detalhe", size=13, bold=False)
+
+    for idx, ms in enumerate(visible):
+        ry = y_bar + idx * row_h
+        bg_c, acc_c, txt_c = palette.get(str(ms.get("kind") or ""), palette["peak_elo"])
+        draw.rectangle((0, ry, width, ry + row_h), fill=bg_c)
+        draw.line([(0, ry), (width, ry)], fill=acc_c, width=1)
+        draw.rectangle((0, ry, 8, ry + row_h), fill=acc_c)
+
+        badge_txt = str(ms.get("badge") or "MARCO").upper()
+        bw = int(text_width(draw, badge_txt, badge_fnt) + 20)
+        bx, by = 18, ry + (row_h - 22) // 2
+        draw.rounded_rectangle((bx, by, bx + bw, by + 22), radius=5, fill=(18, 20, 26, 255), outline=acc_c, width=1)
+        draw.text((bx + 10, by + 4), badge_txt, font=badge_fnt, fill=txt_c)
+
+        tx = bx + bw + 12
+        alias_txt = str(ms.get("alias") or "Veterano")
+        draw.text((tx, ry + (row_h - 16) // 2), alias_txt, font=alias_fnt, fill=(243, 244, 246, 255))
+        tx += int(text_width(draw, alias_txt, alias_fnt) + 10)
+
+        detail_txt = str(ms.get("detail") or "")
+        if detail_txt:
+            d_disp, _ = truncate_to_px(draw, detail_txt, max_px=max(80, width - tx - 16), size=13, bold=False)
+            draw.text((tx, ry + (row_h - 15) // 2 + 1), d_disp, font=det_fnt, fill=(212, 218, 228, 255))
+
+
 def render_single_match_card_png(
     grp: dict[str, Any],
     avatar_provider: SteamAvatarProvider,
@@ -2569,6 +2614,11 @@ def render_single_match_card_png(
         if int(a.get("opponent_profile_id", 0) or 0) > 0
     }
 
+    raw_milestones = grp.get("milestones") or primary.get("milestones") or []
+    milestone_entries: list[dict[str, Any]] = [
+        m for m in (raw_milestones if isinstance(raw_milestones, list) else []) if isinstance(m, dict)
+    ][:2]
+
     duel_banner_h = 34 if is_duel else 0
     max_team = max(len(axis_p), len(allies_p), 1)
     top_bar_h = 90
@@ -2579,12 +2629,22 @@ def render_single_match_card_png(
     fregues_bar_h = (74 if len(fregues_entries) >= 2 else 42) if fregues_entries else 0
     kryptonite_bar_h = (74 if len(kryptonite_entries) >= 2 else 42) if kryptonite_entries else 0
     smurf_bar_h = (104 if len(smurf_entries) >= 2 else 56) if smurf_entries else 0
-    total_h = columns_bottom_h + nemesis_bar_h + fregues_bar_h + kryptonite_bar_h + smurf_bar_h
+    milestone_bar_h = (len(milestone_entries) * 38) if milestone_entries else 0
+    total_h = columns_bottom_h + nemesis_bar_h + fregues_bar_h + kryptonite_bar_h + smurf_bar_h + milestone_bar_h
 
     bg_fill = (28, 25, 20, 255) if is_duel else (26, 28, 34, 255)
     img = Image.new("RGBA", (width, total_h), bg_fill)
     draw = ImageDraw.Draw(img)
     accent_col, pill_col, pill_text = _compute_match_result_style(recs, primary, axis_p, allies_p)
+
+    if milestone_entries:
+        _draw_milestone_footer_bar(
+            draw=draw,
+            width=width,
+            y_bar=columns_bottom_h + nemesis_bar_h + fregues_bar_h + kryptonite_bar_h + smurf_bar_h,
+            bar_h=milestone_bar_h,
+            milestone_entries=milestone_entries,
+        )
 
     if is_duel:
         draw.rectangle((0, 0, width, duel_banner_h), fill=(44, 34, 12, 255))
@@ -2736,6 +2796,15 @@ def render_single_match_card_png(
             bar_h=smurf_bar_h,
             smurf_alerts=smurf_entries,
             is_duel=is_duel,
+        )
+
+    if milestone_entries:
+        _draw_milestone_footer_bar(
+            draw=draw,
+            width=width,
+            y_bar=columns_bottom_h + nemesis_bar_h + fregues_bar_h + kryptonite_bar_h + smurf_bar_h,
+            bar_h=milestone_bar_h,
+            milestone_entries=milestone_entries,
         )
 
     if is_duel:
@@ -2970,7 +3039,8 @@ def render_weekly_summary_card_png(
 ) -> bytes:
     width = 860
     header_h = 62
-    kpi_grid_h = 166
+    has_extra_row = bool(weekly_stats.get("top_battlegroup") or weekly_stats.get("weekly_rivalry"))
+    kpi_grid_h = 244 if has_extra_row else 166
     col_hdr_h = 34
     row_h = 40
 
@@ -3007,9 +3077,12 @@ def render_weekly_summary_card_png(
     active_cnt = int(weekly_stats.get("active_players_with_games", 0))
     duels_cnt = int(weekly_stats.get("br_duels_count", 0))
 
+    delta_pct = weekly_stats.get("matches_delta_pct")
+    delta_txt = f" ({delta_pct:+d}% vs. sem. ant.)" if isinstance(delta_pct, int) else ""
+
     sub_str = (
-        f"Período: {d_start} a {d_end}  •  {uniq_games} partidas únicas  •  "
-        f"{active_cnt} monitorados em ação  •  {duels_cnt} clássico(s) BR"
+        f"Período: {d_start} a {d_end}  •  {uniq_games} partidas{delta_txt}  •  "
+        f"{active_cnt} monitorados  •  {duels_cnt} clássico(s) BR"
     )
     sub_fnt = pick_font(sub_str, size=13, bold=True)
     draw.text((58, 36), sub_str, font=sub_fnt, fill=(208, 200, 184, 255))
@@ -3141,6 +3214,61 @@ def render_weekly_summary_card_png(
         (251, 146, 60, 255),
         player_obj=None,
     )
+
+    if has_extra_row:
+        row3_y = row2_y + box_h + 10
+        top_bg = weekly_stats.get("top_battlegroup")
+        if isinstance(top_bg, dict):
+            _draw_kpi_box(
+                left_x,
+                row3_y,
+                box_w,
+                box_h,
+                "BATTLEGROUP MAIS LETAL (7 DIAS)",
+                str(top_bg.get("name") or "N/D"),
+                f"{int(top_bg.get('win_rate', 0))}% de vitórias  •  {int(top_bg.get('wins', 0))}V em {int(top_bg.get('games', 0))} jogos",
+                (192, 132, 252, 255),
+                player_obj=None,
+            )
+        else:
+            _draw_kpi_box(
+                left_x,
+                row3_y,
+                box_w,
+                box_h,
+                "BATTLEGROUP MAIS LETAL (7 DIAS)",
+                "Sem amostra suficiente",
+                "Mínimo de 2 jogos com BG",
+                (192, 132, 252, 255),
+                player_obj=None,
+            )
+
+        riv = weekly_stats.get("weekly_rivalry")
+        if isinstance(riv, dict):
+            riv_kicker = "REVIRAVOLTA DA SEMANA" if riv.get("kind") == "reviravolta" else "RIVALIDADE DA SEMANA"
+            _draw_kpi_box(
+                right_x,
+                row3_y,
+                box_w,
+                box_h,
+                riv_kicker,
+                f"{riv.get('tracked_alias')} vs {riv.get('opponent_alias')}",
+                f"{int(riv.get('games', 0))} confrontos na semana ({int(riv.get('wins', 0))}V - {int(riv.get('losses', 0))}D)",
+                (244, 63, 94, 255),
+                player_obj=None,
+            )
+        else:
+            _draw_kpi_box(
+                right_x,
+                row3_y,
+                box_w,
+                box_h,
+                "RIVALIDADE DA SEMANA",
+                "Sem revanche repetida",
+                "Nenhum duelo repetido nos últimos 7 dias",
+                (244, 63, 94, 255),
+                player_obj=None,
+            )
 
     # Cabeçalho da Tabela Top Jogadores da Semana
     y_tbl = header_h + kpi_grid_h

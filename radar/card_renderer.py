@@ -1183,6 +1183,8 @@ def _resolve_player_badges(
     include_presence: bool = True,
 ) -> list[tuple[str, tuple[int, int, int, int], tuple[int, int, int, int], tuple[int, int, int, int]]]:
     badges: list[tuple[str, tuple[int, int, int, int], tuple[int, int, int, int], tuple[int, int, int, int]]] = []
+    if bool(pl.get("just_entered_coh3")):
+        badges.append(("ENTROU AGORA", (16, 62, 38, 255), (74, 222, 128, 255), (187, 247, 208, 255)))
     if _is_smurf_entry(pl) and "(smurf:" not in str(pl.get("alias") or "").lower():
         badges.append(("SMURF", (16, 46, 68, 255), (56, 189, 248, 230), (186, 230, 253, 255)))
     if bool(pl.get("priority_watch")):

@@ -2264,6 +2264,33 @@ def run_lobby_radar_sync(
     mon_bucket = snapshot["monitorados"]
     oth_bucket = snapshot["outros_brasileiros"]
 
+    # Sinalizador "ENTROU AGORA": marca quem abriu o CoH3 nos últimos 10 minutos
+    prev_entered_raw = state.get("coh3_entered_ts")
+    prev_entered: dict[str, int] = (
+        {str(k): int(v) for k, v in prev_entered_raw.items() if str(k).isdigit() and int(v or 0) > 0}
+        if isinstance(prev_entered_raw, dict)
+        else {}
+    )
+    has_prior_sync = int(state.get("last_sync_ts", 0) or 0) > 0
+    new_entered: dict[str, int] = {}
+    for bkt in (vet_bucket, mon_bucket, oth_bucket):
+        for pl in bkt.get("in_coh3") or []:
+            pid_key = str(int(pl.get("profile_id", 0) or 0))
+            if pid_key == "0":
+                continue
+            if pid_key in prev_entered:
+                first_ts = prev_entered[pid_key]
+            elif has_prior_sync:
+                first_ts = now_ts
+            else:
+                first_ts = max(1, now_ts - 900)
+            new_entered[pid_key] = first_ts
+            if (now_ts - first_ts) <= 600:
+                pl["just_entered_coh3"] = True
+    if new_entered != prev_entered:
+        state["coh3_entered_ts"] = new_entered
+        state_dirty = True
+
     summary["in_coh3"] = len(vet_bucket["in_coh3"])
     summary["online_steam"] = len(vet_bucket["online_steam"])
     summary["recent_relic"] = len(vet_bucket["recent_relic"])
