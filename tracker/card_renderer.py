@@ -412,8 +412,15 @@ def _draw_player_alias(
 
 
 def _encode_rgb_png(img: Image.Image) -> bytes:
+    rgb = img.convert("RGB")
+    try:
+        from shared.branding import append_portal_footer_image
+
+        rgb = append_portal_footer_image(rgb)
+    except Exception:
+        pass
     out = io.BytesIO()
-    img.convert("RGB").save(out, format="PNG", compress_level=6)
+    rgb.save(out, format="PNG", compress_level=6)
     return out.getvalue()
 
 

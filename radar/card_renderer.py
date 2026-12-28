@@ -2571,6 +2571,12 @@ def _render_single_category_card_png(
 
     rgb = Image.new("RGB", img.size, (16, 19, 25))
     rgb.paste(img, mask=img.split()[3])
+    try:
+        from shared.branding import append_portal_footer_image
+
+        rgb = append_portal_footer_image(rgb)
+    except Exception:
+        pass
     buf = io.BytesIO()
     rgb.save(buf, format="PNG", optimize=True)
     return buf.getvalue()
