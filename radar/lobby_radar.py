@@ -2265,6 +2265,7 @@ def run_lobby_radar_sync(
     oth_bucket = snapshot["outros_brasileiros"]
 
     # Sinalizador "ENTROU AGORA": marca quem abriu o CoH3 nos últimos 10 minutos
+    cur_ts = int(now_ts) if now_ts is not None else int(time.time())
     prev_entered_raw = state.get("coh3_entered_ts")
     prev_entered: dict[str, int] = (
         {str(k): int(v) for k, v in prev_entered_raw.items() if str(k).isdigit() and int(v or 0) > 0}
@@ -2281,11 +2282,11 @@ def run_lobby_radar_sync(
             if pid_key in prev_entered:
                 first_ts = prev_entered[pid_key]
             elif has_prior_sync:
-                first_ts = now_ts
+                first_ts = cur_ts
             else:
-                first_ts = max(1, now_ts - 900)
+                first_ts = max(1, cur_ts - 900)
             new_entered[pid_key] = first_ts
-            if (now_ts - first_ts) <= 600:
+            if (cur_ts - first_ts) <= 600:
                 pl["just_entered_coh3"] = True
     if new_entered != prev_entered:
         state["coh3_entered_ts"] = new_entered
