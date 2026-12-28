@@ -91,7 +91,7 @@ HAS_CJK_RE = re.compile(
     r"[\u1100-\u11ff\u2e80-\u33ff\u3400-\u4dbf\u4e00-\u9fff"
     r"\uac00-\ud7af\uf900-\ufaff\ufe30-\ufe4f\uff00-\uffef]"
 )
-NEEDS_DEJAVU_RE = re.compile(r"[^\u0000-\u024f]")
+NEEDS_DEJAVU_RE = re.compile(r"[^\u0000-\u024f\u2013\u2014\u2022\u00b7\u2264\u2265]")
 
 
 class _SteamXMLRedirectHandler(urllib.request.HTTPRedirectHandler):
@@ -154,7 +154,7 @@ def get_steam_game_logo(
     highlight_coh3: bool = False,
     allow_network: bool = True,
 ) -> Image.Image | None:
-    """Retorna emblema vetorial nítido para CoH3 ou header HD da Steam estilizado para outros jogos."""
+    """Retorna header HD oficial da Steam (com realce dourado e destaque para CoH3)."""
     clean_id = str(app_id or "").strip()
     if not SAFE_STEAM_APP_ID_RE.fullmatch(clean_id):
         return None
@@ -163,13 +163,10 @@ def get_steam_game_logo(
     if ck in _STEAM_GAME_LOGO_CACHE:
         return _STEAM_GAME_LOGO_CACHE[ck]
 
-    if is_coh3:
-        emblem = _render_coh3_emblem(w=w, h=h)
-        _STEAM_GAME_LOGO_CACHE[ck] = emblem
-        return emblem
-
     if not allow_network:
-        return None
+        fallback = _render_coh3_emblem(w=w, h=h) if is_coh3 else None
+        _STEAM_GAME_LOGO_CACHE[ck] = fallback
+        return fallback
 
     url = f"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/{clean_id}/header.jpg"
     try:
@@ -180,22 +177,34 @@ def get_steam_game_logo(
         with Image.open(io.BytesIO(raw)) as im:
             im.load()
             if (im.format or "").upper() not in ALLOWED_DECODER_FORMATS:
-                _STEAM_GAME_LOGO_CACHE[ck] = None
-                return None
+                fallback = _render_coh3_emblem(w=w, h=h) if is_coh3 else None
+                _STEAM_GAME_LOGO_CACHE[ck] = fallback
+                return fallback
             base = im.convert("RGBA").resize((w, h), Image.Resampling.LANCZOS)
-        base = ImageEnhance.Sharpness(base).enhance(1.35)
-        base = ImageEnhance.Brightness(base).enhance(0.86)
-        framed = Image.new("RGBA", (w + 2, h + 2), (0, 0, 0, 0))
-        framed.paste(base, (1, 1), base)
-        fd = ImageDraw.Draw(framed)
-        fd.rectangle((0, 0, w + 1, h + 1), outline=(71, 85, 105, 220), width=1)
+        if is_coh3:
+            base = ImageEnhance.Sharpness(base).enhance(1.4)
+            base = ImageEnhance.Contrast(base).enhance(1.12)
+            base = ImageEnhance.Brightness(base).enhance(1.08)
+            pad = 2
+            framed = Image.new("RGBA", (w + pad * 2, h + pad * 2), (0, 0, 0, 0))
+            framed.paste(base, (pad, pad), base)
+            fd = ImageDraw.Draw(framed)
+            fd.rounded_rectangle((0, 0, w + pad * 2 - 1, h + pad * 2 - 1), radius=4, outline=(250, 204, 21, 255), width=2)
+        else:
+            base = ImageEnhance.Sharpness(base).enhance(1.35)
+            base = ImageEnhance.Brightness(base).enhance(0.86)
+            framed = Image.new("RGBA", (w + 2, h + 2), (0, 0, 0, 0))
+            framed.paste(base, (1, 1), base)
+            fd = ImageDraw.Draw(framed)
+            fd.rectangle((0, 0, w + 1, h + 1), outline=(71, 85, 105, 220), width=1)
         if len(_STEAM_GAME_LOGO_CACHE) >= 128:
             _STEAM_GAME_LOGO_CACHE.clear()
         _STEAM_GAME_LOGO_CACHE[ck] = framed
         return framed
     except Exception:
-        _STEAM_GAME_LOGO_CACHE[ck] = None
-        return None
+        fallback = _render_coh3_emblem(w=w, h=h) if is_coh3 else None
+        _STEAM_GAME_LOGO_CACHE[ck] = fallback
+        return fallback
 
 
 _FONT_CACHE: dict[tuple[str, int], ImageFont.FreeTypeFont | ImageFont.ImageFont] = {}
@@ -222,10 +231,10 @@ FONT_CANDIDATES: dict[str, list[str]] = {
         "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
     ],
     "condensed_bold": [
-        "/usr/share/fonts/truetype/roboto/unhinted/RobotoCondensed-Bold.ttf",
-        "/usr/share/fonts/truetype/roboto/hinted/RobotoCondensed-Bold.ttf",
-        "/usr/share/fonts/truetype/roboto/RobotoCondensed-Bold.ttf",
         "/usr/share/fonts/truetype/roboto/unhinted/RobotoTTF/Roboto-Bold.ttf",
+        "/usr/share/fonts/truetype/roboto/hinted/Roboto-Bold.ttf",
+        "/usr/share/fonts/truetype/roboto/Roboto-Bold.ttf",
+        "/usr/share/fonts/truetype/roboto/unhinted/RobotoCondensed-Bold.ttf",
         "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
     ],
     "unicode_regular": ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"],
@@ -1587,7 +1596,7 @@ def _draw_category_block(
         draw.line([(rail_w + 10, y + sec_hdr_h - 1), (width - 12, y + sec_hdr_h - 1)], fill=(34, 197, 94, 145), width=1)
         dot_y = y + (sec_hdr_h - 12) // 2
         draw.ellipse((24, dot_y, 36, dot_y + 12), fill=(74, 222, 128, 255))
-        s1_txt = f"JOGANDO COH3 AGORA ({len(in_coh3)})"
+        s1_txt = f"COMPANY OF HEROES 3 ({len(in_coh3)})"
         s1_fnt = pick_font(s1_txt, size=18, bold=True, condensed=True)
         draw.text((46, y + 9), s1_txt, font=s1_fnt, fill=(134, 239, 172, 255))
         if (not is_curated and any(resolve_prominence_tier(p, is_veteranos=False, is_in_coh3=True) == "high" for p in in_coh3)) or (
@@ -1743,16 +1752,18 @@ def _draw_category_block(
                             note_raw = FOREIGN_VPN_WARNING_TEXT
                             note_col = FOREIGN_VPN_WARNING_COLOR
                         else:
-                            note_raw = str(pl.get("status_note") or "No CoH3 agora")
+                            note_raw = str(pl.get("status_note") or "CoH3 aberto agora")
+                            if note_raw == "Com Company of Heroes 3 aberto agora":
+                                note_raw = "CoH3 aberto agora"
                             note_col = (253, 224, 71, 255) if "menu/fila" in note_raw else (134, 239, 172, 255)
                         coh3_logo_x = cx0 + 50
                         coh3_logo = (
-                            get_steam_game_logo(COH3_APP_ID, w=42, h=16, highlight_coh3=True, allow_network=getattr(avatar_provider, "allow_network", True))
+                            get_steam_game_logo(COH3_APP_ID, w=44, h=20, highlight_coh3=True, allow_network=getattr(avatar_provider, "allow_network", True))
                             if not is_foreign_row
                             else None
                         )
                         if coh3_logo is not None:
-                            img.paste(coh3_logo, (coh3_logo_x, ry + 34), coh3_logo)
+                            img.paste(coh3_logo, (coh3_logo_x, ry + 32), coh3_logo)
                             coh3_logo_x += coh3_logo.width + 6
                         st_disp, st_fnt = truncate_to_px(
                             draw,
@@ -1831,23 +1842,25 @@ def _draw_category_block(
                             note_col = FOREIGN_VPN_WARNING_COLOR
                             note_sz = 17
                         else:
-                            note_raw = str(pl.get("status_note") or "Com Company of Heroes 3 aberto agora")
+                            note_raw = str(pl.get("status_note") or "CoH3 aberto agora")
+                            if note_raw == "Com Company of Heroes 3 aberto agora":
+                                note_raw = "CoH3 aberto agora"
                             note_col = (253, 224, 71, 255) if "menu/fila" in note_raw else (134, 239, 172, 255)
-                            note_sz = 18
-                        note_disp, n_fnt = truncate_to_px(draw, note_raw, max_px=470, size=note_sz, bold=True)
+                            note_sz = 17
+                        note_disp, n_fnt = truncate_to_px(draw, note_raw, max_px=420, size=note_sz, bold=True)
                         nw = text_width(draw, note_disp, n_fnt)
                         note_x = width - 26 - nw
-                        draw_text_safe(draw, (note_x, y + 19), note_disp, font=n_fnt, fill=note_col, bold=True)
+                        draw_text_safe(draw, (note_x, y + 20), note_disp, font=n_fnt, fill=note_col, bold=True)
 
                         coh3_logo_1col = (
-                            get_steam_game_logo(COH3_APP_ID, w=54, h=20, highlight_coh3=True, allow_network=getattr(avatar_provider, "allow_network", True))
+                            get_steam_game_logo(COH3_APP_ID, w=58, h=27, highlight_coh3=True, allow_network=getattr(avatar_provider, "allow_network", True))
                             if not is_foreign_row
                             else None
                         )
                         status_left_x = note_x
                         if coh3_logo_1col is not None:
-                            logo_x = int(note_x - coh3_logo_1col.width - 8)
-                            img.paste(coh3_logo_1col, (logo_x, y + 19), coh3_logo_1col)
+                            logo_x = int(note_x - coh3_logo_1col.width - 10)
+                            img.paste(coh3_logo_1col, (logo_x, y + 16), coh3_logo_1col)
                             status_left_x = logo_x
 
                         if is_high and elo_val > 0:
@@ -2232,7 +2245,7 @@ def _draw_category_block(
         draw.line([(rail_w + 10, y + sec_hdr_h - 1), (width - 12, y + sec_hdr_h - 1)], fill=(245, 184, 46, 135), width=1)
         dot_y = y + (sec_hdr_h - 12) // 2
         draw.ellipse((24, dot_y, 36, dot_y + 12), fill=(245, 184, 46, 255))
-        s3_txt = f"ATIVOS NA RELIC  •  INVISÍVEIS ({len(recent)})"
+        s3_txt = f"INVISÍVEIS NA RELIC ({len(recent)})"
         s3_fnt = pick_font(s3_txt, size=18, bold=True, condensed=True)
         draw.text((46, y + 9), s3_txt, font=s3_fnt, fill=(253, 224, 71, 255))
         y += sec_hdr_h
@@ -2619,11 +2632,11 @@ def _render_single_category_card_png(
     quorum_txt = ""
     if is_veteranos and n_coh3 >= 2:
         if n_coh3 == 2:
-            quorum_txt = "2 Veteranos no CoH3 agora  •  ideal para fechar 2v2 ou chamar +1/+2!"
+            quorum_txt = "Ideal para fechar 2v2 ou chamar +1/+2!"
         elif n_coh3 == 3:
-            quorum_txt = "3 Veteranos no CoH3 agora  •  falta 1 para fechar 4v4!"
+            quorum_txt = "Falta 1 veterano para fechar 4v4!"
         else:
-            quorum_txt = f"{n_coh3} Veteranos no CoH3 agora  •  esquadrão 4v4 completo ou clássico BR!"
+            quorum_txt = "Esquadrão 4v4 completo ou clássico entre veteranos!"
     quorum_h = 34 if quorum_txt else 0
     total_h += quorum_h
 
@@ -2661,27 +2674,19 @@ def _render_single_category_card_png(
     if is_veteranos:
         hdr_icon = get_veteranos_badge_icon(size=44)
         img.paste(hdr_icon, (26, 20), hdr_icon)
-        title_txt = f"RADAR AO VIVO  •  VETERANOS ({total_cat})" if total_cat > 0 else "RADAR AO VIVO  •  VETERANOS"
+        title_txt = "RADAR AO VIVO  •  VETERANOS"
         title_col = (253, 224, 71, 255)
         title_x = 82
     elif is_monitorados:
         hdr_icon = get_monitorados_badge_icon(size=44)
         img.paste(hdr_icon, (26, 18), hdr_icon)
-        title_txt = (
-            f"RADAR AO VIVO  •  MONITORADOS ({total_cat})"
-            if total_cat > 0
-            else "RADAR AO VIVO  •  MONITORADOS"
-        )
+        title_txt = "RADAR AO VIVO  •  MONITORADOS"
         title_col = (147, 197, 253, 255)
         title_x = 82
     else:
         hdr_icon = get_br_flag(w=44, h=30)
         img.paste(hdr_icon, (26, 27), hdr_icon)
-        title_txt = (
-            f"OUTROS BRASILEIROS  •  ATIVOS COH3 ≤{active_days} DIAS ({total_cat})"
-            if total_cat > 0
-            else f"OUTROS BRASILEIROS  •  ATIVOS COH3 ≤{active_days} DIAS"
-        )
+        title_txt = "RADAR AO VIVO  •  COMUNIDADE BR"
         title_col = (94, 234, 212, 255)
         title_x = 84
 
@@ -2714,13 +2719,14 @@ def _render_single_category_card_png(
     draw.text((title_x, title_y), title_txt, font=t_fnt, fill=title_col)
 
     brt_str = datetime.fromtimestamp(now_ts, tz=BRT_TZ).strftime("%d/%m às %H:%M BRT")
-    sub_txt = (
-        f"No CoH3 agora: {n_coh3}   •   Online Steam: {n_online}"
-        + (f"   •   Invisíveis: {n_recent}" if n_recent else "")
-        + f"   •   {brt_str}"
-    )
-    sub_fnt = pick_font(sub_txt, size=18, bold=True)
-    draw.text((title_x, 50), sub_txt, font=sub_fnt, fill=(203, 213, 225, 255))
+    if is_veteranos:
+        sub_txt = f"{brt_str}  •  {total_cat} veteranos monitorados" if total_cat > 0 else brt_str
+    elif is_monitorados:
+        sub_txt = f"{brt_str}  •  {total_cat} jogadores monitorados" if total_cat > 0 else brt_str
+    else:
+        sub_txt = f"{brt_str}  •  ativos no CoH3 ≤{active_days}d" + (f" ({total_cat})" if total_cat > 0 else "")
+    sub_fnt = pick_font(sub_txt, size=16, bold=False)
+    draw.text((title_x, 51), sub_txt, font=sub_fnt, fill=(148, 163, 184, 255))
 
     draw.rounded_rectangle((pill_x, pill_y, pill_x + pill_w, pill_y + pill_h), radius=19, fill=pill_bg)
     p_fnt = pick_font(pill_txt, size=19, bold=True, condensed=True)
