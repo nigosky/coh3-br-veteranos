@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:18:09.798896+00:00",
+  "generated_at": "2026-12-28T14:23:33.718753+00:00",
   "candidates_evaluated": 104,
   "total_battlegroups": 28,
   "title_tally": [
@@ -2115,11 +2115,11 @@
         "country": "br",
         "category": "Veterano",
         "is_veterano": true,
-        "score": 580.4,
-        "eff_elo": 1565.9,
-        "fac_raw_elo": 1567,
+        "score": 581.5,
+        "eff_elo": 1569.8,
+        "fac_raw_elo": 1572,
         "fac_mode": "2v2",
-        "best_12_elo": 1567,
+        "best_12_elo": 1572,
         "best_12_mode": "2v2",
         "cohdb_rating": 1573,
         "avg_enemy_adj_elo": 1395.7,
@@ -2156,7 +2156,7 @@
         "upset_avg_gap": 67.0,
         "stomp_win_rate": 22.9,
         "prev_score": 579.0,
-        "score_delta": 1.4
+        "score_delta": 2.5
       },
       "top3": [
         {
@@ -2221,11 +2221,11 @@
           "country": "br",
           "category": "Veterano",
           "is_veterano": true,
-          "score": 580.4,
-          "eff_elo": 1565.9,
-          "fac_raw_elo": 1567,
+          "score": 581.5,
+          "eff_elo": 1569.8,
+          "fac_raw_elo": 1572,
           "fac_mode": "2v2",
-          "best_12_elo": 1567,
+          "best_12_elo": 1572,
           "best_12_mode": "2v2",
           "cohdb_rating": 1573,
           "avg_enemy_adj_elo": 1395.7,
@@ -2262,7 +2262,7 @@
           "upset_avg_gap": 67.0,
           "stomp_win_rate": 22.9,
           "prev_score": 579.0,
-          "score_delta": 1.4
+          "score_delta": 2.5
         },
         {
           "profile_id": 21206,
@@ -2337,11 +2337,11 @@
         "country": "br",
         "category": "Veterano",
         "is_veterano": true,
-        "score": 606.9,
-        "eff_elo": 1565.9,
-        "fac_raw_elo": 1567,
+        "score": 608.0,
+        "eff_elo": 1569.8,
+        "fac_raw_elo": 1572,
         "fac_mode": "2v2",
-        "best_12_elo": 1567,
+        "best_12_elo": 1572,
         "best_12_mode": "2v2",
         "cohdb_rating": 1573,
         "avg_enemy_adj_elo": 1395.7,
@@ -2381,7 +2381,7 @@
         "streak_weeks": 6,
         "prev_champion_alias": "",
         "prev_score": 605.5,
-        "score_delta": 1.4
+        "score_delta": 2.5
       },
       "runner_up": {
         "profile_id": 462597,
@@ -2443,11 +2443,11 @@
           "country": "br",
           "category": "Veterano",
           "is_veterano": true,
-          "score": 606.9,
-          "eff_elo": 1565.9,
-          "fac_raw_elo": 1567,
+          "score": 608.0,
+          "eff_elo": 1569.8,
+          "fac_raw_elo": 1572,
           "fac_mode": "2v2",
-          "best_12_elo": 1567,
+          "best_12_elo": 1572,
           "best_12_mode": "2v2",
           "cohdb_rating": 1573,
           "avg_enemy_adj_elo": 1395.7,
@@ -2487,7 +2487,7 @@
           "streak_weeks": 6,
           "prev_champion_alias": "",
           "prev_score": 605.5,
-          "score_delta": 1.4
+          "score_delta": 2.5
         },
         {
           "profile_id": 462597,
@@ -2889,11 +2889,11 @@
         "country": "br",
         "category": "Veterano",
         "is_veterano": true,
-        "score": 591.4,
-        "eff_elo": 1565.9,
-        "fac_raw_elo": 1567,
+        "score": 592.5,
+        "eff_elo": 1569.8,
+        "fac_raw_elo": 1572,
         "fac_mode": "2v2",
-        "best_12_elo": 1567,
+        "best_12_elo": 1572,
         "best_12_mode": "2v2",
         "cohdb_rating": 1573,
         "avg_enemy_adj_elo": 1395.7,
@@ -2933,7 +2933,7 @@
         "streak_weeks": 4,
         "prev_champion_alias": "Armaddin",
         "prev_score": 590.0,
-        "score_delta": 1.4
+        "score_delta": 2.5
       },
       "runner_up": {
         "profile_id": 639157,
@@ -2995,11 +2995,11 @@
           "country": "br",
           "category": "Veterano",
           "is_veterano": true,
-          "score": 591.4,
-          "eff_elo": 1565.9,
-          "fac_raw_elo": 1567,
+          "score": 592.5,
+          "eff_elo": 1569.8,
+          "fac_raw_elo": 1572,
           "fac_mode": "2v2",
-          "best_12_elo": 1567,
+          "best_12_elo": 1572,
           "best_12_mode": "2v2",
           "cohdb_rating": 1573,
           "avg_enemy_adj_elo": 1395.7,
@@ -3039,7 +3039,7 @@
           "streak_weeks": 4,
           "prev_champion_alias": "Armaddin",
           "prev_score": 590.0,
-          "score_delta": 1.4
+          "score_delta": 2.5
         },
         {
           "profile_id": 639157,
@@ -3165,11 +3165,11 @@
         "country": "br",
         "category": "Veterano",
         "is_veterano": true,
-        "score": 556.1,
-        "eff_elo": 1565.9,
-        "fac_raw_elo": 1567,
+        "score": 557.2,
+        "eff_elo": 1569.8,
+        "fac_raw_elo": 1572,
         "fac_mode": "2v2",
-        "best_12_elo": 1567,
+        "best_12_elo": 1572,
         "best_12_mode": "2v2",
         "cohdb_rating": 1573,
         "avg_enemy_adj_elo": 1395.7,
@@ -3209,7 +3209,7 @@
         "streak_weeks": 4,
         "prev_champion_alias": "arc",
         "prev_score": 554.7,
-        "score_delta": 1.4
+        "score_delta": 2.5
       },
       "runner_up": {
         "profile_id": 1005730,
@@ -3271,11 +3271,11 @@
           "country": "br",
           "category": "Veterano",
           "is_veterano": true,
-          "score": 556.1,
-          "eff_elo": 1565.9,
-          "fac_raw_elo": 1567,
+          "score": 557.2,
+          "eff_elo": 1569.8,
+          "fac_raw_elo": 1572,
           "fac_mode": "2v2",
-          "best_12_elo": 1567,
+          "best_12_elo": 1572,
           "best_12_mode": "2v2",
           "cohdb_rating": 1573,
           "avg_enemy_adj_elo": 1395.7,
@@ -3315,7 +3315,7 @@
           "streak_weeks": 4,
           "prev_champion_alias": "arc",
           "prev_score": 554.7,
-          "score_delta": 1.4
+          "score_delta": 2.5
         },
         {
           "profile_id": 1005730,
@@ -3652,11 +3652,11 @@
           "country": "br",
           "category": "Veterano",
           "is_veterano": true,
-          "score": 497.4,
-          "eff_elo": 1565.9,
-          "fac_raw_elo": 1567,
+          "score": 498.4,
+          "eff_elo": 1569.8,
+          "fac_raw_elo": 1572,
           "fac_mode": "2v2",
-          "best_12_elo": 1567,
+          "best_12_elo": 1572,
           "best_12_mode": "2v2",
           "cohdb_rating": 1573,
           "avg_enemy_adj_elo": 1395.7,
@@ -3693,7 +3693,7 @@
           "upset_avg_gap": 67.0,
           "stomp_win_rate": 22.9,
           "prev_score": 495.9,
-          "score_delta": 1.5
+          "score_delta": 2.5
         }
       ],
       "belt_status": "defended",
@@ -3717,11 +3717,11 @@
         "country": "br",
         "category": "Veterano",
         "is_veterano": true,
-        "score": 485.6,
-        "eff_elo": 1565.9,
-        "fac_raw_elo": 1567,
+        "score": 486.7,
+        "eff_elo": 1569.8,
+        "fac_raw_elo": 1572,
         "fac_mode": "2v2",
-        "best_12_elo": 1567,
+        "best_12_elo": 1572,
         "best_12_mode": "2v2",
         "cohdb_rating": 1573,
         "avg_enemy_adj_elo": 1395.7,
@@ -3761,7 +3761,7 @@
         "streak_weeks": 5,
         "prev_champion_alias": "Armaddin",
         "prev_score": 484.2,
-        "score_delta": 1.4
+        "score_delta": 2.5
       },
       "runner_up": {
         "profile_id": 21206,
@@ -3823,11 +3823,11 @@
           "country": "br",
           "category": "Veterano",
           "is_veterano": true,
-          "score": 485.6,
-          "eff_elo": 1565.9,
-          "fac_raw_elo": 1567,
+          "score": 486.7,
+          "eff_elo": 1569.8,
+          "fac_raw_elo": 1572,
           "fac_mode": "2v2",
-          "best_12_elo": 1567,
+          "best_12_elo": 1572,
           "best_12_mode": "2v2",
           "cohdb_rating": 1573,
           "avg_enemy_adj_elo": 1395.7,
@@ -3867,7 +3867,7 @@
           "streak_weeks": 5,
           "prev_champion_alias": "Armaddin",
           "prev_score": 484.2,
-          "score_delta": 1.4
+          "score_delta": 2.5
         },
         {
           "profile_id": 21206,

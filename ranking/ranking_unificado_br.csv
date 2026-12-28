@@ -1,7 +1,7 @@
 br_rank,is_monitored,inactive_fallback,smurf_of,profile_id,steam_id,original_alias,display_alias,skill_points,raw_skill_points,carry_mult,carry_sp_delta,carry_2v2_pct,ally_elo_gap,anchor_mode,anchor_score,bonus_score,elo_1v1,elo_2v2,elo_3v3,elo_4v4,wins,losses,ratio,total,last_match_date,coh3stats_url
 1,sim,nao,,639157,76561197979883434,Itaperuna,Itaperuna,2460.0,2460.0,1.0,0.0,0.0,180.2,1v1,2160.0,300.0,1580,1634,1562,1487,2236,1420,61,3656,1798417888,https://coh3stats.com/players/639157
 2,sim,nao,,21206,76561198061434984,hjax,hjax,2433.8,2433.8,1.0,0.0,0.0,-239.9,1v1,2146.0,287.8,1573,1627,1466,1512,1054,650,62,1704,1797779220,https://coh3stats.com/players/21206
-3,sim,nao,,79327,76561197963172584,Chacineiro,Chacineiro,2407.0,2407.0,1.0,0.0,0.0,-117.8,1v1,2102.0,305.0,1551,1653,1507,1547,1129,692,62,1821,1798463693,https://coh3stats.com/players/79327
+3,sim,nao,,79327,76561197963172584,Chacineiro,Chacineiro,2407.0,2407.0,1.0,0.0,0.0,-117.8,1v1,2102.0,305.0,1551,1653,1507,1547,1130,692,62,1822,1798467665,https://coh3stats.com/players/79327
 4,sim,nao,Chacineiro,1333418,76561198698969876,Charles Bronson (Smurf: Chacineiro),Charles Bronson (Smurf: Chacineiro),2239.0,2239.0,1.0,0.0,0.0,-117.8,1v1,2072.0,167.0,1536,1561,1272,,174,49,78,223,1797436573,https://coh3stats.com/players/1333418
 5,sim,nao,Chacineiro,1390350,76561198089278659,TearsInTheRain (Smurf: Chacineiro),TearsInTheRain (Smurf: Chacineiro)* (Armeegruppe Steiner),2200.7,2200.7,1.0,0.0,0.0,-117.8,1v1,2124.0,76.7,1562,1341,,,109,29,79,138,1798379132,https://coh3stats.com/players/1390350
 6,sim,nao,,366826,76561198014985380,Lem22,Lem22,2107.9,2107.9,1.0,0.0,1.5,-79.3,2v2,1805.5,302.4,1317,1537,1612,1770,2986,2355,56,5341,1798313737,https://coh3stats.com/players/366826
