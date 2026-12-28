@@ -1324,6 +1324,58 @@ class MatchDatabase:
             current_opponent_steam_id=current_opponent_steam_id,
         )
 
+    def get_classic_head_to_head(
+        self,
+        side_a_profile_ids: list[int],
+        side_b_profile_ids: list[int],
+        *,
+        up_to_completion_time: int = 0,
+        up_to_match_id: int = 0,
+    ) -> dict[str, Any] | None:
+        """Retorna placar histórico direto (H2H) entre Veteranos de lados opostos em partidas Automatch."""
+        clean_a = [int(p) for p in dict.fromkeys(side_a_profile_ids or []) if int(p) > 0]
+        clean_b = [int(p) for p in dict.fromkeys(side_b_profile_ids or []) if int(p) > 0 and int(p) not in clean_a]
+        if not clean_a or not clean_b:
+            return None
+
+        ph_a = ",".join("?" for _ in clean_a)
+        ph_b = ",".join("?" for _ in clean_b)
+        params: list[Any] = [*clean_a, *clean_b]
+        time_clause = ""
+        if int(up_to_completion_time or 0) > 0 and int(up_to_match_id or 0) > 0:
+            time_clause = " AND (completion_time < ? OR (completion_time = ? AND match_id <= ?))"
+            params.extend([int(up_to_completion_time), int(up_to_completion_time), int(up_to_match_id)])
+
+        rows = self._connect().execute(
+            f"""
+            SELECT match_id, win
+            FROM nemesis_matches
+            WHERE tracked_profile_id IN ({ph_a})
+              AND opponent_profile_id IN ({ph_b})
+              {time_clause}
+            ORDER BY completion_time ASC, match_id ASC
+            """,
+            params,
+        ).fetchall()
+
+        seen_mids: set[int] = set()
+        wins_a = 0
+        wins_b = 0
+        for r in rows:
+            mid = int(r["match_id"])
+            if mid in seen_mids:
+                continue
+            seen_mids.add(mid)
+            if bool(r["win"]):
+                wins_a += 1
+            else:
+                wins_b += 1
+
+        total = wins_a + wins_b
+        if total < 2:
+            return None
+        return {"wins_a": wins_a, "wins_b": wins_b, "total": total}
+
     def had_legacy_same_day_nemesis(
         self,
         tracked_profile_ids: list[int],

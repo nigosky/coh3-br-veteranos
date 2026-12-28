@@ -1,7 +1,13 @@
 # Lista de A Fazer — CoH3 Brasil Veteranos
 
-Todos os itens planejados foram concluídos:
+## Pendentes
+- [ ] **Widget "Radar Ao Vivo" no site `discordveteranos.com.br`:** exportar `portal_data/radar_live.json` a cada 5 min com os Veteranos no CoH3 / online na Steam para exibir um selo ao vivo no topo do site.
+- [ ] **Mensagem curta fixada no canal do Radar ("Como aparecer ao vivo"):** guia de 3 linhas ensinando a deixar *Meu perfil* e *Detalhes dos jogos* como **Público** na Steam.
 
+## Concluídos
+- [x] **Arquivar os 4 repositórios antigos no GitHub:** `coh3-br-lobby-radar`, `coh3-br-tracker`, `coh3-br-ranking` e `coh3-br-scheduler` arquivados em modo somente leitura.
+- [x] **Migrar o site `discordveteranos.com.br` (`nigosky/nigosky-coh3-br-hub`) para o monorepo:** todos os feeds JSON agora apontam para `nigosky/coh3-br-veteranos/main/portal_data`.
+- [x] **Placar Histórico de Confrontos (`H2H`) nos Clássicos do Tracker:** faixa dourada `CLÁSSICO • VETERANOS` agora inclui automaticamente o histórico direto (`H2H`) entre os Veteranos em lados opostos.
 - [x] **Faixa de quórum no topo do Radar Ao Vivo:** implementada em `radar/card_renderer.py` (destaque automático quando há 2, 3 ou 4+ Veteranos no CoH3).
 - [x] **Link clicável discreto para o portal nos alertas:** adicionado `<https://discordveteranos.com.br>` no Radar, Boletim Diário + Jogo do Dia e Boletim Semanal (sem preview grande no Discord).
 - [x] **Reformular visualmente todos os cards de alerta:** paleta mais limpa (`#090B10` / `#111622` / `#1F283A` / `#EAB308`), divisores sutis e rodapé unificado `DISCORD VETERANOS • discordveteranos.com.br`.

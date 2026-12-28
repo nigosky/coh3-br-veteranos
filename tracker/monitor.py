@@ -532,6 +532,36 @@ def evaluate_match_milestones(
                             }
                         )
 
+    # 4) CLÁSSICO H2H (Placar histórico direto quando há Veteranos em lados opostos)
+    win_recs = [r for r in recs if isinstance(r, dict) and bool(r.get("win")) and int(r.get("tracked_profile_id", 0) or 0) > 0]
+    loss_recs = [r for r in recs if isinstance(r, dict) and (not bool(r.get("win"))) and int(r.get("tracked_profile_id", 0) or 0) > 0]
+    if win_recs and loss_recs:
+        side_a_pids = [int(r["tracked_profile_id"]) for r in win_recs]
+        side_b_pids = [int(r["tracked_profile_id"]) for r in loss_recs]
+        ct = int(primary.get("completion_time") or 0)
+        h2h = db.get_classic_head_to_head(
+            side_a_pids,
+            side_b_pids,
+            up_to_completion_time=ct,
+            up_to_match_id=match_id,
+        )
+        if h2h:
+            wa = int(h2h["wins_a"])
+            wb = int(h2h["wins_b"])
+            tot = int(h2h["total"])
+            if len(win_recs) == 1 and len(loss_recs) == 1:
+                na = str(win_recs[0].get("tracked_alias") or "Veterano").strip()
+                nb = str(loss_recs[0].get("tracked_alias") or "Veterano").strip()
+                h2h_label = f"H2H: {na} {wa} × {wb} {nb}"
+            else:
+                h2h_label = f"Confronto direto: {wa}V - {wb}D ({tot} jogos)"
+            grp["classic_h2h"] = {
+                "label": h2h_label,
+                "wins_a": wa,
+                "wins_b": wb,
+                "total": tot,
+            }
+
     if milestones:
         grp["milestones"] = milestones[:2]
     return milestones[:2]

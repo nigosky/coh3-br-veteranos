@@ -2650,8 +2650,10 @@ def render_single_match_card_png(
     if is_duel:
         draw.rectangle((0, 0, width, duel_banner_h), fill=(44, 34, 12, 255))
         draw.line([(0, duel_banner_h - 1), (width, duel_banner_h - 1)], fill=(245, 184, 46, 230), width=2)
-        banner_txt = "CLÁSSICO  •  VETERANOS"
-        b_fnt = pick_font(banner_txt, size=15, bold=True, condensed=True)
+        h2h_info = grp.get("classic_h2h") or primary.get("classic_h2h")
+        h2h_lbl = str(h2h_info.get("label") or "").strip() if isinstance(h2h_info, dict) else ""
+        raw_banner_txt = f"CLÁSSICO  •  VETERANOS   |   {h2h_lbl}" if h2h_lbl else "CLÁSSICO  •  VETERANOS"
+        banner_txt, b_fnt = truncate_to_px(draw, raw_banner_txt, max_px=width - 84, size=15, bold=True)
         btw = text_width(draw, banner_txt, b_fnt)
         vet_hdr = get_veteranos_badge_icon(size=20)
         total_bw = btw + 56
