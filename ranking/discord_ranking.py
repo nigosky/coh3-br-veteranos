@@ -249,6 +249,7 @@ def build_ranking_panel_payload(
         "username": sanitize_discord_text(bot_username, max_len=80),
         "avatar_url": BOT_AVATAR_URL,
         "allowed_mentions": SAFE_ALLOWED_MENTIONS,
+        "content": "🌐 Rankings completos, 2v2/3v3/4v4 e Battlegroups: <https://discordveteranos.com.br>",
         "embeds": embeds_list[:10],
     }
 
@@ -414,6 +415,7 @@ def build_arranged_teams_panel_payload(
         "username": sanitize_discord_text(bot_username, max_len=80),
         "avatar_url": BOT_AVATAR_URL,
         "allowed_mentions": SAFE_ALLOWED_MENTIONS,
+        "content": "🌐 Rankings completos, 2v2/3v3/4v4 e Battlegroups: <https://discordveteranos.com.br>",
         "embeds": embeds_list[:10],
     }
 
@@ -551,6 +553,7 @@ def build_battlegroup_champions_panel_payload(
         "username": sanitize_discord_text(bot_username, max_len=80),
         "avatar_url": BOT_AVATAR_URL,
         "allowed_mentions": SAFE_ALLOWED_MENTIONS,
+        "content": "🌐 Rankings completos, 2v2/3v3/4v4 e Battlegroups: <https://discordveteranos.com.br>",
         "embeds": embeds_list[:10],
     }
 
@@ -639,7 +642,7 @@ def render_daily_recap_attachments(
 def build_daily_recap_payload(
     recap: dict[str, Any],
     attachment_names: list[str],
-    bot_username: str = "CoH3 Brasil • Boletim Diário",
+    bot_username: str = "Veteranos • Boletins",
 ) -> dict[str, Any]:
     """Monta o payload Discord do Boletim Diário (nova mensagem por dia com links seguros de replay)."""
     now_iso = datetime.now(tz=timezone.utc).isoformat()
@@ -736,6 +739,7 @@ def build_daily_recap_payload(
         "username": sanitize_discord_text(bot_username, max_len=80),
         "avatar_url": BOT_AVATAR_URL,
         "allowed_mentions": SAFE_ALLOWED_MENTIONS,
+        "content": "🌐 Rankings completos, 2v2/3v3/4v4 e Battlegroups: <https://discordveteranos.com.br>",
         "embeds": embeds_list[:10],
     }
 

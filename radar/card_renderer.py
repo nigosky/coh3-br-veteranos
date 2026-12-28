@@ -2542,7 +2542,20 @@ def _render_single_category_card_png(
         recent_cap = min(recent_cap, 12)
         total_h = header_h + _measure_body(coh3_cap, online_cap, recent_cap, online_low_max_lines) + footer_h
 
-    img = Image.new("RGBA", (width, total_h), (16, 19, 25, 255))
+    # Faixa de quórum no topo do Radar Veteranos quando há 2+ Veteranos no CoH3
+    quorum_txt = ""
+    if is_veteranos and n_coh3 >= 2:
+        if n_coh3 == 2:
+            quorum_txt = "2 Veteranos no CoH3 agora  •  ideal para fechar 2v2 ou chamar +1/+2!"
+        elif n_coh3 == 3:
+            quorum_txt = "3 Veteranos no CoH3 agora  •  falta 1 para fechar 4v4!"
+        else:
+            quorum_txt = f"{n_coh3} Veteranos no CoH3 agora  •  esquadrão 4v4 completo ou clássico BR!"
+    quorum_h = 34 if quorum_txt else 0
+    total_h += quorum_h
+
+    # Paleta oficial discordveteranos.com.br (#090B10)
+    img = Image.new("RGBA", (width, total_h), (9, 11, 16, 255))
     draw = ImageDraw.Draw(img)
 
     if n_coh3:
@@ -2560,13 +2573,13 @@ def _render_single_category_card_png(
         rail_col = (245, 184, 46, 255)
 
     if is_veteranos:
-        hdr_bg = (28, 25, 18, 255)
-        hdr_border = (234, 179, 8, 210)
+        hdr_bg = (22, 20, 15, 255)
+        hdr_border = (234, 179, 8, 225)
     elif is_monitorados:
-        hdr_bg = (18, 26, 46, 255)
+        hdr_bg = (15, 22, 38, 255)
         hdr_border = (59, 130, 246, 215)
     else:
-        hdr_bg = (16, 30, 33, 255)
+        hdr_bg = (13, 25, 29, 255)
         hdr_border = (45, 212, 191, 200)
     draw.rectangle((0, 0, width, header_h), fill=hdr_bg)
     draw.line([(0, header_h - 1), (width, header_h - 1)], fill=hdr_border, width=2)
@@ -2641,10 +2654,23 @@ def _render_single_category_card_png(
     ptw = text_width(draw, pill_txt, p_fnt)
     draw.text((pill_x + (pill_w - ptw) / 2, pill_y + 7), pill_txt, font=p_fnt, fill=(255, 255, 255, 255))
 
+    body_start_y = header_h
+    if quorum_h > 0:
+        draw.rectangle((rail_w, body_start_y, width, body_start_y + quorum_h), fill=(18, 34, 24, 255))
+        draw.line([(rail_w, body_start_y + quorum_h - 1), (width, body_start_y + quorum_h - 1)], fill=(34, 197, 94, 140), width=1)
+        q_pill = "ESQUADRÃO"
+        q_pfnt = pick_font(q_pill, size=12, bold=True, condensed=True)
+        q_pw = int(text_width(draw, q_pill, q_pfnt)) + 16
+        draw.rounded_rectangle((24, body_start_y + 6, 24 + q_pw, body_start_y + 28), radius=5, fill=(22, 163, 74, 255))
+        draw.text((32, body_start_y + 9), q_pill, font=q_pfnt, fill=(255, 255, 255, 255))
+        q_fnt = pick_font(quorum_txt, size=15, bold=True)
+        draw.text((24 + q_pw + 12, body_start_y + 8), quorum_txt, font=q_fnt, fill=(187, 247, 208, 255))
+        body_start_y += quorum_h
+
     y = _draw_category_block(
         img,
         draw,
-        y=header_h,
+        y=body_start_y,
         width=width,
         rail_w=rail_w,
         bucket=bucket,

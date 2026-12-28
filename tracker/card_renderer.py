@@ -2633,7 +2633,7 @@ def render_single_match_card_png(
     milestone_bar_h = (len(milestone_entries) * 38) if milestone_entries else 0
     total_h = columns_bottom_h + nemesis_bar_h + fregues_bar_h + kryptonite_bar_h + smurf_bar_h + milestone_bar_h
 
-    bg_fill = (28, 25, 20, 255) if is_duel else (26, 28, 34, 255)
+    bg_fill = (20, 18, 13, 255) if is_duel else (9, 11, 16, 255)
     img = Image.new("RGBA", (width, total_h), bg_fill)
     draw = ImageDraw.Draw(img)
     accent_col, pill_col, pill_text = _compute_match_result_style(recs, primary, axis_p, allies_p)
@@ -2661,10 +2661,10 @@ def render_single_match_card_png(
         img.paste(vet_hdr, (int(bx0 + 28 + btw + 8), 7), vet_hdr)
 
     y_top = duel_banner_h
-    draw.rectangle((0, y_top, width, y_top + top_bar_h), fill=(24, 21, 16, 255) if is_duel else (19, 21, 26, 255))
+    draw.rectangle((0, y_top, width, y_top + top_bar_h), fill=(22, 20, 15, 255) if is_duel else (15, 19, 28, 255))
     draw.line(
         [(0, y_top + top_bar_h - 1), (width, y_top + top_bar_h - 1)],
-        fill=(120, 92, 28, 255) if is_duel else (52, 56, 68, 255),
+        fill=(146, 108, 24, 255) if is_duel else (31, 40, 58, 255),
         width=2,
     )
     draw.rectangle((0, 0, 8, columns_bottom_h), fill=accent_col)
@@ -3055,11 +3055,11 @@ def render_weekly_summary_card_png(
         avatar_provider.prefetch_avatar_urls(weekly_targets)
     total_h = header_h + kpi_grid_h + col_hdr_h + max(1, len(leaderboard)) * row_h + 10
 
-    img = Image.new("RGBA", (width, total_h), (18, 20, 25, 255))
+    img = Image.new("RGBA", (width, total_h), (9, 11, 16, 255))
     draw = ImageDraw.Draw(img)
 
-    # Cabeçalho tático dourado
-    draw.rectangle((0, 0, width, header_h), fill=(26, 22, 16, 255))
+    # Cabeçalho tático dourado (identidade discordveteranos.com.br)
+    draw.rectangle((0, 0, width, header_h), fill=(22, 20, 15, 255))
     draw.rectangle((0, 0, 8, total_h), fill=(245, 184, 46, 255))
     draw.line([(0, header_h - 1), (width, header_h - 1)], fill=(234, 179, 8, 230), width=2)
 

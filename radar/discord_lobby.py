@@ -607,7 +607,7 @@ def build_lobby_radar_links_payload(
         "username": sanitize_discord_text(bot_username, max_len=80),
         "avatar_url": BOT_AVATAR_URL,
         "allowed_mentions": SAFE_ALLOWED_MENTIONS,
-        "content": "",
+        "content": "🌐 Rankings completos, 2v2/3v3/4v4 e Battlegroups: <https://discordveteranos.com.br>",
         "embeds": [vet_embed, mon_embed, oth_embed],
     }
 

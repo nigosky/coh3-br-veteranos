@@ -123,11 +123,11 @@ def render_daily_recap_table_png(
     rows_count = max(1, len(player_rows))
     total_h = banner_h + kpi_h + col_hdr_h + rows_count * row_h + awards_h + 6
 
-    img = Image.new("RGBA", (width, total_h), (15, 17, 21, 255))
+    img = Image.new("RGBA", (width, total_h), (9, 11, 16, 255))
     draw = ImageDraw.Draw(img)
 
-    # Banner superior
-    draw.rectangle((0, 0, width, banner_h + kpi_h + col_hdr_h), fill=(22, 20, 17, 255))
+    # Banner superior (paleta oficial discordveteranos.com.br)
+    draw.rectangle((0, 0, width, banner_h + kpi_h + col_hdr_h), fill=(22, 20, 15, 255))
     draw_bg_streaks(draw, width, banner_h + kpi_h + col_hdr_h, b"boletim_diario_veteranos")
 
     date_lbl = _format_brt_date_label(str(recap.get("target_date_brt") or ""))
@@ -384,11 +384,11 @@ def render_match_of_the_day_png(
     stats_h = 34 + bars_count * 26 + 12
     total_h = banner_h + badges_h + arena_h + stats_h + 6
 
-    img = Image.new("RGBA", (width, total_h), (15, 17, 21, 255))
+    img = Image.new("RGBA", (width, total_h), (9, 11, 16, 255))
     draw = ImageDraw.Draw(img)
 
     # Banner Hero
-    draw.rectangle((0, 0, width, banner_h + badges_h), fill=(24, 21, 16, 255))
+    draw.rectangle((0, 0, width, banner_h + badges_h), fill=(22, 20, 15, 255))
     draw_bg_streaks(draw, width, banner_h + badges_h, f"motd_{match.get('match_id', 0)}".encode("utf-8"))
     draw.rectangle((0, 0, width, 3), fill=(245, 184, 46, 255))
 
