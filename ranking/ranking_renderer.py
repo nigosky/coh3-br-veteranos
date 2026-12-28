@@ -717,8 +717,13 @@ def get_country_flag(code: str, w: int = 21, h: int = 15) -> Image.Image:
 
     asset = _load_flag_asset(c) or _load_flag_asset("un")
     if asset is not None:
-        resized = asset.resize((w, h), Image.Resampling.LANCZOS)
-        ImageDraw.Draw(resized).rectangle((0, 0, w - 1, h - 1), outline=(0, 0, 0, 110), width=1)
+        try:
+            from shared.flags import stylize_waving_flag
+
+            resized = stylize_waving_flag(asset, w=w, h=h)
+        except Exception:
+            resized = asset.resize((w, h), Image.Resampling.LANCZOS)
+            ImageDraw.Draw(resized).rectangle((0, 0, w - 1, h - 1), outline=(0, 0, 0, 110), width=1)
         _FLAG_CACHE[ck] = resized
         return resized
 

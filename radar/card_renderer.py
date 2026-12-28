@@ -421,8 +421,13 @@ def get_br_flag(w: int = 20, h: int = 14) -> Image.Image:
     cx, cy = sw // 2, sh // 2
     d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(0, 39, 118, 255))
     d.arc((cx - r - 2, cy - r // 2, cx + r + 2, cy + r), start=195, end=345, fill=(255, 255, 255, 230), width=2)
-    d.rectangle((0, 0, sw - 1, sh - 1), outline=(0, 0, 0, 110), width=1)
-    out = im.resize((w, h), Image.Resampling.LANCZOS)
+    try:
+        from shared.flags import stylize_waving_flag
+
+        out = stylize_waving_flag(im, w=w, h=h)
+    except Exception:
+        d.rectangle((0, 0, sw - 1, sh - 1), outline=(0, 0, 0, 110), width=1)
+        out = im.resize((w, h), Image.Resampling.LANCZOS)
     _FLAG_CACHE[key] = out
     return out
 
@@ -464,8 +469,13 @@ def get_us_flag(w: int = 20, h: int = 14) -> Image.Image:
             sx = int(round(canton_w * x_frac))
             d.ellipse((sx - star_r, sy - star_r, sx + star_r, sy + star_r), fill=(255, 255, 255, 255))
 
-    d.rectangle((0, 0, sw - 1, sh - 1), outline=(0, 0, 0, 110), width=1)
-    out = im.resize((w, h), Image.Resampling.LANCZOS)
+    try:
+        from shared.flags import stylize_waving_flag
+
+        out = stylize_waving_flag(im, w=w, h=h)
+    except Exception:
+        d.rectangle((0, 0, sw - 1, sh - 1), outline=(0, 0, 0, 110), width=1)
+        out = im.resize((w, h), Image.Resampling.LANCZOS)
     _FLAG_CACHE[key] = out
     return out
 
@@ -611,11 +621,17 @@ def get_country_flag(country_code: Any = "br", w: int = 20, h: int = 14) -> Imag
 
     asset = _load_flag_asset(code)
     if asset is not None:
-        out = asset.resize((w, h), Image.Resampling.LANCZOS)
+        out = asset
+    else:
+        out = _render_vector_fallback_flag(code, w=w * 2, h=h * 2)
+    try:
+        from shared.flags import stylize_waving_flag
+
+        out = stylize_waving_flag(out, w=w, h=h)
+    except Exception:
+        out = out.resize((w, h), Image.Resampling.LANCZOS)
         bd = ImageDraw.Draw(out)
         bd.rectangle((0, 0, w - 1, h - 1), outline=(0, 0, 0, 110), width=1)
-    else:
-        out = _render_vector_fallback_flag(code, w=w, h=h)
 
     _FLAG_CACHE[key] = out
     return out

@@ -951,9 +951,14 @@ def get_country_flag(code: str, w: int = 20, h: int = 14) -> Image.Image:
     if asset is None and not SAFE_FLAG_CODE_RE.match(c):
         asset = _load_flag_asset("un")
     if asset is not None:
-        resized = asset.resize((w, h), Image.Resampling.LANCZOS)
-        border_draw = ImageDraw.Draw(resized)
-        border_draw.rectangle((0, 0, w - 1, h - 1), outline=(0, 0, 0, 110), width=1)
+        try:
+            from shared.flags import stylize_waving_flag
+
+            resized = stylize_waving_flag(asset, w=w, h=h)
+        except Exception:
+            resized = asset.resize((w, h), Image.Resampling.LANCZOS)
+            border_draw = ImageDraw.Draw(resized)
+            border_draw.rectangle((0, 0, w - 1, h - 1), outline=(0, 0, 0, 110), width=1)
         _FLAG_CACHE[ck] = resized
         return resized
 
@@ -1686,7 +1691,7 @@ def _draw_two_team_columns(
                 dw = text_width(draw, d_txt, d_fnt)
                 draw.text((col_start_x + 128 - dw, py + (18 if has_any_bg else 11)), d_txt, font=d_fnt, fill=d_col)
 
-            flag_x = col_start_x + (136 if show_delta else 110)
+            flag_x = col_start_x + (134 if show_delta else 108)
             country = str(pl.get("country") or "un").lower()
             pl_pid = int(pl.get("profile_id", 0) or 0)
             flag_used_w = _draw_flag_with_expat_badge(
@@ -1694,23 +1699,25 @@ def _draw_two_team_columns(
                 draw,
                 country,
                 flag_x,
-                py + (21 if has_any_bg else 13),
+                py + (20 if has_any_bg else 12),
                 profile_id=pl_pid,
-                flag_w=24,
-                flag_h=17,
+                flag_w=26,
+                flag_h=19,
                 compact=False,
             )
 
-            name_x = flag_x + flag_used_w + 6
+            # Coluna fixa de avatar e nome para alinhamento padronizado entre jogadores com e sem avatar
+            avatar_x = flag_x + max(30, flag_used_w + 6)
             is_tracked = bool(pl.get("is_tracked"))
             is_veterano = is_tracked or bool(pl.get("is_br_roster"))
             is_nemesis_opp = pl_pid > 0 and pl_pid in nem_pids
             is_fregues_opp = pl_pid > 0 and pl_pid in freg_pids
             is_smurf_opp = (not is_veterano) and pl_pid > 0 and pl_pid in smurf_pids
 
+            av_sz = 42 if has_any_bg else 38
+            av_y = py + (8 if has_any_bg else 2)
             if is_veterano:
                 ring = (245, 184, 46, 255) if is_duel else (56, 189, 248, 255)
-                av_sz = 44 if has_any_bg else 40
                 av_im = avatar_provider.get_circular_avatar(
                     size=av_sz,
                     profile_id=pl_pid,
@@ -1718,8 +1725,25 @@ def _draw_two_team_columns(
                     alias=str(pl.get("alias") or "BR"),
                     ring_color=ring,
                 )
-                img.paste(av_im, (name_x, py + (7 if has_any_bg else 1)), av_im)
-                name_x += av_sz + 8
+            else:
+                neutral_ring = (
+                    (251, 113, 133, 210)
+                    if is_nemesis_opp
+                    else (94, 234, 212, 210)
+                    if is_fregues_opp
+                    else (251, 191, 36, 210)
+                    if is_smurf_opp
+                    else (66, 72, 86, 220)
+                )
+                av_im = avatar_provider.get_circular_avatar(
+                    size=av_sz,
+                    profile_id=0,
+                    steam_id="",
+                    alias=str(pl.get("alias") or "?"),
+                    ring_color=neutral_ring,
+                )
+            img.paste(av_im, (avatar_x, av_y), av_im)
+            name_x = avatar_x + av_sz + 10
 
             badge_sz = 20 if has_any_bg else 22
             nem_badge_sz = 18
@@ -1731,14 +1755,11 @@ def _draw_two_team_columns(
                 + ((freg_badge_sz + 7) if is_fregues_opp else 0)
                 + ((smurf_badge_sz + 7) if is_smurf_opp else 0)
             )
-            alias_sz = (20 if is_veterano else 18) if has_any_bg else (21 if is_veterano else 19)
+            alias_sz = 19 if has_any_bg else 20
+            alias_y = py + (5 if has_bg else 16) if has_any_bg else py + 10
 
             if is_veterano:
                 alias_color = (253, 230, 138, 255) if is_duel else (125, 211, 252, 255)
-                if has_any_bg:
-                    alias_y = py + (5 if has_bg else 16)
-                else:
-                    alias_y = py + 9
             else:
                 if is_smurf_opp:
                     alias_color = (253, 212, 118, 255)
@@ -1747,11 +1768,7 @@ def _draw_two_team_columns(
                 elif is_fregues_opp:
                     alias_color = (153, 246, 228, 255)
                 else:
-                    alias_color = (182, 190, 204, 255) if has_any_bg else (176, 184, 198, 255)
-                if has_any_bg:
-                    alias_y = py + (6 if has_bg else 17)
-                else:
-                    alias_y = py + 11
+                    alias_color = (196, 204, 218, 255)
 
             alias_w = _draw_player_alias(
                 draw,
