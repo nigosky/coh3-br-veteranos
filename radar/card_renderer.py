@@ -16,7 +16,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 
 from security import (
     HttpsOnlySchemeHandler,
@@ -115,6 +115,70 @@ _STEAM_XML_OPENER = urllib.request.build_opener(
     urllib.request.HTTPSHandler(context=create_hardened_ssl_context()),
     _SteamXMLRedirectHandler(),
 )
+ALLOWED_STEAM_GAME_LOGO_HOSTS: frozenset[str] = frozenset(
+    {
+        "shared.fastly.steamstatic.com",
+        "shared.akamai.steamstatic.com",
+        "cdn.akamai.steamstatic.com",
+    }
+)
+SAFE_STEAM_APP_ID_RE = re.compile(r"^\d{2,9}$")
+COH3_APP_ID = "1677280"
+MAX_STEAM_GAME_LOGO_BYTES = 262_144  # 256 KB
+_STEAM_GAME_LOGO_CACHE: dict[tuple[str, int, int, bool], Image.Image | None] = {}
+
+
+def get_steam_game_logo(
+    app_id: str,
+    *,
+    w: int,
+    h: int,
+    highlight_coh3: bool = False,
+    allow_network: bool = True,
+) -> Image.Image | None:
+    """Baixa e estiliza o logotipo oficial de um jogo na CDN da Steam (CoH3 em destaque dourado/verde; outros mais discretos)."""
+    clean_id = str(app_id or "").strip()
+    if not SAFE_STEAM_APP_ID_RE.fullmatch(clean_id):
+        return None
+    is_coh3 = highlight_coh3 or (clean_id == COH3_APP_ID)
+    ck = (clean_id, w, h, is_coh3)
+    if ck in _STEAM_GAME_LOGO_CACHE:
+        return _STEAM_GAME_LOGO_CACHE[ck]
+    if not allow_network:
+        return None
+
+    url = f"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/{clean_id}/capsule_231x87.jpg"
+    try:
+        validate_https_endpoint(url, ALLOWED_STEAM_GAME_LOGO_HOSTS, path_prefix="/store_item_assets/steam/apps/", allow_query=False)
+        req = urllib.request.Request(url, headers={"User-Agent": "CoH3-BR-Lobby-Radar/1.4"})
+        with _NO_REDIRECT_OPENER.open(req, timeout=4) as resp:
+            raw = read_bounded_http_body(resp, max_bytes=MAX_STEAM_GAME_LOGO_BYTES)
+        with Image.open(io.BytesIO(raw)) as im:
+            im.load()
+            if (im.format or "").upper() not in ALLOWED_DECODER_FORMATS:
+                _STEAM_GAME_LOGO_CACHE[ck] = None
+                return None
+            base = im.convert("RGBA").resize((w, h), Image.Resampling.LANCZOS)
+        if not is_coh3:
+            # Outros jogos ficam levemente suavizados para destacar o CoH3 visualmente
+            base = ImageEnhance.Brightness(base).enhance(0.80)
+            base = ImageEnhance.Color(base).enhance(0.75)
+        framed = Image.new("RGBA", (w + 2, h + 2), (0, 0, 0, 0))
+        framed.paste(base, (1, 1), base)
+        fd = ImageDraw.Draw(framed)
+        if is_coh3:
+            fd.rectangle((0, 0, w + 1, h + 1), outline=(250, 204, 21, 255), width=1)
+        else:
+            fd.rectangle((0, 0, w + 1, h + 1), outline=(71, 85, 105, 200), width=1)
+        if len(_STEAM_GAME_LOGO_CACHE) >= 128:
+            _STEAM_GAME_LOGO_CACHE.clear()
+        _STEAM_GAME_LOGO_CACHE[ck] = framed
+        return framed
+    except Exception:
+        _STEAM_GAME_LOGO_CACHE[ck] = None
+        return None
+
+
 _FONT_CACHE: dict[tuple[str, int], ImageFont.FreeTypeFont | ImageFont.ImageFont] = {}
 _DISCOVERED_CJK_FONTS: dict[str, list[str]] | None = None
 _WARNED_MISSING_CJK = False
@@ -1637,14 +1701,23 @@ def _draw_category_block(
                         else:
                             note_raw = str(pl.get("status_note") or "No CoH3 agora")
                             note_col = (253, 224, 71, 255) if "menu/fila" in note_raw else (134, 239, 172, 255)
+                        coh3_logo_x = cx0 + 50
+                        coh3_logo = (
+                            get_steam_game_logo(COH3_APP_ID, w=42, h=16, highlight_coh3=True, allow_network=getattr(avatar_provider, "allow_network", True))
+                            if not is_foreign_row
+                            else None
+                        )
+                        if coh3_logo is not None:
+                            img.paste(coh3_logo, (coh3_logo_x, ry + 34), coh3_logo)
+                            coh3_logo_x += coh3_logo.width + 6
                         st_disp, st_fnt = truncate_to_px(
                             draw,
                             note_raw,
-                            max_px=max(100, cx_limit - (cx0 + 50)),
+                            max_px=max(80, cx_limit - coh3_logo_x),
                             size=sub_2col_size,
                             bold=False,
                         )
-                        draw_text_safe(draw, (cx0 + 50, ry + 34), st_disp, font=st_fnt, fill=note_col, bold=False)
+                        draw_text_safe(draw, (coh3_logo_x, ry + 34), st_disp, font=st_fnt, fill=note_col, bold=False)
                     y += grid_h
                 else:
                     for idx, pl in enumerate(vis_coh3):
@@ -1706,15 +1779,26 @@ def _draw_category_block(
                             note_raw = str(pl.get("status_note") or "Com Company of Heroes 3 aberto agora")
                             note_col = (253, 224, 71, 255) if "menu/fila" in note_raw else (134, 239, 172, 255)
                             note_sz = 18
-                        note_disp, n_fnt = truncate_to_px(draw, note_raw, max_px=520, size=note_sz, bold=True)
+                        note_disp, n_fnt = truncate_to_px(draw, note_raw, max_px=470, size=note_sz, bold=True)
                         nw = text_width(draw, note_disp, n_fnt)
                         note_x = width - 26 - nw
                         draw_text_safe(draw, (note_x, y + 19), note_disp, font=n_fnt, fill=note_col, bold=True)
 
+                        coh3_logo_1col = (
+                            get_steam_game_logo(COH3_APP_ID, w=54, h=20, highlight_coh3=True, allow_network=getattr(avatar_provider, "allow_network", True))
+                            if not is_foreign_row
+                            else None
+                        )
+                        status_left_x = note_x
+                        if coh3_logo_1col is not None:
+                            logo_x = int(note_x - coh3_logo_1col.width - 8)
+                            img.paste(coh3_logo_1col, (logo_x, y + 19), coh3_logo_1col)
+                            status_left_x = logo_x
+
                         if is_high and elo_val > 0:
                             elo_x = _draw_gold_elo_pill(
                                 draw,
-                                right_x=int(note_x - 20),
+                                right_x=int(status_left_x - 16),
                                 top_y=y + 15,
                                 text=f"★ {elo_val} ELO",
                                 font_size=17,
@@ -1723,7 +1807,7 @@ def _draw_category_block(
                             elo_str = f"{elo_val} ELO" if elo_val > 0 else "S/R"
                             elo_fnt = pick_font(elo_str, size=19, bold=True, condensed=True)
                             ew = text_width(draw, elo_str, elo_fnt)
-                            elo_x = int(note_x - 24 - ew)
+                            elo_x = int(status_left_x - 20 - ew)
                             draw.text((elo_x, y + 19), elo_str, font=elo_fnt, fill=(226, 232, 240, 255))
 
                         row_badges = _resolve_player_badges(
@@ -2021,8 +2105,20 @@ def _draw_category_block(
                         sub_st = "Livre na Steam para chamar"
                         sub_col = (125, 211, 252, 255)
 
-                    st_disp, st_fnt = truncate_to_px(draw, sub_st, max_px=max(100, cx_limit - (cx0 + 48)), size=sub_2col_size, bold=False)
-                    draw_text_safe(draw, (cx0 + 48, ry + 32), st_disp, font=st_fnt, fill=sub_col, bold=False)
+                    sub_x = cx0 + 48
+                    if has_other and str(pl.get("other_game_id") or "").strip():
+                        other_logo = get_steam_game_logo(
+                            str(pl.get("other_game_id") or ""),
+                            w=34,
+                            h=13,
+                            highlight_coh3=False,
+                            allow_network=getattr(avatar_provider, "allow_network", True),
+                        )
+                        if other_logo is not None:
+                            img.paste(other_logo, (sub_x, ry + 33), other_logo)
+                            sub_x += other_logo.width + 6
+                    st_disp, st_fnt = truncate_to_px(draw, sub_st, max_px=max(80, cx_limit - sub_x), size=sub_2col_size, bold=False)
+                    draw_text_safe(draw, (sub_x, ry + 32), st_disp, font=st_fnt, fill=sub_col, bold=False)
 
                 y += grid_h
 

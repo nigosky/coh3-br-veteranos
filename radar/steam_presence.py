@@ -1325,6 +1325,7 @@ def parse_steam_profile_xml(xml_text: str, steam_id: str) -> dict[str, Any]:
         "is_snooze": bool(is_snooze),
         "is_busy": bool(is_busy),
         "other_game": other_game,
+        "other_game_id": gameid if (not is_in_coh3 and gameid.isdigit()) else "",
         "state_message": state_msg[:60],
         "avatar_url": avatar_url,
         "source": "xml",
@@ -1439,6 +1440,7 @@ def parse_steam_web_api_player(player_obj: dict[str, Any]) -> dict[str, Any] | N
         "is_snooze": bool(is_snooze),
         "is_busy": bool(is_busy),
         "other_game": other_game,
+        "other_game_id": gameid if (not is_in_coh3 and gameid.isdigit()) else "",
         "state_message": state_msg[:60],
         "avatar_url": avatar_url,
         "source": "web_api",
@@ -4767,6 +4769,7 @@ def _build_category_lists(
         active_steam_id = meta["steam_id"]
         avatar_url = ""
         other_game = ""
+        other_game_id = ""
         is_away = False
         is_snooze = False
         is_busy = False
@@ -4792,6 +4795,7 @@ def _build_category_lists(
                 if p.get("steam_alias"):
                     live_steam_alias = str(p["steam_alias"])
                 other_game = str(p.get("other_game") or other_game)
+                other_game_id = str(p.get("other_game_id") or other_game_id)
                 is_away = bool(p.get("is_away"))
                 is_snooze = bool(p.get("is_snooze"))
                 is_busy = bool(p.get("is_busy"))
@@ -4955,6 +4959,7 @@ def _build_category_lists(
             "coh3_inactive_warning": bool(coh3_inactive_30d),
             "coh3_inactive_days": coh3_inactive_days,
             "other_game": other_game,
+            "other_game_id": other_game_id,
             "is_away": is_away,
             "is_snooze": is_snooze,
             "is_busy": is_busy,
