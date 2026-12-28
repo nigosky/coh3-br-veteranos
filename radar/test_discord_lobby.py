@@ -2605,7 +2605,7 @@ class TestDiscordTwoMessageSplitAndLargeCard(unittest.TestCase):
         with Image.open(io.BytesIO(mon_png)) as mim:
             self.assertEqual(mim.width, 1100)
             hdr_px = mim.getpixel((550, 10))
-            self.assertEqual(hdr_px[:3], (18, 26, 46))
+            self.assertEqual(hdr_px[:3], (15, 22, 38))
 
     def test_outros_br_web_api_disables_xml_fallback_and_skips_silent_watch_on_429(self) -> None:
         from unittest import mock
