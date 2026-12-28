@@ -45,6 +45,7 @@ logger = logging.getLogger("coh3_br.lobby.renderer")
 BASE_DIR = Path(__file__).resolve().parent
 SHARED_ASSETS_DIR = BASE_DIR.parent / "shared" / "assets"
 VETERANOS_BADGE_PATH = SHARED_ASSETS_DIR / "discord_veteranos_patente.png"
+COH3_ICON_PATH = SHARED_ASSETS_DIR / "coh3_icon.png"
 FLAGS_DIR = SHARED_ASSETS_DIR / "flags"
 BRT_TZ = timezone(timedelta(hours=-3))
 
@@ -146,6 +147,32 @@ def _render_coh3_emblem(w: int, h: int) -> Image.Image:
     return out
 
 
+def _load_local_coh3_icon(side: int) -> Image.Image | None:
+    """Carrega o ícone oficial quadrado do CoH3 de `shared/assets/coh3_icon.png` com realce dourado."""
+    try:
+        if not COH3_ICON_PATH.is_file() or COH3_ICON_PATH.is_symlink():
+            return None
+        if COH3_ICON_PATH.stat().st_size > MAX_STEAM_GAME_LOGO_BYTES:
+            return None
+        with Image.open(COH3_ICON_PATH) as im:
+            im.load()
+            base = im.convert("RGBA").resize((side, side), Image.Resampling.LANCZOS)
+        base = ImageEnhance.Sharpness(base).enhance(1.18)
+        pad = 2
+        out = Image.new("RGBA", (side + pad * 2, side + pad * 2), (0, 0, 0, 0))
+        out.paste(base, (pad, pad), base)
+        d = ImageDraw.Draw(out)
+        d.rounded_rectangle(
+            (0, 0, side + pad * 2 - 1, side + pad * 2 - 1),
+            radius=5,
+            outline=(250, 204, 21, 255),
+            width=2,
+        )
+        return out
+    except Exception:
+        return None
+
+
 def get_steam_game_logo(
     app_id: str,
     *,
@@ -154,7 +181,7 @@ def get_steam_game_logo(
     highlight_coh3: bool = False,
     allow_network: bool = True,
 ) -> Image.Image | None:
-    """Retorna header HD oficial da Steam (com realce dourado e destaque para CoH3)."""
+    """Retorna ícone oficial quadrado do CoH3 (destaque dourado) ou header HD da Steam para outros jogos."""
     clean_id = str(app_id or "").strip()
     if not SAFE_STEAM_APP_ID_RE.fullmatch(clean_id):
         return None
@@ -162,6 +189,12 @@ def get_steam_game_logo(
     ck = (clean_id, w, h, is_coh3)
     if ck in _STEAM_GAME_LOGO_CACHE:
         return _STEAM_GAME_LOGO_CACHE[ck]
+
+    if is_coh3:
+        local_icon = _load_local_coh3_icon(side=max(16, h))
+        if local_icon is not None:
+            _STEAM_GAME_LOGO_CACHE[ck] = local_icon
+            return local_icon
 
     if not allow_network:
         fallback = _render_coh3_emblem(w=w, h=h) if is_coh3 else None
@@ -1758,12 +1791,12 @@ def _draw_category_block(
                             note_col = (253, 224, 71, 255) if "menu/fila" in note_raw else (134, 239, 172, 255)
                         coh3_logo_x = cx0 + 50
                         coh3_logo = (
-                            get_steam_game_logo(COH3_APP_ID, w=44, h=20, highlight_coh3=True, allow_network=getattr(avatar_provider, "allow_network", True))
+                            get_steam_game_logo(COH3_APP_ID, w=20, h=20, highlight_coh3=True, allow_network=getattr(avatar_provider, "allow_network", True))
                             if not is_foreign_row
                             else None
                         )
                         if coh3_logo is not None:
-                            img.paste(coh3_logo, (coh3_logo_x, ry + 32), coh3_logo)
+                            img.paste(coh3_logo, (coh3_logo_x, ry + 31), coh3_logo)
                             coh3_logo_x += coh3_logo.width + 6
                         st_disp, st_fnt = truncate_to_px(
                             draw,
@@ -1853,14 +1886,14 @@ def _draw_category_block(
                         draw_text_safe(draw, (note_x, y + 20), note_disp, font=n_fnt, fill=note_col, bold=True)
 
                         coh3_logo_1col = (
-                            get_steam_game_logo(COH3_APP_ID, w=58, h=27, highlight_coh3=True, allow_network=getattr(avatar_provider, "allow_network", True))
+                            get_steam_game_logo(COH3_APP_ID, w=30, h=30, highlight_coh3=True, allow_network=getattr(avatar_provider, "allow_network", True))
                             if not is_foreign_row
                             else None
                         )
                         status_left_x = note_x
                         if coh3_logo_1col is not None:
                             logo_x = int(note_x - coh3_logo_1col.width - 10)
-                            img.paste(coh3_logo_1col, (logo_x, y + 16), coh3_logo_1col)
+                            img.paste(coh3_logo_1col, (logo_x, y + 14), coh3_logo_1col)
                             status_left_x = logo_x
 
                         if is_high and elo_val > 0:
