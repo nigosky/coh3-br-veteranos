@@ -465,18 +465,13 @@ class TestForeignBrVerifier(unittest.TestCase):
             self.assertNotIn("79327", players_after)
             self.assertEqual(after.get("excluded_from_rankings_pids"), [])
 
-        # Workflows que comitam JSONs em main devem validar a suite de testes APOS a mutacao e ANTES do push
-        repo_root = Path(__file__).resolve().parent
-        for wf_name, mutator_cmd in (
-            ("verify_foreign_br.yml", "foreign_br_verifier.py"),
-            ("deep_br_discovery.yml", "discover_br_community.py"),
-        ):
-            txt = (repo_root / ".github" / "workflows" / wf_name).read_text(encoding="utf-8")
-            mut_pos = txt.index(mutator_cmd)
-            post_test_pos = txt.find('python3 -m unittest discover -s . -p "test_*.py"', mut_pos)
-            commit_pos = txt.index("git commit -m", mut_pos)
-            self.assertGreater(post_test_pos, mut_pos, f"{wf_name} precisa rodar unittest APOS {mutator_cmd}")
-            self.assertLess(post_test_pos, commit_pos, f"{wf_name} precisa rodar unittest ANTES de git commit")
+        # Workflow unificado de manutenção da comunidade deve rodar auditoria/commit seguro APOS a mutacao
+        monorepo_root = Path(__file__).resolve().parent.parent
+        wf_path = monorepo_root / ".github" / "workflows" / "community_maintenance.yml"
+        txt = wf_path.read_text(encoding="utf-8")
+        mut_pos = txt.index("coh3.py verify-foreign")
+        commit_pos = txt.index("safe-commit-push", mut_pos)
+        self.assertGreater(commit_pos, mut_pos, "community_maintenance.yml precisa persistir via safe-commit-push APOS verify-foreign")
 
 
 if __name__ == "__main__":

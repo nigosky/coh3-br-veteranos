@@ -483,14 +483,12 @@ class SecurityPrimitivesTests(unittest.TestCase):
             )
             self.assertEqual(proc_bad.returncode, 1)
 
-        # 6) Workflow radar_sync.yml usa Actions Cache pinado por SHA, grep -IlEi e checkpoints condicionais
-        wf_text = (Path(__file__).resolve().parent / ".github" / "workflows" / "radar_sync.yml").read_text(encoding="utf-8")
+        # 6) Workflow radar_sync.yml usa Actions Cache pinado por SHA, merge seguro e safe-commit-push
+        wf_text = (Path(__file__).resolve().parent.parent / ".github" / "workflows" / "radar_sync.yml").read_text(encoding="utf-8")
         self.assertIn("actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9", wf_text)
         self.assertIn("actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9", wf_text)
         self.assertIn("--merge-cache-dir", wf_text)
-        self.assertIn("--check-git-checkpoint", wf_text)
-        self.assertIn("grep -IlEi", wf_text)
-        self.assertIn("steps.prep_cache.outputs.has_snapshot == 'true'", wf_text)
+        self.assertIn("safe-commit-push", wf_text)
 
 
 if __name__ == "__main__":

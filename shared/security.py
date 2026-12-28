@@ -333,19 +333,11 @@ def validate_discord_webhook_url(url: str, allow_message_subpath: bool = False) 
 
 
 def read_bounded_http_body(resp: Any, max_bytes: int) -> bytes:
-    """Lê resposta HTTP em blocos de 64 KB com limite rígido no fio e na descompressão Gzip (anti-Gzip-Bomb / CWE-409)."""
+    """Lê resposta HTTP com limite rígido no fio e na descompressão Gzip em chunks (anti-Gzip-Bomb / CWE-409)."""
     limit = max(1, int(max_bytes))
-    raw_chunks: list[bytes] = []
-    wire_total = 0
-    while True:
-        chunk = resp.read(min(65_536, limit - wire_total + 1))
-        if not chunk:
-            break
-        wire_total += len(chunk)
-        if wire_total > limit:
-            raise RuntimeError(f"Resposta HTTP excedeu o limite máximo seguro ({limit} bytes).")
-        raw_chunks.append(chunk)
-    raw = b"".join(raw_chunks)
+    raw = resp.read(limit + 1)
+    if len(raw) > limit:
+        raise RuntimeError(f"Resposta HTTP excedeu o limite máximo seguro ({limit} bytes).")
 
     encoding = ""
     if hasattr(resp, "headers") and resp.headers is not None:

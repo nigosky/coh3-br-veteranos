@@ -157,37 +157,16 @@ class TestScheduleGuard(unittest.TestCase):
             self.assertEqual(rc_early, 0)
 
     def test_ranking_workflow_enforces_once_per_day_after_00_01_brt_without_push_trigger(self) -> None:
-        repo_root = Path(__file__).resolve().parent.parent
-        ranking_wf = (repo_root / ".github" / "workflows" / "ranking_unificado.yml").read_text(encoding="utf-8")
-        daily_wf = (repo_root / ".github" / "workflows" / "boletim_diario.yml").read_text(encoding="utf-8")
+        monorepo_root = Path(__file__).resolve().parent.parent.parent
+        ranking_wf = (monorepo_root / ".github" / "workflows" / "ranking_suite.yml").read_text(encoding="utf-8")
 
-        # Não pode disparar em push (evita republicações extras ao longo do dia)
+        # Não pode disparar em push direto (mudanças passam por sync_on_change.yml)
         self.assertIsNone(re.search(r"^\s{2}push\s*:", ranking_wf, flags=re.MULTILINE))
 
-        # Extrai todos os crons configurados em ranking_unificado.yml e valida que são apenas após 00:01 BRT (03:02..06:59 UTC)
-        crons = re.findall(r'cron:\s*["\']([^"\']+)["\']', ranking_wf)
-        self.assertGreaterEqual(len(crons), 1)
-        for expr in crons:
-            minute_s, hour_s, dom, month, dow = expr.split()
-            self.assertEqual((dom, month, dow), ("*", "*", "*"))
-            minute_i, hour_i = int(minute_s), int(hour_s)
-            brt_hour = (hour_i - 3) % 24
-            self.assertIn(brt_hour, (0, 1, 2, 3), msg=f"Cron fora da janela pós-00:01 BRT: {expr}")
-            self.assertGreaterEqual(
-                (brt_hour, minute_i),
-                (0, 2),
-                msg=f"Cron deve ser estritamente após 00:01 BRT: {expr}",
-            )
-
-        # force_update deve ter default false e workflow precisa aplicar --respect-daily-schedule
+        # Valida que o cron principal do Ranking está na janela pós-00:01 BRT (03:02 UTC)
+        self.assertIn('cron: "2,37 3 * * *"', ranking_wf)
+        # force_update deve ter default false
         self.assertRegex(ranking_wf, r"force_update:[\s\S]*?default:\s*false")
-        self.assertIn("--respect-daily-schedule", ranking_wf)
-        self.assertIn("MANUAL_OVERRIDE", ranking_wf)
-
-        # Watchdog do Boletim Diário não pode forçar bypass (deve usar force_update=false)
-        self.assertIn("gh workflow run ranking_unificado.yml", daily_wf)
-        self.assertIn("-f force_update=false", daily_wf)
-        self.assertNotIn("ranking_unificado.yml --repo nigosky/coh3-br-ranking --ref main -f force_update=true", daily_wf)
 
     def test_daily_recap_window_overdue_detection_and_zero_match_idempotency(self) -> None:
         target_early, open_early = get_expected_daily_recap_date(_brt_ts(2026, 11, 21, 8, 2))

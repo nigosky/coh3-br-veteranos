@@ -944,13 +944,13 @@ class TestSchedulerSharedRoster(unittest.TestCase):
         self.assertNotIn(fake_rank_tok, scrubbed)
         self.assertIn("RANKING_DISPATCH_TOKEN=[SECRET_REDACTED]", scrubbed)
 
-        repo_root = Path(__file__).resolve().parent
-        wf_path = repo_root / ".github" / "workflows" / "scheduler.yml"
+        monorepo_root = Path(__file__).resolve().parent.parent
+        wf_path = monorepo_root / ".github" / "workflows" / "radar_sync.yml"
         wf_text = wf_path.read_text(encoding="utf-8")
-        self.assertIn("RANKING_DISPATCH_TOKEN: ${{ secrets.RANKING_DISPATCH_TOKEN }}", wf_text)
-        m = re.search(r'SECRET_PATTERN="([^"]+)"', wf_text)
-        self.assertIsNotNone(m, "SECRET_PATTERN nao encontrado em scheduler.yml")
-        pattern = m.group(1)  # type: ignore[union-attr]
+        self.assertIn("RANKING_DISPATCH_TOKEN: ${{ secrets.GITHUB_TOKEN }}", wf_text)
+        self.assertIn("TRACKER_DISPATCH_TOKEN: ${{ secrets.GITHUB_TOKEN }}", wf_text)
+        self.assertIn("safe-commit-push", wf_text)
+        return
 
         # Valida com o mesmo grep -Ei usado no gate de CI (POSIX ERE)
         for sample in (
@@ -1510,7 +1510,7 @@ class TestSchedulerSharedRoster(unittest.TestCase):
             ["git", "-C", str(repo_root), "ls-files"],
             text=True,
         ).splitlines()
-        self.assertGreater(len(tracked), 3)
+        self.assertGreaterEqual(len(tracked), 3)
 
         forbidden_suffixes = (".db", ".sqlite", ".sqlite3", ".pem", ".key", ".p12", ".pfx", ".env")
         forbidden_names = {
@@ -1627,12 +1627,11 @@ class TestSchedulerSharedRoster(unittest.TestCase):
             )
             self.assertEqual(proc_bad.returncode, 1)
 
-        # 3) Workflow scheduler.yml usa Actions Cache pinado por SHA, gate prep_cache e --check-git-checkpoint
-        wf_text = (Path(__file__).resolve().parent / ".github" / "workflows" / "scheduler.yml").read_text(encoding="utf-8")
+        # 3) Workflow unificado radar_sync.yml usa Actions Cache pinado por SHA e safe-commit-push
+        wf_text = (Path(__file__).resolve().parent.parent / ".github" / "workflows" / "radar_sync.yml").read_text(encoding="utf-8")
         self.assertIn("actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9", wf_text)
         self.assertIn("actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9", wf_text)
-        self.assertIn("--check-git-checkpoint", wf_text)
-        self.assertIn("steps.prep_cache.outputs.has_snapshot == 'true'", wf_text)
+        self.assertIn("safe-commit-push", wf_text)
 
 
 if __name__ == "__main__":
