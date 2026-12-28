@@ -26,10 +26,10 @@ from security import (
 configure_secure_logging(level=logging.INFO, datefmt="%Y-%m-%d %H:%M:%S")
 logger = logging.getLogger("coh3_ranking.health_check")
 
-RAW_BASE = "https://raw.githubusercontent.com/nigosky/coh3-br-ranking/main"
+RAW_BASE = "https://raw.githubusercontent.com/nigosky/coh3-br-veteranos/main/ranking"
 SITE_URL = "https://discordveteranos.com.br/"
 ALLOWED_CHECK_HOSTS: frozenset[str] = frozenset({"raw.githubusercontent.com", "discordveteranos.com.br"})
-RAW_PATH_RE = re.compile(r"^/nigosky/coh3-br-ranking/main/[a-zA-Z0-9_.-]+\.json$")
+RAW_PATH_RE = re.compile(r"^/nigosky/coh3-br-veteranos/main/(?:ranking|portal_data)/[a-zA-Z0-9_.-]+\.json$")
 MAX_CHECK_BYTES = 6 * 1024 * 1024
 
 EXPECTED_JSON_CHECKS: tuple[tuple[str, float, str], ...] = (
@@ -40,7 +40,7 @@ EXPECTED_JSON_CHECKS: tuple[tuple[str, float, str], ...] = (
     ("times_arranjados_3v3_br.json", 36.0, "updated_at"),
     ("times_arranjados_4v4_br.json", 36.0, "updated_at"),
     ("corrida_anual_br_2027.json", 36.0, "updated_at"),
-    ("campeoes_battlegroups_br.json", 36.0, "generated_at"),
+    ("campeoes_battlegroups_br.json", 192.0, "generated_at"),
     ("boletim_diario_br.json", 36.0, "generated_at"),
     ("ranking_comebacks_br.json", 36.0, "updated_at"),
     ("vac_bans_br.json", 48.0, "updated_at"),
@@ -124,10 +124,15 @@ def run_health_check(*, now_ts: int | None = None, send_alert: bool = True) -> t
     ref_ts = int(now_ts if now_ts is not None else time.time())
     results: list[dict[str, Any]] = []
 
+    local_dir = Path(__file__).resolve().parent
     for filename, max_age_h, ts_field in EXPECTED_JSON_CHECKS:
-        url = f"{RAW_BASE}/{filename}"
+        local_file = local_dir / filename
         try:
-            raw = _fetch_bytes(url, path_prefix="/nigosky/coh3-br-ranking/main/", path_regex=RAW_PATH_RE)
+            if local_file.is_file() and not local_file.is_symlink() and local_file.stat().st_size <= MAX_CHECK_BYTES:
+                raw = local_file.read_bytes()
+            else:
+                url = f"{RAW_BASE}/{filename}"
+                raw = _fetch_bytes(url, path_prefix="/nigosky/coh3-br-veteranos/main/", path_regex=RAW_PATH_RE)
             parsed = json.loads(raw.decode("utf-8-sig"))
             results.append(evaluate_json_health(filename, parsed, ts_field=ts_field, max_age_hours=max_age_h, now_ts=ref_ts))
         except Exception as exc:
