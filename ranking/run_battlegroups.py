@@ -138,60 +138,32 @@ def run_battlegroups_sync(
             wh = discord.verify_webhook()
             logger.info("Webhook Discord validado: '%s' (canal #%s).", wh.get("name") or "Webhook", wh.get("channel_id") or "N/D")
 
-        active_bg_msg_id = prev_bg_msg_id
-        should_publish = (
-            force
-            or recreate_message
-            or force_bg_refresh
-            or not prev_bg_msg_id
-            or (new_bg_digest != prev_bg_digest)
-            or (prev_bg_ver != CURRENT_BG_PANEL_VERSION)
+        # Campeões por Battlegroup são atualizados exclusivamente no portal discordveteranos.com.br.
+        # O canal de Ranking no Discord recebe apenas boletins (Boletim Diário + Jogo do Dia e Boletim Semanal).
+        db.set_state("bg_champions_digest", new_bg_digest)
+        belt_rows = bg_report.get("_belt_rows_to_save") or []
+        if belt_rows and hasattr(db, "save_bg_belt_state"):
+            db.save_bg_belt_state(belt_rows)
+        if window_open:
+            db.set_state("last_bg_schedule_slot", slot_id)
+        logger.info(
+            "Campeões BR por Battlegroup atualizados em JSON/CSV para discordveteranos.com.br "
+            "(envio de alerta de ranking ao Discord desativado)."
         )
-        if not should_publish:
-            logger.info(
-                "Nenhuma alteração nos Campeões por Battlegroup desde a última publicação; Painel 3 mantido (ID %s).",
-                prev_bg_msg_id,
-            )
-            if window_open:
-                db.set_state("last_bg_schedule_slot", slot_id)
-        else:
-            new_bg_msg_id = discord.upsert_battlegroup_champions_panel(
-                report=bg_report,
-                existing_message_id=prev_bg_msg_id,
-                recreate_message=recreate_message,
-                replace_existing=True,
-            )
-            if new_bg_msg_id:
-                active_bg_msg_id = new_bg_msg_id
-                db.set_state("bg_champions_message_id", new_bg_msg_id)
-                db.set_state("bg_champions_digest", new_bg_digest)
-                db.set_state("bg_champions_panel_version", CURRENT_BG_PANEL_VERSION)
-                db.set_state("bg_champions_publish_ts", str(int(time.time())))
-                belt_rows = bg_report.get("_belt_rows_to_save") or []
-                if belt_rows and hasattr(db, "save_bg_belt_state"):
-                    db.save_bg_belt_state(belt_rows)
-                if window_open:
-                    db.set_state("last_bg_schedule_slot", slot_id)
-                logger.info("Painel 3 (Campeões BR por Battlegroup) publicado/substituído no Discord (novo ID %s).", new_bg_msg_id)
-            else:
-                logger.error("Falha ao obter ID da mensagem após envio dos Campeões por Battlegroup ao Discord.")
-                return 1
 
-        keep_ids = {
-            mid
-            for mid in (
-                active_bg_msg_id,
-                db.get_state("summary_message_id") or "",
-                db.get_state("arranged_teams_message_id") or "",
-                db.get_state("last_daily_recap_message_id") or "",
+        if delete_message_ids and discord.is_configured:
+            keep_ids = {
+                mid
+                for mid in (
+                    db.get_state("last_daily_recap_message_id") or "",
+                )
+                if mid
+            }
+            discord.cleanup_pending_deletes(
+                state_key="pending_delete_bg_ids",
+                extra_ids=delete_message_ids,
+                keep_ids=keep_ids,
             )
-            if mid
-        }
-        discord.cleanup_pending_deletes(
-            state_key="pending_delete_bg_ids",
-            extra_ids=delete_message_ids,
-            keep_ids=keep_ids,
-        )
 
     return 0
 

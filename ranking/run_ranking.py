@@ -617,132 +617,35 @@ def run_ranking_sync(
             wh = discord.verify_webhook()
             logger.info("Webhook Discord validado: '%s' (canal #%s).", wh.get("name") or "Webhook", wh.get("channel_id") or "N/D")
 
-        # 1) Painel 1: Ranking Unificado BR (Skill Points — posta novo e apaga o antigo)
+        # Rankings Unificado e Times Arranjados são atualizados exclusivamente no portal discordveteranos.com.br.
+        # O canal de Ranking no Discord recebe apenas boletins (Boletim Diário + Jogo do Dia e Boletim Semanal).
         current_slot_id, ranking_window_open, _ = get_expected_ranking_slot()
-        active_msg_id = prev_msg_id
-        should_publish = force or recreate_message or not prev_msg_id or (new_digest != prev_digest) or (prev_ver != CURRENT_PANEL_VERSION)
-        if not should_publish:
-            logger.info("Nenhuma alteração no Ranking Unificado desde a última publicação; Painel mantido (ID %s).", prev_msg_id)
-        else:
-            new_msg_id = discord.upsert_ranking_panel(
-                entries=exported,
-                custom_players=custom_players,
-                existing_message_id=prev_msg_id,
-                recreate_message=recreate_message,
-                replace_existing=True,
-            )
-            if new_msg_id:
-                active_msg_id = new_msg_id
-                db.set_state("summary_message_id", new_msg_id)
-                db.set_state("ranking_digest", new_digest)
-                db.set_state("panel_version", CURRENT_PANEL_VERSION)
-                db.set_state("last_publish_ts", str(int(time.time())))
-                logger.info("Painel do Ranking Unificado BR substituído no Discord (novo ID %s).", new_msg_id)
-            else:
-                logger.error("Falha ao obter ID da mensagem após envio do Painel Individual ao Discord.")
-                return 1
-
-        # 2) Painel 2: Times Brasileiros 2v2 Arranjados (posta novo e apaga o antigo; acompanha Painel 1 para manter ordem)
-        active_arr_msg_id = prev_arr_msg_id
-        should_publish_arr = False
-        panel2_ok = True
+        db.set_state("ranking_digest", new_digest)
         if arranged_teams is not None:
-            should_publish_arr = (
-                force
-                or recreate_message
-                or should_publish
-                or not prev_arr_msg_id
-                or (new_arranged_digest != prev_arr_digest)
-                or (prev_arr_ver != CURRENT_ARRANGED_PANEL_VERSION)
-            )
-            if not should_publish_arr:
-                logger.info(
-                    "Nenhuma alteração nos Times Arranjados 2v2 desde a última publicação; Painel 2 mantido (ID %s).",
-                    prev_arr_msg_id,
-                )
-            else:
-                new_arr_msg_id = discord.upsert_arranged_teams_panel(
-                    teams=arranged_teams,
-                    existing_message_id=prev_arr_msg_id,
-                    inactive_days=inactive_days,
-                    min_total_games=min_arranged_games,
-                    max_teams=max_arranged_teams,
-                    recreate_message=recreate_message,
-                    replace_existing=True,
-                )
-                if new_arr_msg_id:
-                    active_arr_msg_id = new_arr_msg_id
-                    db.set_state("arranged_teams_message_id", new_arr_msg_id)
-                    db.set_state("arranged_teams_digest", new_arranged_digest)
-                    db.set_state("arranged_teams_panel_version", CURRENT_ARRANGED_PANEL_VERSION)
-                    db.set_state("arranged_teams_publish_ts", str(int(time.time())))
-                    logger.info("Painel 2 (Times Arranjados 2v2 BR) substituído no Discord (novo ID %s).", new_arr_msg_id)
-                else:
-                    panel2_ok = False
-                    logger.warning("Falha ao obter ID da mensagem após envio dos Times Arranjados 2v2 ao Discord.")
-
-        if panel2_ok:
-            if not should_publish:
-                db.set_state("last_check_ts", str(int(time.time())))
-            if ranking_window_open:
-                db.set_state("last_ranking_schedule_slot", current_slot_id)
-
-        # 3) Painel 3: Campeões BR por Battlegroup (posta novo e apaga o antigo; acompanha Painéis 1 e 2)
-        active_bg_msg_id = prev_bg_msg_id
-        if bg_report is not None:
-            should_publish_bg = (
-                force
-                or recreate_message
-                or force_bg_refresh
-                or should_publish
-                or should_publish_arr
-                or not prev_bg_msg_id
-                or (new_bg_digest != prev_bg_digest)
-                or (prev_bg_ver != CURRENT_BG_PANEL_VERSION)
-            )
-            if not should_publish_bg:
-                logger.info(
-                    "Nenhuma alteração nos Campeões por Battlegroup desde a última publicação; Painel 3 mantido (ID %s).",
-                    prev_bg_msg_id,
-                )
-            else:
-                new_bg_msg_id = discord.upsert_battlegroup_champions_panel(
-                    report=bg_report,
-                    existing_message_id=prev_bg_msg_id,
-                    recreate_message=recreate_message,
-                    replace_existing=True,
-                )
-                if new_bg_msg_id:
-                    active_bg_msg_id = new_bg_msg_id
-                    db.set_state("bg_champions_message_id", new_bg_msg_id)
-                    db.set_state("bg_champions_digest", new_bg_digest)
-                    db.set_state("bg_champions_panel_version", CURRENT_BG_PANEL_VERSION)
-                    db.set_state("bg_champions_publish_ts", str(int(time.time())))
-                    belt_rows = bg_report.get("_belt_rows_to_save") or []
-                    if belt_rows and hasattr(db, "save_bg_belt_state"):
-                        db.save_bg_belt_state(belt_rows)
-                    bg_slot_id, bg_win_open, _ = get_expected_battlegroups_slot()
-                    if bg_win_open:
-                        db.set_state("last_bg_schedule_slot", bg_slot_id)
-                    logger.info("Painel 3 (Campeões BR por Battlegroup) substituído no Discord (novo ID %s).", new_bg_msg_id)
-                else:
-                    logger.warning("Falha ao obter ID da mensagem após envio dos Campeões por Battlegroup ao Discord.")
-
-        keep_ids = {
-            mid
-            for mid in (
-                active_msg_id,
-                active_arr_msg_id,
-                active_bg_msg_id,
-                db.get_state("last_daily_recap_message_id") or "",
-            )
-            if mid
-        }
-        discord.cleanup_pending_deletes(
-            state_key="pending_delete_ranking_ids",
-            extra_ids=delete_message_ids,
-            keep_ids=keep_ids,
+            db.set_state("arranged_teams_digest", new_arranged_digest)
+        db.set_state("last_check_ts", str(int(time.time())))
+        if ranking_window_open:
+            db.set_state("last_ranking_schedule_slot", current_slot_id)
+        logger.info(
+            "Rankings (Unificado e Times Arranjados) atualizados em JSON/CSV para discordveteranos.com.br "
+            "(envio de alertas de ranking ao Discord desativado)."
         )
+
+        # Limpeza manual opcional caso --delete-message-ids seja informado explicitamente
+        if delete_message_ids and discord.is_configured:
+            keep_ids = {
+                mid
+                for mid in (
+                    prev_bg_msg_id,
+                    db.get_state("last_daily_recap_message_id") or "",
+                )
+                if mid
+            }
+            discord.cleanup_pending_deletes(
+                state_key="pending_delete_ranking_ids",
+                extra_ids=delete_message_ids,
+                keep_ids=keep_ids,
+            )
 
     return 0
 
