@@ -1706,7 +1706,8 @@ def _draw_two_team_columns(
                 compact=False,
             )
 
-            # Coluna fixa de avatar e nome para alinhamento padronizado entre jogadores com e sem avatar
+            # Apenas Veteranos exibem avatar circular da Steam; reserva espaço na coluna do time se houver Veterano nela
+            team_has_vet = any(bool(tp.get("is_tracked")) or bool(tp.get("is_br_roster")) for tp in team_list)
             avatar_x = flag_x + max(30, flag_used_w + 6)
             is_tracked = bool(pl.get("is_tracked"))
             is_veterano = is_tracked or bool(pl.get("is_br_roster"))
@@ -1725,25 +1726,8 @@ def _draw_two_team_columns(
                     alias=str(pl.get("alias") or "BR"),
                     ring_color=ring,
                 )
-            else:
-                neutral_ring = (
-                    (251, 113, 133, 210)
-                    if is_nemesis_opp
-                    else (94, 234, 212, 210)
-                    if is_fregues_opp
-                    else (251, 191, 36, 210)
-                    if is_smurf_opp
-                    else (66, 72, 86, 220)
-                )
-                av_im = avatar_provider.get_circular_avatar(
-                    size=av_sz,
-                    profile_id=0,
-                    steam_id="",
-                    alias=str(pl.get("alias") or "?"),
-                    ring_color=neutral_ring,
-                )
-            img.paste(av_im, (avatar_x, av_y), av_im)
-            name_x = avatar_x + av_sz + 10
+                img.paste(av_im, (avatar_x, av_y), av_im)
+            name_x = (avatar_x + av_sz + 10) if team_has_vet else avatar_x
 
             badge_sz = 20 if has_any_bg else 22
             nem_badge_sz = 18
