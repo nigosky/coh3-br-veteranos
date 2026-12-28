@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798426338,
+  "updated_at": 1798427048,
   "methodology": "unified_skill_points_anchor_plus_secondary_bonus_no_smurf_merge",
   "anti_carry_version": "v4_shared_anticarry",
   "anti_carry_adjusted_players": 19,
@@ -18,8 +18,8 @@
   "active_players": 30,
   "inactive_players": 14,
   "smurf_accounts_count": 8,
-  "delta_baseline_updated_at": 1798254445,
-  "delta_baseline_date_brt": "2026-12-26",
+  "delta_baseline_updated_at": 1798426338,
+  "delta_baseline_date_brt": "2026-12-27",
   "rankings": [
     {
       "profile_id": 639157,
@@ -78,10 +78,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/639157",
       "br_rank": 1,
-      "prev_skill_points": 2462.0,
+      "prev_skill_points": 2460.0,
       "prev_br_rank": 1,
       "rank_delta": 0,
-      "sp_delta": -2.0
+      "sp_delta": 0.0
     },
     {
       "profile_id": 21206,
@@ -438,10 +438,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/991764",
       "br_rank": 7,
-      "prev_skill_points": 2072.3,
+      "prev_skill_points": 2049.8,
       "prev_br_rank": 7,
       "rank_delta": 0,
-      "sp_delta": -22.5
+      "sp_delta": 0.0
     },
     {
       "profile_id": 1005730,
@@ -496,72 +496,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/1005730",
       "br_rank": 8,
-      "prev_skill_points": 1978.0,
+      "prev_skill_points": 2000.8,
       "prev_br_rank": 8,
       "rank_delta": 0,
-      "sp_delta": 22.8
-    },
-    {
-      "profile_id": 900358,
-      "alias": "Margheriti",
-      "current_alias": "Margheriti",
-      "original_alias": "Margheriti",
-      "steam_id": "76561198070545853",
-      "smurf_of": "",
-      "is_smurf": false,
-      "country": "br",
-      "is_expat": false,
-      "skill_points": 1938.5,
-      "raw_skill_points": 1938.5,
-      "carry_mult": 1.0,
-      "carry_risk": 0.0,
-      "carry_sp_delta": 0.0,
-      "carry_2v2_share": 0.0,
-      "avg_ally_elo_gap": -73.5,
-      "anchor_mode": "2v2",
-      "anchor_score": 1732.0,
-      "bonus_score": 206.5,
-      "mode_max_elos": {
-        "1v1": 1267,
-        "2v2": 1488,
-        "3v3": 1442,
-        "4v4": 1401
-      },
-      "mode_effective_elos": {
-        "1v1": 1267.0,
-        "2v2": 1488.0,
-        "3v3": 1442.0,
-        "4v4": 1401.0
-      },
-      "mode_best_factions": {
-        "1v1": "german",
-        "2v2": "german",
-        "3v3": "german",
-        "4v4": "german"
-      },
-      "mode_weighted_scores": {
-        "1v1": 1534.0,
-        "2v2": 1732.0,
-        "3v3": 1442.0,
-        "4v4": 1401.0
-      },
-      "valid_modes_count": 4,
-      "max_elo": 1488,
-      "streak": 3,
-      "wins": 1186,
-      "losses": 1012,
-      "total": 2198,
-      "ratio": 54,
-      "last_match_date": 1798424491,
-      "is_custom": true,
-      "is_br_roster": true,
-      "inactive_fallback": false,
-      "coh3stats_url": "https://coh3stats.com/players/900358",
-      "br_rank": 9,
-      "prev_skill_points": 1898.2,
-      "prev_br_rank": 11,
-      "rank_delta": 2,
-      "sp_delta": 40.3
+      "sp_delta": 0.0
     },
     {
       "profile_id": 31145,
@@ -619,11 +557,73 @@
       "is_br_roster": true,
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/31145",
-      "br_rank": 10,
+      "br_rank": 9,
       "prev_skill_points": 1935.2,
       "prev_br_rank": 10,
-      "rank_delta": 0,
+      "rank_delta": 1,
       "sp_delta": 0.0
+    },
+    {
+      "profile_id": 900358,
+      "alias": "Margheriti",
+      "current_alias": "Margheriti",
+      "original_alias": "Margheriti",
+      "steam_id": "76561198070545853",
+      "smurf_of": "",
+      "is_smurf": false,
+      "country": "br",
+      "is_expat": false,
+      "skill_points": 1926.5,
+      "raw_skill_points": 1926.5,
+      "carry_mult": 1.0,
+      "carry_risk": 0.0,
+      "carry_sp_delta": 0.0,
+      "carry_2v2_share": 0.5,
+      "avg_ally_elo_gap": -73.0,
+      "anchor_mode": "2v2",
+      "anchor_score": 1720.0,
+      "bonus_score": 206.5,
+      "mode_max_elos": {
+        "1v1": 1267,
+        "2v2": 1480,
+        "3v3": 1442,
+        "4v4": 1401
+      },
+      "mode_effective_elos": {
+        "1v1": 1267.0,
+        "2v2": 1480.0,
+        "3v3": 1442.0,
+        "4v4": 1401.0
+      },
+      "mode_best_factions": {
+        "1v1": "german",
+        "2v2": "german",
+        "3v3": "german",
+        "4v4": "german"
+      },
+      "mode_weighted_scores": {
+        "1v1": 1534.0,
+        "2v2": 1720.0,
+        "3v3": 1442.0,
+        "4v4": 1401.0
+      },
+      "valid_modes_count": 4,
+      "max_elo": 1480,
+      "streak": -1,
+      "wins": 1186,
+      "losses": 1013,
+      "total": 2199,
+      "ratio": 54,
+      "last_match_date": 1798426366,
+      "is_custom": true,
+      "is_br_roster": true,
+      "inactive_fallback": false,
+      "coh3stats_url": "https://coh3stats.com/players/900358",
+      "br_rank": 10,
+      "prev_skill_points": 1938.5,
+      "prev_br_rank": 9,
+      "rank_delta": -1,
+      "sp_delta": -12.0
     },
     {
       "profile_id": 1088455,
@@ -682,10 +682,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/1088455",
       "br_rank": 11,
-      "prev_skill_points": 1950.8,
-      "prev_br_rank": 9,
-      "rank_delta": -2,
-      "sp_delta": -55.4
+      "prev_skill_points": 1895.4,
+      "prev_br_rank": 11,
+      "rank_delta": 0,
+      "sp_delta": 0.0
     },
     {
       "profile_id": 1114404,
@@ -744,10 +744,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/1114404",
       "br_rank": 12,
-      "prev_skill_points": 1813.0,
+      "prev_skill_points": 1828.0,
       "prev_br_rank": 12,
       "rank_delta": 0,
-      "sp_delta": 15.0
+      "sp_delta": 0.0
     },
     {
       "profile_id": 55693,
@@ -806,10 +806,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/55693",
       "br_rank": 13,
-      "prev_skill_points": 1738.4,
+      "prev_skill_points": 1742.3,
       "prev_br_rank": 13,
       "rank_delta": 0,
-      "sp_delta": 3.9
+      "sp_delta": 0.0
     },
     {
       "profile_id": 735940,
@@ -868,10 +868,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/735940",
       "br_rank": 14,
-      "prev_skill_points": 1680.4,
+      "prev_skill_points": 1691.6,
       "prev_br_rank": 14,
       "rank_delta": 0,
-      "sp_delta": 11.2
+      "sp_delta": 0.0
     },
     {
       "profile_id": 110078,
@@ -930,10 +930,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/110078",
       "br_rank": 15,
-      "prev_skill_points": 1599.0,
+      "prev_skill_points": 1602.8,
       "prev_br_rank": 15,
       "rank_delta": 0,
-      "sp_delta": 3.8
+      "sp_delta": 0.0
     },
     {
       "profile_id": 6557,
@@ -945,16 +945,16 @@
       "is_smurf": false,
       "country": "br",
       "is_expat": false,
-      "skill_points": 1537.2,
+      "skill_points": 1538.0,
       "raw_skill_points": 1716.5,
-      "carry_mult": 0.8626,
-      "carry_risk": 0.624,
-      "carry_sp_delta": -179.3,
-      "carry_2v2_share": 84.6,
-      "avg_ally_elo_gap": 6.5,
+      "carry_mult": 0.8633,
+      "carry_risk": 0.621,
+      "carry_sp_delta": -178.5,
+      "carry_2v2_share": 84.7,
+      "avg_ally_elo_gap": 5.9,
       "anchor_mode": "3v3",
-      "anchor_score": 1399.0,
-      "bonus_score": 138.2,
+      "anchor_score": 1399.7,
+      "bonus_score": 138.3,
       "mode_max_elos": {
         "1v1": 1116,
         "2v2": 1276,
@@ -963,9 +963,9 @@
       },
       "mode_effective_elos": {
         "1v1": 1116.0,
-        "2v2": 1221.1,
-        "3v3": 1399.0,
-        "4v4": 1357.6
+        "2v2": 1221.3,
+        "3v3": 1399.7,
+        "4v4": 1358.2
       },
       "mode_best_factions": {
         "1v1": "german",
@@ -975,27 +975,27 @@
       },
       "mode_weighted_scores": {
         "1v1": 1232.0,
-        "2v2": 1331.65,
-        "3v3": 1399.0,
-        "4v4": 1357.6
+        "2v2": 1331.95,
+        "3v3": 1399.7,
+        "4v4": 1358.2
       },
       "valid_modes_count": 4,
       "max_elo": 1547,
-      "streak": 3,
+      "streak": -1,
       "wins": 2297,
-      "losses": 2110,
-      "total": 4407,
+      "losses": 2111,
+      "total": 4408,
       "ratio": 52,
-      "last_match_date": 1798424491,
+      "last_match_date": 1798426366,
       "is_custom": true,
       "is_br_roster": true,
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/6557",
       "br_rank": 16,
-      "prev_skill_points": 1538.0,
+      "prev_skill_points": 1537.2,
       "prev_br_rank": 16,
       "rank_delta": 0,
-      "sp_delta": -0.8
+      "sp_delta": 0.8
     },
     {
       "profile_id": 32922,
@@ -1236,10 +1236,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/26910",
       "br_rank": 20,
-      "prev_skill_points": 1403.5,
+      "prev_skill_points": 1406.5,
       "prev_br_rank": 20,
       "rank_delta": 0,
-      "sp_delta": 3.0
+      "sp_delta": 0.0
     },
     {
       "profile_id": 1487738,
@@ -1348,10 +1348,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/648514",
       "br_rank": 22,
-      "prev_skill_points": 1310.9,
-      "prev_br_rank": 23,
-      "rank_delta": 1,
-      "sp_delta": 4.1
+      "prev_skill_points": 1315.0,
+      "prev_br_rank": 22,
+      "rank_delta": 0,
+      "sp_delta": 0.0
     },
     {
       "profile_id": 1226910,
@@ -1406,10 +1406,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/1226910",
       "br_rank": 23,
-      "prev_skill_points": 1324.5,
-      "prev_br_rank": 22,
-      "rank_delta": -1,
-      "sp_delta": -13.0
+      "prev_skill_points": 1311.5,
+      "prev_br_rank": 23,
+      "rank_delta": 0,
+      "sp_delta": 0.0
     },
     {
       "profile_id": 559962,
@@ -1468,10 +1468,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/559962",
       "br_rank": 24,
-      "prev_skill_points": 1291.3,
+      "prev_skill_points": 1282.3,
       "prev_br_rank": 24,
       "rank_delta": 0,
-      "sp_delta": -9.0
+      "sp_delta": 0.0
     },
     {
       "profile_id": 1282592,
@@ -1650,10 +1650,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/944488",
       "br_rank": 27,
-      "prev_skill_points": 1195.7,
+      "prev_skill_points": 1194.2,
       "prev_br_rank": 27,
       "rank_delta": 0,
-      "sp_delta": -1.5
+      "sp_delta": 0.0
     },
     {
       "profile_id": 337051,
@@ -1712,10 +1712,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/337051",
       "br_rank": 28,
-      "prev_skill_points": 1190.0,
-      "prev_br_rank": 29,
-      "rank_delta": 1,
-      "sp_delta": -25.1
+      "prev_skill_points": 1164.9,
+      "prev_br_rank": 28,
+      "rank_delta": 0,
+      "sp_delta": 0.0
     },
     {
       "profile_id": 1143262,
@@ -1774,10 +1774,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/1143262",
       "br_rank": 29,
-      "prev_skill_points": 1194.1,
-      "prev_br_rank": 28,
-      "rank_delta": -1,
-      "sp_delta": -47.4
+      "prev_skill_points": 1146.7,
+      "prev_br_rank": 29,
+      "rank_delta": 0,
+      "sp_delta": 0.0
     },
     {
       "profile_id": 1097608,
@@ -2010,10 +2010,10 @@
       "inactive_fallback": true,
       "coh3stats_url": "https://coh3stats.com/players/35952",
       "br_rank": 33,
-      "prev_skill_points": 1410.3,
+      "prev_skill_points": 1413.1,
       "prev_br_rank": 33,
       "rank_delta": 0,
-      "sp_delta": 2.8
+      "sp_delta": 0.0
     },
     {
       "profile_id": 917917,
