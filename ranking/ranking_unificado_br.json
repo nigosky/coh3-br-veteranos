@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798467200,
+  "updated_at": 1798467490,
   "methodology": "unified_skill_points_anchor_plus_secondary_bonus_no_smurf_merge",
   "anti_carry_version": "v4_shared_anticarry",
   "anti_carry_adjusted_players": 19,
@@ -951,7 +951,7 @@
       "carry_risk": 0.619,
       "carry_sp_delta": -177.6,
       "carry_2v2_share": 84.7,
-      "avg_ally_elo_gap": 9.2,
+      "avg_ally_elo_gap": 9.1,
       "anchor_mode": "3v3",
       "anchor_score": 1400.4,
       "bonus_score": 138.5,
