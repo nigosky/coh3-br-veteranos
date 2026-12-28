@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   detect-and-dispatch:
-    if: github.ref == 'refs/heads/main' && !contains(github.event.head_commit.message, '[skip ci]')
+    if: github.repository == 'nigosky/coh3-br-veteranos' && github.ref == 'refs/heads/main' && !contains(github.event.head_commit.message, '[skip ci]')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
