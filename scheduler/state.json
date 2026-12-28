@@ -1,13 +1,13 @@
 {
-  "last_checked_ts": 1798484334,
-  "last_dispatch_ts": 1798484334,
+  "last_checked_ts": 1798487482,
+  "last_dispatch_ts": 1798487482,
   "last_full_stat_audit_ts": 1798473854,
   "last_ranking_bg_slot": "2026-W52",
   "last_ranking_daily_date": "2026-12-28",
   "last_ranking_slot": "2026-12-28-00",
   "last_weekly_summary_iso_week": "2026-W53",
-  "pending_bg_followup_due_ts": 1798484574,
-  "pending_bg_followup_match_id": 96086414,
+  "pending_bg_followup_due_ts": 1798487722,
+  "pending_bg_followup_match_id": 96089304,
   "pending_bg_followup_wave": 1,
   "players": {
     "1005730": {
@@ -101,9 +101,9 @@
       "max_stat_lmd": 1797779221
     },
     "26910": {
-      "max_completion_time": 1798484160,
-      "max_match_id": 96086414,
-      "max_stat_lmd": 1798484160
+      "max_completion_time": 1798487436,
+      "max_match_id": 96089304,
+      "max_stat_lmd": 1798487436
     },
     "31061": {
       "max_completion_time": 1748181998,
@@ -141,9 +141,9 @@
       "max_stat_lmd": 1788390907
     },
     "55693": {
-      "max_completion_time": 1798484160,
-      "max_match_id": 96086414,
-      "max_stat_lmd": 1798484160
+      "max_completion_time": 1798487436,
+      "max_match_id": 96089304,
+      "max_stat_lmd": 1798487436
     },
     "557890": {
       "max_completion_time": 1794083736,
@@ -166,9 +166,9 @@
       "max_stat_lmd": 1798139339
     },
     "639157": {
-      "max_completion_time": 1798482475,
-      "max_match_id": 96083770,
-      "max_stat_lmd": 1798482475
+      "max_completion_time": 1798485921,
+      "max_match_id": 96088877,
+      "max_stat_lmd": 1798485922
     },
     "648514": {
       "max_completion_time": 1798249345,
@@ -231,9 +231,9 @@
       "max_stat_lmd": 1797720897
     },
     "991764": {
-      "max_completion_time": 1798421994,
-      "max_match_id": 96015109,
-      "max_stat_lmd": 1798421994
+      "max_completion_time": 1798487138,
+      "max_match_id": 96088503,
+      "max_stat_lmd": 1798487138
     },
     "99722": {
       "max_completion_time": 1779742217,
@@ -244,8 +244,9 @@
   "radar_coh3_pids": [
     26910,
     55693,
-    639157
+    639157,
+    991764
   ],
-  "radar_last_sync_ts": 1798484265,
+  "radar_last_sync_ts": 1798487449,
   "schema_version": 2
 }
