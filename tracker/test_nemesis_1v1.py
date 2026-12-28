@@ -304,9 +304,10 @@ class TestNemesisAndFreguesLifetime(unittest.TestCase):
             self.assertEqual(im_both.height - im_plain.height, 42 + 42)
 
             # Verifica a faixa lateral esquerda (x=4): Nemesis é carmesim (R alto, G/B baixos)
-            # e Freguês é turquesa/teal (G e B altos, R baixo) -> impossível confundir!
-            nem_left_px = im_both.getpixel((4, im_plain.height + 20))
-            freg_left_px = im_both.getpixel((4, im_plain.height + 42 + 20))
+            # e Freguês é turquesa/teal (G e B altos, R baixo) -> desconta o rodapé de 36px de im_plain!
+            base_body_h = im_plain.height - 36
+            nem_left_px = im_both.getpixel((4, base_body_h + 20))
+            freg_left_px = im_both.getpixel((4, base_body_h + 42 + 20))
             self.assertGreater(nem_left_px[0], 180)
             self.assertLess(nem_left_px[1], 90)
             self.assertLess(freg_left_px[0], 80)

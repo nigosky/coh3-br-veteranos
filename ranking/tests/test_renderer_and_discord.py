@@ -66,7 +66,7 @@ class TestPngRenderingAndVisualColors(unittest.TestCase):
         ]
         png_bytes = render_unified_ranking_table_png(entries, avatar_provider=self.ap)
         with Image.open(io.BytesIO(png_bytes), formats=["PNG"]) as im:
-            self.assertEqual(im.size, (1040, 38 + 34 + 2 * 36 + 4))
+            self.assertEqual(im.size, (1040, 38 + 34 + 2 * 36 + 4 + 36))
             # Amostra de pixel de fundo na linha ativa (idx=0, y=72..108) vs inativa (idx=1, y=108..144)
             active_px = im.getpixel((450, 90))
             inactive_px = im.getpixel((450, 126))
@@ -135,7 +135,7 @@ class TestPngRenderingAndVisualColors(unittest.TestCase):
         ]
         png_bytes = render_arranged_teams_table_png(teams, avatar_provider=self.ap)
         with Image.open(io.BytesIO(png_bytes), formats=["PNG"]) as im:
-            self.assertEqual(im.size, (980, 36 + 34 + 2 * 54 + 4))
+            self.assertEqual(im.size, (980, 36 + 34 + 2 * 54 + 4 + 36))
             other_br_px = im.getpixel((400, 96))
             vet_team_px = im.getpixel((400, 150))
             vet_accent_px = im.getpixel((2, 150))
@@ -169,7 +169,7 @@ class TestPngRenderingAndVisualColors(unittest.TestCase):
         ]
         png_u = render_unified_ranking_table_png(unified_entries, avatar_provider=self.ap)
         with Image.open(io.BytesIO(png_u), formats=["PNG"]) as im:
-            self.assertEqual(im.size, (1040, 38 + 34 + 36 + 4))
+            self.assertEqual(im.size, (1040, 38 + 34 + 36 + 4 + 36))
             # Anel ciano no avatar do Smurf (avatar 30x30 colado em x=166, y=75 -> borda esquerda em x=167, y=90)
             ring_px = im.getpixel((167, 90))
             self.assertGreater(ring_px[2], 200, f"Esperado anel ciano no avatar Smurf, obtido {ring_px}")
@@ -470,7 +470,7 @@ class TestDiscordPayloadsAndPatchSafety(unittest.TestCase):
         for _, png_b, _ in many_atts:
             with Image.open(io.BytesIO(png_b), formats=["PNG"]) as im:
                 # 16 linhas por página (32 / 2 = 16) -> altura exata 36 + 34 + 16*54 + 4 = 938px
-                self.assertEqual(im.size, (980, 36 + 34 + 16 * 54 + 4))
+                self.assertEqual(im.size, (980, 36 + 34 + 16 * 54 + 4 + 36))
 
         pop_payload = build_arranged_teams_panel_payload(
             many_teams,
