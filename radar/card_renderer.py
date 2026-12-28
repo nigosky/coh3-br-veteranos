@@ -1371,10 +1371,10 @@ def _compute_2col_cell_geometry(
     """Calcula `(row_i, col_i, cx0, cx_limit, cell_x0, cell_x1, ry)` para uma célula de grade 2 colunas."""
     row_i = idx // 2
     col_i = idx % 2
-    cx0 = 24 if col_i == 0 else (mid_x + 16)
-    cx_limit = (mid_x - 14) if col_i == 0 else (width - 18)
-    cell_x0 = (rail_w + 4) if col_i == 0 else (mid_x + 4)
-    cell_x1 = (mid_x - 4) if col_i == 0 else (width - 6)
+    cell_x0 = (rail_w + 10) if col_i == 0 else (mid_x + 5)
+    cell_x1 = (mid_x - 5) if col_i == 0 else (width - 12)
+    cx0 = cell_x0 + 12
+    cx_limit = cell_x1 - 12
     ry = y + top_pad + row_i * row_h
     return row_i, col_i, cx0, cx_limit, cell_x0, cell_x1, ry
 
@@ -1565,24 +1565,31 @@ def _draw_category_block(
     cat_xs = get_veteranos_badge_icon(size=20) if is_veteranos else (get_monitorados_badge_icon(size=19) if is_monitorados else None)
 
     if not is_veteranos and not in_coh3 and not online and not recent:
-        draw.rectangle((rail_w, y, width, y + empty_row_h), fill=(18, 22, 28, 255))
+        draw.rectangle((rail_w, y, width, y + empty_row_h), fill=(9, 11, 16, 255))
+        draw.rounded_rectangle(
+            (rail_w + 10, y + 4, width - 12, y + empty_row_h - 4),
+            radius=8,
+            fill=(17, 22, 34, 255),
+            outline=(31, 40, 58, 255),
+            width=1,
+        )
         if is_monitorados:
             e_txt = "Nenhum player monitorado online na Steam ou jogando CoH3 neste instante."
         else:
             e_txt = f"Nenhum outro brasileiro ativo no CoH3 (≤{active_days} dias) online ou jogando neste instante."
-        e_fnt = pick_font(e_txt, size=18, bold=False)
-        draw.text((30, y + 14), e_txt, font=e_fnt, fill=(148, 163, 184, 255))
+        e_fnt = pick_font(e_txt, size=17, bold=False)
+        draw.text((34, y + 13), e_txt, font=e_fnt, fill=(148, 163, 184, 255))
         return y + empty_row_h
 
-    # SUBSEÇÃO A: JOGANDO COMPANY OF HEROES 3 AGORA
+    # SUBSEÇÃO A: JOGANDO COH3 AGORA
     if in_coh3 or is_veteranos:
-        draw.rectangle((rail_w, y, width, y + sec_hdr_h), fill=(18, 36, 26, 255))
-        draw.line([(rail_w, y + sec_hdr_h - 1), (width, y + sec_hdr_h - 1)], fill=(34, 197, 94, 175), width=1)
-        dot_y = y + (sec_hdr_h - 14) // 2
-        draw.ellipse((28, dot_y, 42, dot_y + 14), fill=(74, 222, 128, 255))
-        s1_txt = f"JOGANDO COMPANY OF HEROES 3 AGORA ({len(in_coh3)})"
-        s1_fnt = pick_font(s1_txt, size=19, bold=True, condensed=True)
-        draw.text((52, y + 8), s1_txt, font=s1_fnt, fill=(134, 239, 172, 255))
+        draw.rectangle((rail_w, y, width, y + sec_hdr_h), fill=(11, 16, 23, 255))
+        draw.line([(rail_w + 10, y + sec_hdr_h - 1), (width - 12, y + sec_hdr_h - 1)], fill=(34, 197, 94, 145), width=1)
+        dot_y = y + (sec_hdr_h - 12) // 2
+        draw.ellipse((24, dot_y, 36, dot_y + 12), fill=(74, 222, 128, 255))
+        s1_txt = f"JOGANDO COH3 AGORA ({len(in_coh3)})"
+        s1_fnt = pick_font(s1_txt, size=18, bold=True, condensed=True)
+        draw.text((46, y + 9), s1_txt, font=s1_fnt, fill=(134, 239, 172, 255))
         if (not is_curated and any(resolve_prominence_tier(p, is_veteranos=False, is_in_coh3=True) == "high" for p in in_coh3)) or (
             is_monitorados and any(int(p.get("max_elo", 0) or 0) > 1300 for p in in_coh3)
         ):
@@ -1593,10 +1600,17 @@ def _draw_category_block(
         y += sec_hdr_h
 
         if not in_coh3:
-            draw.rectangle((rail_w, y, width, y + empty_row_h), fill=(18, 22, 28, 255))
-            e_txt = "Nenhum veterano com o Company of Heroes 3 aberto neste exato instante."
-            e_fnt = pick_font(e_txt, size=18, bold=False)
-            draw.text((30, y + 14), e_txt, font=e_fnt, fill=(148, 163, 184, 255))
+            draw.rectangle((rail_w, y, width, y + empty_row_h), fill=(9, 11, 16, 255))
+            draw.rounded_rectangle(
+                (rail_w + 10, y + 4, width - 12, y + empty_row_h - 4),
+                radius=8,
+                fill=(17, 22, 34, 255),
+                outline=(31, 40, 58, 255),
+                width=1,
+            )
+            e_txt = "Nenhum veterano com o Company of Heroes 3 aberto neste instante."
+            e_fnt = pick_font(e_txt, size=17, bold=False)
+            draw.text((34, y + 13), e_txt, font=e_fnt, fill=(148, 163, 184, 255))
             y += empty_row_h
         else:
             prom_coh3, low_coh3 = _split_prominent_and_low(
@@ -1608,12 +1622,11 @@ def _draw_category_block(
             vis_coh3 = prom_coh3[:coh3_cap]
             if vis_coh3:
                 if len(vis_coh3) >= coh3_2col_min:
-                    # Grade larga de 2 colunas para manter proporção horizontal (máxima largura no Discord!)
+                    # Grade larga de 2 colunas em cards elevados (#111622) sobre canvas #090B10
                     grid_rows = (len(vis_coh3) + 1) // 2
                     mid_x = rail_w + (width - rail_w) // 2
                     grid_h = grid_rows * coh3_row_h + 6
-                    draw.rectangle((rail_w, y, width, y + grid_h), fill=(18, 28, 23, 255))
-                    draw.line([(mid_x, y + 4), (mid_x, y + grid_h - 4)], fill=(32, 48, 39, 255), width=1)
+                    draw.rectangle((rail_w, y, width, y + grid_h), fill=(9, 11, 16, 255))
                     for idx, pl in enumerate(vis_coh3):
                         row_i, col_i, cx0, cx_limit, cell_x0, cell_x1, ry = _compute_2col_cell_geometry(
                             idx,
@@ -1624,9 +1637,6 @@ def _draw_category_block(
                             row_h=coh3_row_h,
                             top_pad=3,
                         )
-                        if col_i == 0 and row_i > 0:
-                            draw.line([(20, ry), (width - 18, ry)], fill=(28, 42, 34, 255), width=1)
-
                         tier = resolve_prominence_tier(
                             pl,
                             is_veteranos=is_veteranos,
@@ -1640,11 +1650,26 @@ def _draw_category_block(
                             tier=tier,
                         )
                         if is_high:
-                            draw.rectangle((cell_x0, ry + 2, cell_x1, ry + coh3_row_h - 2), fill=(23, 39, 29, 255))
-                            draw.rectangle((cell_x0, ry + 3, cell_x0 + 3, ry + coh3_row_h - 3), fill=(250, 204, 21, 240))
+                            card_bg = (22, 34, 28, 255)
+                            card_border = (234, 179, 8, 130)
                             ring_c = (250, 204, 21, 255)
                         else:
+                            card_bg = (15, 25, 24, 255)
+                            card_border = (34, 197, 94, 95)
                             ring_c = (74, 222, 128, 255)
+                        draw.rounded_rectangle(
+                            (cell_x0, ry + 3, cell_x1, ry + coh3_row_h - 3),
+                            radius=9,
+                            fill=card_bg,
+                            outline=card_border,
+                            width=1,
+                        )
+                        if is_high:
+                            draw.rounded_rectangle(
+                                (cell_x0 + 1, ry + 8, cell_x0 + 4, ry + coh3_row_h - 8),
+                                radius=2,
+                                fill=(250, 204, 21, 240),
+                            )
 
                         av_im = avatar_provider.get_circular_avatar(
                             size=42,
@@ -1753,16 +1778,27 @@ def _draw_category_block(
                             tier=tier,
                         )
                         if is_high:
-                            r_bg = (23, 38, 28, 255) if idx % 2 == 0 else (20, 34, 25, 255)
+                            r_bg = (22, 34, 28, 255)
+                            r_border = (234, 179, 8, 130)
                             ring_c = (250, 204, 21, 255)
                         else:
-                            r_bg = (20, 31, 25, 255) if idx % 2 == 0 else (17, 26, 22, 255)
+                            r_bg = (15, 25, 24, 255)
+                            r_border = (34, 197, 94, 95)
                             ring_c = (74, 222, 128, 255)
 
-                        draw.rectangle((rail_w, y, width, y + coh3_row_h), fill=r_bg)
-                        if is_high:
-                            draw.rectangle((rail_w, y + 2, rail_w + 4, y + coh3_row_h - 2), fill=(250, 204, 21, 240))
-                        draw.line([(20, y + coh3_row_h - 1), (width - 18, y + coh3_row_h - 1)], fill=(32, 48, 39, 255), width=1)
+                        draw.rectangle((rail_w, y, width, y + coh3_row_h), fill=(9, 11, 16, 255))
+                        draw.rounded_rectangle(
+                            (rail_w + 10, y + 3, width - 12, y + coh3_row_h - 3),
+                            radius=9,
+                            fill=r_bg,
+                            outline=r_border,
+                            width=1,
+                        )
+                        draw.rounded_rectangle(
+                            (rail_w + 11, y + 8, rail_w + 14, y + coh3_row_h - 8),
+                            radius=2,
+                            fill=(250, 204, 21, 240) if is_high else (34, 197, 94, 220),
+                        )
 
                         av_im = avatar_provider.get_circular_avatar(
                             size=44,
@@ -1771,13 +1807,13 @@ def _draw_category_block(
                             ring_color=ring_c,
                             steam_id=str(pl.get("steam_id") or ""),
                         )
-                        img.paste(av_im, (28, y + 8), av_im)
+                        img.paste(av_im, (30, y + 9), av_im)
                         alias_x = _draw_flag_with_expat_badge(
                             img,
                             draw,
                             pl,
-                            x=82,
-                            flag_y=y + 21,
+                            x=84,
+                            flag_y=y + 22,
                             flag_w=26,
                             flag_h=18,
                             gap_after=10,
@@ -1893,16 +1929,15 @@ def _draw_category_block(
                     font_size=low_font_size,
                 )
 
-    # SUBSEÇÃO B: ONLINE NA STEAM (GRADE 2 COLUNAS)
+    # SUBSEÇÃO B: ONLINE NA STEAM (GRADE 2 COLUNAS EM CARDS ELEVADOS)
     if online or is_veteranos:
-        draw.rectangle((rail_w, y, width, y + sec_hdr_h), fill=(17, 29, 42, 255))
-        draw.line([(rail_w, y), (width, y)], fill=(45, 55, 72, 255), width=1)
-        draw.line([(rail_w, y + sec_hdr_h - 1), (width, y + sec_hdr_h - 1)], fill=(56, 189, 248, 175), width=1)
-        dot_y = y + (sec_hdr_h - 14) // 2
-        draw.ellipse((28, dot_y, 42, dot_y + 14), fill=(56, 189, 248, 255))
-        s2_txt = f"ONLINE NA STEAM  •  DISPONÍVEIS PARA CHAMAR ({len(online)})"
-        s2_fnt = pick_font(s2_txt, size=19, bold=True, condensed=True)
-        draw.text((52, y + 8), s2_txt, font=s2_fnt, fill=(125, 211, 252, 255))
+        draw.rectangle((rail_w, y, width, y + sec_hdr_h), fill=(11, 16, 23, 255))
+        draw.line([(rail_w + 10, y + sec_hdr_h - 1), (width - 12, y + sec_hdr_h - 1)], fill=(56, 189, 248, 135), width=1)
+        dot_y = y + (sec_hdr_h - 12) // 2
+        draw.ellipse((24, dot_y, 36, dot_y + 12), fill=(56, 189, 248, 255))
+        s2_txt = f"ONLINE NA STEAM ({len(online)})"
+        s2_fnt = pick_font(s2_txt, size=18, bold=True, condensed=True)
+        draw.text((46, y + 9), s2_txt, font=s2_fnt, fill=(125, 211, 252, 255))
         if (not is_curated and any(resolve_prominence_tier(p, is_veteranos=False) == "high" for p in online)) or (
             is_monitorados and any(int(p.get("max_elo", 0) or 0) > 1300 for p in online)
         ):
@@ -1918,10 +1953,17 @@ def _draw_category_block(
         y += sec_hdr_h
 
         if not online:
-            draw.rectangle((rail_w, y, width, y + empty_row_h), fill=(18, 22, 28, 255))
+            draw.rectangle((rail_w, y, width, y + empty_row_h), fill=(9, 11, 16, 255))
+            draw.rounded_rectangle(
+                (rail_w + 10, y + 4, width - 12, y + empty_row_h - 4),
+                radius=8,
+                fill=(17, 22, 34, 255),
+                outline=(31, 40, 58, 255),
+                width=1,
+            )
             e2_txt = "Nenhum outro veterano com status Online público na Steam agora."
-            e2_fnt = pick_font(e2_txt, size=18, bold=False)
-            draw.text((30, y + 14), e2_txt, font=e2_fnt, fill=(148, 163, 184, 255))
+            e2_fnt = pick_font(e2_txt, size=17, bold=False)
+            draw.text((34, y + 13), e2_txt, font=e2_fnt, fill=(148, 163, 184, 255))
             y += empty_row_h
         else:
             prom_online, low_online = _split_prominent_and_low(
@@ -1935,8 +1977,7 @@ def _draw_category_block(
                 online_grid_rows = (len(vis_online) + 1) // 2
                 mid_x = rail_w + (width - rail_w) // 2
                 grid_h = online_grid_rows * online_row_h + 8
-                draw.rectangle((rail_w, y, width, y + grid_h), fill=(18, 22, 29, 255))
-                draw.line([(mid_x, y + 6), (mid_x, y + grid_h - 6)], fill=(36, 44, 58, 255), width=1)
+                draw.rectangle((rail_w, y, width, y + grid_h), fill=(9, 11, 16, 255))
 
                 for idx, pl in enumerate(vis_online):
                     row_i, col_i, cx0, cx_limit, cell_x0, cell_x1, ry = _compute_2col_cell_geometry(
@@ -1948,9 +1989,6 @@ def _draw_category_block(
                         row_h=online_row_h,
                         top_pad=4,
                     )
-
-                    if col_i == 0 and row_i > 0:
-                        draw.line([(20, ry), (width - 18, ry)], fill=(29, 35, 46, 255), width=1)
 
                     tier = resolve_prominence_tier(
                         pl,
@@ -1970,8 +2008,8 @@ def _draw_category_block(
                     is_mon_inactive = bool(is_monitorados and pl.get("coh3_inactive_warning"))
 
                     if is_high:
-                        draw.rectangle((cell_x0, ry + 2, cell_x1, ry + online_row_h - 2), fill=(24, 33, 45, 255))
-                        draw.rectangle((cell_x0, ry + 3, cell_x0 + 3, ry + online_row_h - 3), fill=(250, 204, 21, 235))
+                        card_bg = (22, 29, 44, 255)
+                        card_border = (234, 179, 8, 120)
                         if has_other:
                             ring_c = (217, 170, 56, 225)
                         elif is_busy:
@@ -1981,6 +2019,8 @@ def _draw_category_block(
                         else:
                             ring_c = (250, 204, 21, 255)
                     else:
+                        card_bg = (17, 22, 34, 255)
+                        card_border = (31, 40, 58, 255)
                         if has_other:
                             ring_c = (148, 163, 184, 235)
                         elif is_busy:
@@ -1993,6 +2033,20 @@ def _draw_category_block(
                             ring_c = (245, 158, 11, 220)
                         else:
                             ring_c = (56, 189, 248, 245)
+
+                    draw.rounded_rectangle(
+                        (cell_x0, ry + 3, cell_x1, ry + online_row_h - 3),
+                        radius=9,
+                        fill=card_bg,
+                        outline=card_border,
+                        width=1,
+                    )
+                    if is_high:
+                        draw.rounded_rectangle(
+                            (cell_x0 + 1, ry + 8, cell_x0 + 4, ry + online_row_h - 8),
+                            radius=2,
+                            fill=(250, 204, 21, 235),
+                        )
 
                     av_im = avatar_provider.get_circular_avatar(
                         size=40,
@@ -2098,10 +2152,10 @@ def _draw_category_block(
                         sub_col = FOREIGN_VPN_WARNING_COLOR
                     elif has_other:
                         if inact_short_txt:
-                            sub_st = f"Outro jogo: {pl['other_game']} • {inact_short_txt}"
+                            sub_st = f"{pl['other_game']} • {inact_short_txt}"
                             sub_col = (217, 175, 110, 240)
                         else:
-                            sub_st = f"Em outro jogo: {pl['other_game']}"
+                            sub_st = f"{pl['other_game']}"
                             sub_col = (148, 163, 184, 255)
                     elif is_busy:
                         extra_tag = inact_txt or rec_tag
@@ -2109,7 +2163,7 @@ def _draw_category_block(
                         sub_col = (252, 165, 165, 255)
                     elif is_away:
                         extra_tag = inact_txt or rec_tag
-                        sub_st = f"Ausente (zZz) • {extra_tag}" if extra_tag else "Ausente na Steam (zZz)"
+                        sub_st = f"Ausente (zZz) • {extra_tag}" if extra_tag else "Ausente (zZz)"
                         sub_col = (217, 175, 110, 235) if inact_txt else (125, 175, 224, 255)
                     elif pl.get("last_age_min") is not None and int(pl["last_age_min"]) <= 35:
                         sub_st = f"Livre • jogou CoH3 há {max(1, int(pl['last_age_min']))} min"
@@ -2121,10 +2175,11 @@ def _draw_category_block(
                         sub_st = f"Livre na Steam • {rec_tag}"
                         sub_col = (134, 239, 172, 255) if is_high else (125, 211, 252, 255)
                     else:
-                        sub_st = "Livre na Steam para chamar"
+                        sub_st = "Livre na Steam"
                         sub_col = (125, 211, 252, 255)
 
                     sub_x = cx0 + 48
+                    other_logo = None
                     if has_other and str(pl.get("other_game_id") or "").strip():
                         other_logo = get_steam_game_logo(
                             str(pl.get("other_game_id") or ""),
@@ -2133,11 +2188,13 @@ def _draw_category_block(
                             highlight_coh3=False,
                             allow_network=getattr(avatar_provider, "allow_network", True),
                         )
-                        if other_logo is not None:
-                            img.paste(other_logo, (sub_x, ry + 31), other_logo)
-                            sub_x += other_logo.width + 6
+                    if other_logo is not None:
+                        img.paste(other_logo, (sub_x, ry + 32), other_logo)
+                        sub_x += other_logo.width + 6
+                    elif has_other and not is_foreign_row:
+                        sub_st = f"Jogando: {sub_st}"
                     st_disp, st_fnt = truncate_to_px(draw, sub_st, max_px=max(80, cx_limit - sub_x), size=sub_2col_size, bold=False)
-                    draw_text_safe(draw, (sub_x, ry + 32), st_disp, font=st_fnt, fill=sub_col, bold=False)
+                    draw_text_safe(draw, (sub_x, ry + 33), st_disp, font=st_fnt, fill=sub_col, bold=False)
 
                 y += grid_h
 
@@ -2169,16 +2226,15 @@ def _draw_category_block(
                     font_size=low_font_size,
                 )
 
-    # SUBSEÇÃO C (OPCIONAL): INVISÍVEIS / STEAM PRIVADA (ATIVOS HÁ POUCO NA RELIC)
+    # SUBSEÇÃO C (OPCIONAL): ATIVOS NA RELIC • INVISÍVEIS
     if recent:
-        draw.rectangle((rail_w, y, width, y + sec_hdr_h), fill=(36, 28, 16, 255))
-        draw.line([(rail_w, y), (width, y)], fill=(72, 58, 28, 255), width=1)
-        draw.line([(rail_w, y + sec_hdr_h - 1), (width, y + sec_hdr_h - 1)], fill=(245, 184, 46, 170), width=1)
-        dot_y = y + (sec_hdr_h - 14) // 2
-        draw.ellipse((28, dot_y, 42, dot_y + 14), fill=(245, 184, 46, 255))
-        s3_txt = f"INVISÍVEIS / STEAM PRIVADA  •  ATIVOS HÁ POUCO NA RELIC ({len(recent)})"
-        s3_fnt = pick_font(s3_txt, size=19, bold=True, condensed=True)
-        draw.text((52, y + 8), s3_txt, font=s3_fnt, fill=(253, 224, 71, 255))
+        draw.rectangle((rail_w, y, width, y + sec_hdr_h), fill=(11, 16, 23, 255))
+        draw.line([(rail_w + 10, y + sec_hdr_h - 1), (width - 12, y + sec_hdr_h - 1)], fill=(245, 184, 46, 135), width=1)
+        dot_y = y + (sec_hdr_h - 12) // 2
+        draw.ellipse((24, dot_y, 36, dot_y + 12), fill=(245, 184, 46, 255))
+        s3_txt = f"ATIVOS NA RELIC  •  INVISÍVEIS ({len(recent)})"
+        s3_fnt = pick_font(s3_txt, size=18, bold=True, condensed=True)
+        draw.text((46, y + 9), s3_txt, font=s3_fnt, fill=(253, 224, 71, 255))
         y += sec_hdr_h
 
         prom_recent, low_recent = _split_prominent_and_low(
@@ -2193,8 +2249,7 @@ def _draw_category_block(
                 grid_rows = (len(vis_recent) + 1) // 2
                 mid_x = rail_w + (width - rail_w) // 2
                 grid_h = grid_rows * recent_row_h + 8
-                draw.rectangle((rail_w, y, width, y + grid_h), fill=(24, 21, 16, 255))
-                draw.line([(mid_x, y + 4), (mid_x, y + grid_h - 4)], fill=(54, 45, 28, 255), width=1)
+                draw.rectangle((rail_w, y, width, y + grid_h), fill=(9, 11, 16, 255))
                 for idx, pl in enumerate(vis_recent):
                     row_i, col_i, cx0, cx_limit, cell_x0, cell_x1, ry = _compute_2col_cell_geometry(
                         idx,
@@ -2205,9 +2260,6 @@ def _draw_category_block(
                         row_h=recent_row_h,
                         top_pad=4,
                     )
-                    if col_i == 0 and row_i > 0:
-                        draw.line([(20, ry), (width - 18, ry)], fill=(45, 38, 25, 255), width=1)
-
                     tier = resolve_prominence_tier(
                         pl,
                         is_veteranos=is_veteranos,
@@ -2220,9 +2272,19 @@ def _draw_category_block(
                         is_monitorados=is_monitorados,
                         tier=tier,
                     )
+                    draw.rounded_rectangle(
+                        (cell_x0, ry + 3, cell_x1, ry + recent_row_h - 3),
+                        radius=9,
+                        fill=(24, 22, 18, 255) if is_high else (19, 21, 30, 255),
+                        outline=(245, 184, 46, 125) if is_high else (58, 52, 36, 255),
+                        width=1,
+                    )
                     if is_high:
-                        draw.rectangle((cell_x0, ry + 2, cell_x1, ry + recent_row_h - 2), fill=(31, 27, 19, 255))
-                        draw.rectangle((cell_x0, ry + 3, cell_x0 + 3, ry + recent_row_h - 3), fill=(250, 204, 21, 240))
+                        draw.rounded_rectangle(
+                            (cell_x0 + 1, ry + 8, cell_x0 + 4, ry + recent_row_h - 8),
+                            radius=2,
+                            fill=(250, 204, 21, 240),
+                        )
 
                     av_im = avatar_provider.get_circular_avatar(
                         size=38,
@@ -2310,10 +2372,19 @@ def _draw_category_block(
                         is_monitorados=is_monitorados,
                         tier=tier,
                     )
-                    r_bg = (30, 26, 19, 255) if is_high else ((26, 23, 18, 255) if idx % 2 == 0 else (22, 20, 16, 255))
-                    draw.rectangle((rail_w, y, width, y + recent_row_h), fill=r_bg)
-                    if is_high:
-                        draw.rectangle((rail_w, y + 2, rail_w + 4, y + recent_row_h - 2), fill=(250, 204, 21, 240))
+                    draw.rectangle((rail_w, y, width, y + recent_row_h), fill=(9, 11, 16, 255))
+                    draw.rounded_rectangle(
+                        (rail_w + 10, y + 3, width - 12, y + recent_row_h - 3),
+                        radius=9,
+                        fill=(24, 22, 18, 255) if is_high else (19, 21, 30, 255),
+                        outline=(245, 184, 46, 125) if is_high else (58, 52, 36, 255),
+                        width=1,
+                    )
+                    draw.rounded_rectangle(
+                        (rail_w + 11, y + 8, rail_w + 14, y + recent_row_h - 8),
+                        radius=2,
+                        fill=(250, 204, 21, 240) if is_high else (245, 184, 46, 195),
+                    )
                     av_im = avatar_provider.get_circular_avatar(
                         size=38,
                         alias=str(pl.get("alias") or "BR"),
@@ -2321,13 +2392,13 @@ def _draw_category_block(
                         ring_color=(250, 204, 21, 255) if is_high else (245, 184, 46, 235),
                         steam_id=str(pl.get("steam_id") or ""),
                     )
-                    img.paste(av_im, (28, y + 8), av_im)
+                    img.paste(av_im, (30, y + 9), av_im)
                     alias_x = _draw_flag_with_expat_badge(
                         img,
                         draw,
                         pl,
-                        x=76,
-                        flag_y=y + 18,
+                        x=78,
+                        flag_y=y + 19,
                         flag_w=26,
                         flag_h=18,
                         gap_after=10,
@@ -2459,16 +2530,18 @@ def _render_single_category_card_png(
 
     header_h = 80
     sec_hdr_h = 36
-    coh3_row_h = 58
+    coh3_row_h = 62
     empty_row_h = 46
-    online_row_h = 56
-    recent_row_h = 54
+    online_row_h = 60
+    recent_row_h = 56
     overflow_h = 26
     footer_h = 34
     rail_w = 10
     low_line_h = 20
     low_pad_y = 6
     low_font_size = 14
+    coh3_2col_threshold = 9 if is_veteranos else 2
+    recent_2col_threshold = 5 if is_veteranos else 2
 
     if is_veteranos:
         # Veteranos SEMPRE exibidos integralmente, independente de ELO ou atividade!
@@ -2506,8 +2579,8 @@ def _render_single_category_card_png(
             overflow_h=overflow_h,
             low_line_h=low_line_h,
             low_pad_y=low_pad_y,
-            coh3_2col_min=2,
-            recent_2col_min=2,
+            coh3_2col_min=coh3_2col_threshold,
+            recent_2col_min=recent_2col_threshold,
             online_low_max_lines=o_low_lines,
             low_font_size=low_font_size,
         )
@@ -2573,13 +2646,13 @@ def _render_single_category_card_png(
         rail_col = (245, 184, 46, 255)
 
     if is_veteranos:
-        hdr_bg = (22, 20, 15, 255)
+        hdr_bg = (15, 19, 28, 255)
         hdr_border = (234, 179, 8, 225)
     elif is_monitorados:
         hdr_bg = (15, 22, 38, 255)
         hdr_border = (59, 130, 246, 215)
     else:
-        hdr_bg = (13, 25, 29, 255)
+        hdr_bg = (13, 21, 28, 255)
         hdr_border = (45, 212, 191, 200)
     draw.rectangle((0, 0, width, header_h), fill=hdr_bg)
     draw.line([(0, header_h - 1), (width, header_h - 1)], fill=hdr_border, width=2)
@@ -2656,15 +2729,21 @@ def _render_single_category_card_png(
 
     body_start_y = header_h
     if quorum_h > 0:
-        draw.rectangle((rail_w, body_start_y, width, body_start_y + quorum_h), fill=(18, 34, 24, 255))
-        draw.line([(rail_w, body_start_y + quorum_h - 1), (width, body_start_y + quorum_h - 1)], fill=(34, 197, 94, 140), width=1)
+        draw.rectangle((rail_w, body_start_y, width, body_start_y + quorum_h), fill=(9, 11, 16, 255))
+        draw.rounded_rectangle(
+            (rail_w + 10, body_start_y + 4, width - 12, body_start_y + quorum_h - 2),
+            radius=8,
+            fill=(16, 36, 27, 255),
+            outline=(34, 197, 94, 135),
+            width=1,
+        )
         q_pill = "ESQUADRÃO"
         q_pfnt = pick_font(q_pill, size=12, bold=True, condensed=True)
         q_pw = int(text_width(draw, q_pill, q_pfnt)) + 16
-        draw.rounded_rectangle((24, body_start_y + 6, 24 + q_pw, body_start_y + 28), radius=5, fill=(22, 163, 74, 255))
-        draw.text((32, body_start_y + 9), q_pill, font=q_pfnt, fill=(255, 255, 255, 255))
+        draw.rounded_rectangle((28, body_start_y + 7, 28 + q_pw, body_start_y + 27), radius=5, fill=(22, 163, 74, 255))
+        draw.text((36, body_start_y + 9), q_pill, font=q_pfnt, fill=(255, 255, 255, 255))
         q_fnt = pick_font(quorum_txt, size=15, bold=True)
-        draw.text((24 + q_pw + 12, body_start_y + 8), quorum_txt, font=q_fnt, fill=(187, 247, 208, 255))
+        draw.text((28 + q_pw + 12, body_start_y + 9), quorum_txt, font=q_fnt, fill=(187, 247, 208, 255))
         body_start_y += quorum_h
 
     y = _draw_category_block(
@@ -2688,8 +2767,8 @@ def _render_single_category_card_png(
         overflow_h=overflow_h,
         low_line_h=low_line_h,
         low_pad_y=low_pad_y,
-        coh3_2col_min=2,
-        recent_2col_min=2,
+        coh3_2col_min=coh3_2col_threshold,
+        recent_2col_min=recent_2col_threshold,
         online_low_max_lines=online_low_max_lines,
         low_font_size=low_font_size,
         name_2col_size=20,
@@ -2697,8 +2776,8 @@ def _render_single_category_card_png(
         sub_2col_size=16,
     )
 
-    draw.rectangle((rail_w, y, width, total_h), fill=(15, 18, 24, 255))
-    draw.line([(rail_w, y), (width, y)], fill=(42, 48, 60, 255), width=1)
+    draw.rectangle((rail_w, y, width, total_h), fill=(11, 14, 21, 255))
+    draw.line([(rail_w, y), (width, y)], fill=(31, 40, 58, 255), width=1)
     all_cat_players = bucket["in_coh3"] + bucket["online_steam"] + bucket["recent_relic"]
     has_any_expat = any(bool(_resolve_expat_flag_code(p)) for p in all_cat_players)
     expat_leg = "  •  BR EXT = brasileiro no exterior" if has_any_expat else ""
