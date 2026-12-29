@@ -1,9 +1,9 @@
 {
-  "last_checked_ts": 1798532779,
-  "last_dispatch_ts": 1798532779,
-  "last_full_stat_audit_ts": 1798532779,
+  "last_checked_ts": 1798543854,
+  "last_dispatch_ts": 1798543854,
+  "last_full_stat_audit_ts": 1798543854,
   "last_ranking_bg_slot": "2026-W52",
-  "last_ranking_daily_date": "2026-12-28",
+  "last_ranking_daily_date": "2026-12-29",
   "last_ranking_slot": "2026-12-29-00",
   "last_weekly_summary_iso_week": "2026-W53",
   "pending_bg_followup_due_ts": 0,
@@ -242,6 +242,6 @@
     }
   },
   "radar_coh3_pids": [],
-  "radar_last_sync_ts": 1798532753,
+  "radar_last_sync_ts": 1798543795,
   "schema_version": 2
 }
