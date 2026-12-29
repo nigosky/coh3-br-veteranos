@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798542414,
+  "updated_at": 1798559149,
   "source": "coh3stats_open_data_matches",
   "mode": "2v2",
   "methodology": "full_history_elo_avg_axis_allies_both_br_min10_total_games_active_only_top32",
@@ -418,7 +418,7 @@
           "profile_id": 1005730,
           "steam_id": "76561199791811246",
           "alias": "arc",
-          "current_alias": "FUI BINHADO",
+          "current_alias": "TIRADOR DE VERMELHINHAS",
           "country": "br",
           "is_expat": false,
           "is_veterano": true,
@@ -461,7 +461,7 @@
           "profile_id": 1005730,
           "steam_id": "76561199791811246",
           "alias": "arc",
-          "current_alias": "FUI BINHADO",
+          "current_alias": "TIRADOR DE VERMELHINHAS",
           "country": "br",
           "is_expat": false,
           "is_veterano": true,
@@ -1336,7 +1336,7 @@
           "profile_id": 1005730,
           "steam_id": "76561199791811246",
           "alias": "arc",
-          "current_alias": "FUI BINHADO",
+          "current_alias": "TIRADOR DE VERMELHINHAS",
           "country": "br",
           "is_expat": false,
           "is_veterano": true,
@@ -1500,7 +1500,7 @@
           "profile_id": 1005730,
           "steam_id": "76561199791811246",
           "alias": "arc",
-          "current_alias": "FUI BINHADO",
+          "current_alias": "TIRADOR DE VERMELHINHAS",
           "country": "br",
           "is_expat": false,
           "is_veterano": true,
@@ -2147,61 +2147,6 @@
       "rank_delta": 0
     },
     {
-      "pair_key": "153485_716376",
-      "team_ids": {
-        "axis": "axis_153485_716376",
-        "allies": "allies_153485_716376"
-      },
-      "players": [
-        {
-          "profile_id": 153485,
-          "steam_id": "76561198060873557",
-          "alias": "Juninho",
-          "current_alias": "Juninho",
-          "country": "br",
-          "is_expat": false,
-          "is_veterano": false,
-          "smurf_of": "",
-          "is_smurf": false
-        },
-        {
-          "profile_id": 716376,
-          "steam_id": "76561198099054871",
-          "alias": "TrueLothar",
-          "current_alias": "TrueLothar",
-          "country": "br",
-          "is_expat": false,
-          "is_veterano": false,
-          "smurf_of": "",
-          "is_smurf": false
-        }
-      ],
-      "sides": [
-        "axis",
-        "allies"
-      ],
-      "avg_elo": 1143.0,
-      "axis_elo": 1127,
-      "allies_elo": 1159,
-      "wins": 4,
-      "losses": 11,
-      "total": 15,
-      "ratio": 27,
-      "streak": -3,
-      "last_match_date": 1798403758,
-      "veteranos_count": 0,
-      "has_veterano": false,
-      "all_veteranos": false,
-      "has_smurf": false,
-      "inactive_fallback": false,
-      "coh3stats_url": "https://coh3stats.com/players/153485",
-      "br_rank": 40,
-      "prev_avg_elo": 1143.0,
-      "elo_delta": 0.0,
-      "prev_br_rank": 40,
-      "rank_delta": 0
-    },
-    {
       "pair_key": "767932_768410",
       "team_ids": {
         "axis": "axis_767932_768410",
@@ -2250,11 +2195,11 @@
       "has_smurf": false,
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/767932",
-      "br_rank": 41,
+      "br_rank": 40,
       "prev_avg_elo": 1137.1,
       "elo_delta": 0.0,
       "prev_br_rank": 41,
-      "rank_delta": 0
+      "rank_delta": 1
     },
     {
       "pair_key": "81751_869772",
@@ -2305,11 +2250,11 @@
       "has_smurf": false,
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/81751",
-      "br_rank": 42,
+      "br_rank": 41,
       "prev_avg_elo": 1136.2,
       "elo_delta": 0.0,
       "prev_br_rank": 42,
-      "rank_delta": 0
+      "rank_delta": 1
     },
     {
       "pair_key": "898722_966123",
@@ -2360,11 +2305,66 @@
       "has_smurf": false,
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/898722",
-      "br_rank": 43,
+      "br_rank": 42,
       "prev_avg_elo": 1130.8,
       "elo_delta": 3.1,
       "prev_br_rank": 43,
-      "rank_delta": 0
+      "rank_delta": 1
+    },
+    {
+      "pair_key": "153485_716376",
+      "team_ids": {
+        "axis": "axis_153485_716376",
+        "allies": "allies_153485_716376"
+      },
+      "players": [
+        {
+          "profile_id": 153485,
+          "steam_id": "76561198060873557",
+          "alias": "Juninho",
+          "current_alias": "Juninho",
+          "country": "br",
+          "is_expat": false,
+          "is_veterano": false,
+          "smurf_of": "",
+          "is_smurf": false
+        },
+        {
+          "profile_id": 716376,
+          "steam_id": "76561198099054871",
+          "alias": "TrueLothar",
+          "current_alias": "TrueLothar",
+          "country": "br",
+          "is_expat": false,
+          "is_veterano": false,
+          "smurf_of": "",
+          "is_smurf": false
+        }
+      ],
+      "sides": [
+        "axis",
+        "allies"
+      ],
+      "avg_elo": 1129.7,
+      "axis_elo": 1119,
+      "allies_elo": 1141,
+      "wins": 4,
+      "losses": 13,
+      "total": 17,
+      "ratio": 24,
+      "streak": -4,
+      "last_match_date": 1798548007,
+      "veteranos_count": 0,
+      "has_veterano": false,
+      "all_veteranos": false,
+      "has_smurf": false,
+      "inactive_fallback": false,
+      "coh3stats_url": "https://coh3stats.com/players/153485",
+      "br_rank": 43,
+      "prev_avg_elo": 1143.0,
+      "elo_delta": -13.3,
+      "prev_br_rank": 40,
+      "rank_delta": -3
     },
     {
       "pair_key": "28937_81751",
