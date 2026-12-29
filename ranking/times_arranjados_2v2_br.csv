@@ -5,10 +5,10 @@ br_rank,status,has_veterano,veteranos_count,sides,avg_elo,axis_elo,allies_elo,pl
 4,ativo,sim,2,axis+allies,1390.2,1456,1324,55693,Alface aka BinhoBiceps,br,sim,79327,Chacineiro,br,sim,111,101,212,52,2,1798495099,https://coh3stats.com/players/55693
 5,ativo,sim,1,axis+allies,1387.6,1330,1445,1333418,Charles Bronson (Smurf: Chacineiro),br,sim,16867,Golden Cobra,br,nao,35,13,48,73,-3,1796838948,https://coh3stats.com/players/1333418
 6,ativo,sim,2,axis+allies,1362.2,1314,1410,366826,Lem22,us,sim,31145,vonMises,br,sim,110,102,212,52,1,1797986008,https://coh3stats.com/players/366826
-7,ativo,sim,2,axis+allies,1351.0,1312,1390,55693,Alface aka BinhoBiceps,br,sim,1005730,arc,br,sim,54,45,99,55,2,1798513328,https://coh3stats.com/players/55693
-8,ativo,nao,0,allies,1348.3,,1348,462597,General Winter,br,nao,845669,PH0BB05,br,nao,16,7,23,70,-2,1797630679,https://coh3stats.com/players/462597
-9,ativo,sim,2,axis+allies,1342.6,1404,1281,6557,Dragoness,br,sim,900358,Margheriti,br,sim,238,181,419,57,-1,1798512562,https://coh3stats.com/players/6557
-10,ativo,sim,2,allies,1342.1,,1342,1005730,arc,br,sim,1088455,luiz_fmh,br,sim,8,2,10,80,-1,1798333119,https://coh3stats.com/players/1005730
+7,ativo,nao,0,allies,1348.3,,1348,462597,General Winter,br,nao,845669,PH0BB05,br,nao,16,7,23,70,-2,1797630679,https://coh3stats.com/players/462597
+8,ativo,sim,2,axis+allies,1344.6,1312,1377,55693,Alface aka BinhoBiceps,br,sim,1005730,arc,br,sim,54,46,100,54,-1,1798518343,https://coh3stats.com/players/55693
+9,ativo,sim,2,allies,1342.1,,1342,1005730,arc,br,sim,1088455,luiz_fmh,br,sim,8,2,10,80,-1,1798333119,https://coh3stats.com/players/1005730
+10,ativo,sim,2,axis+allies,1332.6,1384,1281,6557,Dragoness,br,sim,900358,Margheriti,br,sim,238,182,420,57,-2,1798514993,https://coh3stats.com/players/6557
 11,ativo,nao,0,axis+allies,1292.7,1303,1282,624624,Filho Brasil (Coronel Jesuino),br,nao,16507,Honest Copper Dealer (Honesto Vendedor D,br,nao,84,75,159,53,1,1798156290,https://coh3stats.com/players/624624
 12,ativo,sim,2,axis+allies,1292.0,1294,1290,55693,Alface aka BinhoBiceps,br,sim,366826,Lem22,us,sim,17,14,31,55,1,1798490850,https://coh3stats.com/players/55693
 13,ativo,sim,1,axis+allies,1286.7,1226,1347,16867,Golden Cobra,br,nao,1088455,luiz_fmh,br,sim,18,12,30,60,-1,1798126822,https://coh3stats.com/players/16867
@@ -31,9 +31,9 @@ br_rank,status,has_veterano,veteranos_count,sides,avg_elo,axis_elo,allies_elo,pl
 30,ativo,nao,0,axis+allies,1193.2,1253,1134,1162890,Fauzix,br,nao,1330031,Thinkker,br,nao,40,19,59,68,5,1796523796,https://coh3stats.com/players/1162890
 31,ativo,nao,0,axis+allies,1189.4,1177,1202,1156831,DAk120,br,nao,946322,phconzatti,br,nao,57,44,101,56,1,1798496916,https://coh3stats.com/players/1156831
 32,ativo,sim,1,axis+allies,1184.8,1214,1155,16867,Golden Cobra,br,nao,735940,Jimmy Duelista,br,sim,24,13,37,65,-1,1796504352,https://coh3stats.com/players/16867
-33,ativo,sim,1,axis+allies,1180.0,1202,1158,366826,Lem22,us,sim,703146,viperking,br,nao,12,13,25,48,-2,1797267047,https://coh3stats.com/players/366826
-34,ativo,sim,2,axis+allies,1176.4,1243,1110,735940,Jimmy Duelista,br,sim,900358,Margheriti,br,sim,36,25,61,59,-2,1798148198,https://coh3stats.com/players/735940
-35,ativo,sim,2,axis+allies,1169.6,1201,1138,55693,Alface aka BinhoBiceps,br,sim,26910,nigo,br,sim,65,81,146,45,-1,1798487436,https://coh3stats.com/players/55693
+33,ativo,sim,2,axis+allies,1180.8,1224,1138,55693,Alface aka BinhoBiceps,br,sim,26910,nigo,br,sim,66,81,147,45,1,1798514459,https://coh3stats.com/players/55693
+34,ativo,sim,1,axis+allies,1180.0,1202,1158,366826,Lem22,us,sim,703146,viperking,br,nao,12,13,25,48,-2,1797267047,https://coh3stats.com/players/366826
+35,ativo,sim,2,axis+allies,1176.4,1243,1110,735940,Jimmy Duelista,br,sim,900358,Margheriti,br,sim,36,25,61,59,-2,1798148198,https://coh3stats.com/players/735940
 36,ativo,sim,1,allies,1163.6,,1164,1088455,luiz_fmh,br,sim,5768,The Dog,br,nao,9,5,14,64,-2,1796677997,https://coh3stats.com/players/1088455
 37,ativo,nao,0,axis+allies,1154.1,1180,1128,624624,Filho Brasil (Coronel Jesuino),br,nao,4517,The Collector (Catador de papelão e lati,br,nao,953,911,1864,51,-1,1798424183,https://coh3stats.com/players/624624
 38,ativo,nao,0,axis+allies,1150.3,1103,1198,28937,Mjr Bruno,br,nao,869772,Tazi,br,nao,25,12,37,68,1,1798399425,https://coh3stats.com/players/28937
@@ -41,7 +41,7 @@ br_rank,status,has_veterano,veteranos_count,sides,avg_elo,axis_elo,allies_elo,pl
 40,ativo,nao,0,axis+allies,1143.0,1127,1159,153485,Juninho,br,nao,716376,TrueLothar,br,nao,4,11,15,27,-3,1798403758,https://coh3stats.com/players/153485
 41,ativo,nao,0,axis+allies,1137.1,1109,1165,767932,Ritalino,br,nao,768410,ᵛᵘˡᵍᵒ Nunes,br,nao,9,7,16,56,1,1797214651,https://coh3stats.com/players/767932
 42,ativo,nao,0,axis+allies,1136.2,1133,1140,81751,Razi,br,nao,869772,Tazi,br,nao,157,141,298,53,-1,1798309688,https://coh3stats.com/players/81751
-43,ativo,nao,0,axis+allies,1130.8,1139,1122,898722,Carijo Pagao.* (Faz o L.),br,nao,966123,TexugoBelga* (SuperTexugo),br,nao,4,7,11,36,1,1798335996,https://coh3stats.com/players/898722
+43,ativo,nao,0,axis+allies,1133.9,1139,1129,898722,Carijo Pagao.* (Faz o L.),br,nao,966123,TexugoBelga* (SuperTexugo),br,nao,5,7,12,42,2,1798521600,https://coh3stats.com/players/898722
 44,ativo,nao,0,axis+allies,1125.2,1075,1176,28937,Mjr Bruno,br,nao,81751,Razi,br,nao,44,48,92,48,2,1796441017,https://coh3stats.com/players/28937
 45,ativo,nao,0,axis+allies,1110.3,1156,1065,122829,Guardiola de Peruca,br,nao,716376,TrueLothar,br,nao,228,215,443,51,2,1798369426,https://coh3stats.com/players/122829
 46,ativo,sim,1,axis+allies,1105.1,1093,1117,648514,Halokoo,br,sim,5768,The Dog,br,nao,33,26,59,56,-3,1797049015,https://coh3stats.com/players/648514
