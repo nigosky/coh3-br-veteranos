@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798547452,
+  "updated_at": 1798631485,
   "source": "coh3stats_open_data_full_history",
   "mode": "3v3",
   "methodology": "full_history_open_data_br_or_minority_foreign_gt10_no_smurfs_active_30d",
@@ -493,8 +493,8 @@
       "br_rank": 7,
       "prev_avg_elo": 1122.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 8,
-      "rank_delta": 1
+      "prev_br_rank": 7,
+      "rank_delta": 0
     },
     {
       "pair_key": "2821_4005_5128",
@@ -561,8 +561,8 @@
       "br_rank": 8,
       "prev_avg_elo": 1111.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 9,
-      "rank_delta": 1
+      "prev_br_rank": 8,
+      "rank_delta": 0
     },
     {
       "pair_key": "3895_6557_19747",
@@ -629,8 +629,8 @@
       "br_rank": 9,
       "prev_avg_elo": 1107.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 10,
-      "rank_delta": 1
+      "prev_br_rank": 9,
+      "rank_delta": 0
     },
     {
       "pair_key": "5768_648514_1088455",
@@ -698,8 +698,8 @@
       "br_rank": 10,
       "prev_avg_elo": 1083.5,
       "elo_delta": 0.0,
-      "prev_br_rank": 11,
-      "rank_delta": 1
+      "prev_br_rank": 10,
+      "rank_delta": 0
     },
     {
       "pair_key": "122829_153485_716376",
@@ -767,8 +767,8 @@
       "br_rank": 11,
       "prev_avg_elo": 1072.5,
       "elo_delta": 0.0,
-      "prev_br_rank": 12,
-      "rank_delta": 1
+      "prev_br_rank": 11,
+      "rank_delta": 0
     },
     {
       "pair_key": "2821_5128_83244",
@@ -835,8 +835,8 @@
       "br_rank": 12,
       "prev_avg_elo": 1058.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 13,
-      "rank_delta": 1
+      "prev_br_rank": 12,
+      "rank_delta": 0
     },
     {
       "pair_key": "28937_81751_869772",
@@ -904,8 +904,8 @@
       "br_rank": 13,
       "prev_avg_elo": 1056.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 14,
-      "rank_delta": 1
+      "prev_br_rank": 13,
+      "rank_delta": 0
     },
     {
       "pair_key": "4138_5768_648514",
@@ -973,8 +973,8 @@
       "br_rank": 14,
       "prev_avg_elo": 1047.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 15,
-      "rank_delta": 1
+      "prev_br_rank": 14,
+      "rank_delta": 0
     },
     {
       "pair_key": "5768_648514_961602",
@@ -1042,8 +1042,8 @@
       "br_rank": 15,
       "prev_avg_elo": 1045.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 16,
-      "rank_delta": 1
+      "prev_br_rank": 15,
+      "rank_delta": 0
     },
     {
       "pair_key": "24999_26373_739693",
@@ -1111,8 +1111,8 @@
       "br_rank": 16,
       "prev_avg_elo": 1008.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 17,
-      "rank_delta": 1
+      "prev_br_rank": 16,
+      "rank_delta": 0
     },
     {
       "pair_key": "2821_4005_83244",
@@ -1180,8 +1180,8 @@
       "br_rank": 17,
       "prev_avg_elo": 994.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 18,
-      "rank_delta": 1
+      "prev_br_rank": 17,
+      "rank_delta": 0
     },
     {
       "pair_key": "4005_5128_83244",
@@ -1231,12 +1231,12 @@
       "avg_elo": 975.0,
       "axis_elo": null,
       "allies_elo": 975,
-      "wins": 26,
-      "losses": 24,
-      "total": 50,
-      "ratio": 52.0,
-      "streak": -2,
-      "last_match_date": 1798402940,
+      "wins": 28,
+      "losses": 26,
+      "total": 54,
+      "ratio": 51.9,
+      "streak": -1,
+      "last_match_date": 1798574253,
       "veteranos_count": 0,
       "has_veterano": false,
       "all_veteranos": false,
@@ -1248,8 +1248,8 @@
       "br_rank": 18,
       "prev_avg_elo": 975.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 19,
-      "rank_delta": 1
+      "prev_br_rank": 18,
+      "rank_delta": 0
     },
     {
       "pair_key": "740888_740891_783315",
@@ -1317,8 +1317,8 @@
       "br_rank": 19,
       "prev_avg_elo": 957.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 20,
-      "rank_delta": 1
+      "prev_br_rank": 19,
+      "rank_delta": 0
     },
     {
       "pair_key": "761678_763806_1017708",
@@ -1385,8 +1385,8 @@
       "br_rank": 20,
       "prev_avg_elo": 953.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 21,
-      "rank_delta": 1
+      "prev_br_rank": 20,
+      "rank_delta": 0
     },
     {
       "pair_key": "15129_110317_1305454",
@@ -1454,8 +1454,8 @@
       "br_rank": 21,
       "prev_avg_elo": 940.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 22,
-      "rank_delta": 1
+      "prev_br_rank": 21,
+      "rank_delta": 0
     },
     {
       "pair_key": "30154_64100_1295461",
@@ -1522,8 +1522,8 @@
       "br_rank": 22,
       "prev_avg_elo": 926.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 23,
-      "rank_delta": 1
+      "prev_br_rank": 22,
+      "rank_delta": 0
     },
     {
       "pair_key": "5128_31992_83244",
@@ -1591,8 +1591,8 @@
       "br_rank": 23,
       "prev_avg_elo": 907.5,
       "elo_delta": 0.0,
-      "prev_br_rank": 24,
-      "rank_delta": 1
+      "prev_br_rank": 23,
+      "rank_delta": 0
     },
     {
       "pair_key": "898722_966123_1228682",
@@ -1660,8 +1660,8 @@
       "br_rank": 24,
       "prev_avg_elo": 891.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 25,
-      "rank_delta": 1
+      "prev_br_rank": 24,
+      "rank_delta": 0
     },
     {
       "pair_key": "13450_27052_677441",
@@ -1729,8 +1729,8 @@
       "br_rank": 25,
       "prev_avg_elo": 872.5,
       "elo_delta": 0.0,
-      "prev_br_rank": 26,
-      "rank_delta": 1
+      "prev_br_rank": 25,
+      "rank_delta": 0
     },
     {
       "pair_key": "309253_976559_1096289",
@@ -1797,8 +1797,8 @@
       "br_rank": 26,
       "prev_avg_elo": 864.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 27,
-      "rank_delta": 1
+      "prev_br_rank": 26,
+      "rank_delta": 0
     },
     {
       "pair_key": "2834_83351_942083",
@@ -1865,10 +1865,10 @@
       "br_rank": 27,
       "prev_avg_elo": 790.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 28,
-      "rank_delta": 1
+      "prev_br_rank": 27,
+      "rank_delta": 0
     }
   ],
-  "delta_baseline_updated_at": 1798463112,
-  "delta_baseline_date_brt": "2026-12-28"
+  "delta_baseline_updated_at": 1798547452,
+  "delta_baseline_date_brt": "2026-12-29"
 }
