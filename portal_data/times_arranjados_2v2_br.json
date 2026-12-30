@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798599834,
+  "updated_at": 1798625607,
   "source": "coh3stats_open_data_matches",
   "mode": "2v2",
   "methodology": "full_history_elo_avg_axis_allies_both_br_min10_total_games_active_only_top32",
@@ -1599,6 +1599,61 @@
       "rank_delta": 0
     },
     {
+      "pair_key": "946322_1156831",
+      "team_ids": {
+        "axis": "axis_946322_1156831",
+        "allies": "allies_946322_1156831"
+      },
+      "players": [
+        {
+          "profile_id": 1156831,
+          "steam_id": "76561198135522044",
+          "alias": "DAk120",
+          "current_alias": "DAk120",
+          "country": "br",
+          "is_expat": false,
+          "is_veterano": false,
+          "smurf_of": "",
+          "is_smurf": false
+        },
+        {
+          "profile_id": 946322,
+          "steam_id": "76561198135260753",
+          "alias": "phconzatti",
+          "current_alias": "phconzatti",
+          "country": "br",
+          "is_expat": false,
+          "is_veterano": false,
+          "smurf_of": "",
+          "is_smurf": false
+        }
+      ],
+      "sides": [
+        "axis",
+        "allies"
+      ],
+      "avg_elo": 1195.6,
+      "axis_elo": 1190,
+      "allies_elo": 1202,
+      "wins": 60,
+      "losses": 47,
+      "total": 107,
+      "ratio": 56,
+      "streak": 2,
+      "last_match_date": 1798600628,
+      "veteranos_count": 0,
+      "has_veterano": false,
+      "all_veteranos": false,
+      "has_smurf": false,
+      "inactive_fallback": false,
+      "coh3stats_url": "https://coh3stats.com/players/1156831",
+      "br_rank": 30,
+      "prev_avg_elo": 1189.4,
+      "elo_delta": 6.2,
+      "prev_br_rank": 31,
+      "rank_delta": 1
+    },
+    {
       "pair_key": "1162890_1330031",
       "team_ids": {
         "axis": "axis_1162890_1330031",
@@ -1647,66 +1702,11 @@
       "has_smurf": false,
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/1162890",
-      "br_rank": 30,
+      "br_rank": 31,
       "prev_avg_elo": 1193.2,
       "elo_delta": 0.0,
       "prev_br_rank": 30,
-      "rank_delta": 0
-    },
-    {
-      "pair_key": "946322_1156831",
-      "team_ids": {
-        "axis": "axis_946322_1156831",
-        "allies": "allies_946322_1156831"
-      },
-      "players": [
-        {
-          "profile_id": 1156831,
-          "steam_id": "76561198135522044",
-          "alias": "DAk120",
-          "current_alias": "DAk120",
-          "country": "br",
-          "is_expat": false,
-          "is_veterano": false,
-          "smurf_of": "",
-          "is_smurf": false
-        },
-        {
-          "profile_id": 946322,
-          "steam_id": "76561198135260753",
-          "alias": "phconzatti",
-          "current_alias": "phconzatti",
-          "country": "br",
-          "is_expat": false,
-          "is_veterano": false,
-          "smurf_of": "",
-          "is_smurf": false
-        }
-      ],
-      "sides": [
-        "axis",
-        "allies"
-      ],
-      "avg_elo": 1188.3,
-      "axis_elo": 1175,
-      "allies_elo": 1202,
-      "wins": 59,
-      "losses": 47,
-      "total": 106,
-      "ratio": 56,
-      "streak": 1,
-      "last_match_date": 1798598875,
-      "veteranos_count": 0,
-      "has_veterano": false,
-      "all_veteranos": false,
-      "has_smurf": false,
-      "inactive_fallback": false,
-      "coh3stats_url": "https://coh3stats.com/players/1156831",
-      "br_rank": 31,
-      "prev_avg_elo": 1189.4,
-      "elo_delta": -1.1,
-      "prev_br_rank": 31,
-      "rank_delta": 0
+      "rank_delta": -1
     },
     {
       "pair_key": "16867_735940",
@@ -2357,61 +2357,6 @@
       "rank_delta": -2
     },
     {
-      "pair_key": "898722_966123",
-      "team_ids": {
-        "axis": "axis_898722_966123",
-        "allies": "allies_898722_966123"
-      },
-      "players": [
-        {
-          "profile_id": 898722,
-          "steam_id": "76561198194913474",
-          "alias": "Carijo Pagao.* (Faz o L.)",
-          "current_alias": "Faz o L.",
-          "country": "br",
-          "is_expat": false,
-          "is_veterano": false,
-          "smurf_of": "",
-          "is_smurf": false
-        },
-        {
-          "profile_id": 966123,
-          "steam_id": "76561198093711916",
-          "alias": "TexugoBelga* (SuperTexugo)",
-          "current_alias": "SuperTexugo",
-          "country": "br",
-          "is_expat": false,
-          "is_veterano": false,
-          "smurf_of": "",
-          "is_smurf": false
-        }
-      ],
-      "sides": [
-        "axis",
-        "allies"
-      ],
-      "avg_elo": 1133.9,
-      "axis_elo": 1139,
-      "allies_elo": 1129,
-      "wins": 5,
-      "losses": 7,
-      "total": 12,
-      "ratio": 42,
-      "streak": 2,
-      "last_match_date": 1798521600,
-      "veteranos_count": 0,
-      "has_veterano": false,
-      "all_veteranos": false,
-      "has_smurf": false,
-      "inactive_fallback": false,
-      "coh3stats_url": "https://coh3stats.com/players/898722",
-      "br_rank": 44,
-      "prev_avg_elo": 1133.9,
-      "elo_delta": 0.0,
-      "prev_br_rank": 42,
-      "rank_delta": -2
-    },
-    {
       "pair_key": "28937_81751",
       "team_ids": {
         "axis": "axis_28937_81751",
@@ -2460,11 +2405,11 @@
       "has_smurf": false,
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/28937",
-      "br_rank": 45,
+      "br_rank": 44,
       "prev_avg_elo": 1125.2,
       "elo_delta": 0.0,
       "prev_br_rank": 44,
-      "rank_delta": -1
+      "rank_delta": 0
     },
     {
       "pair_key": "153485_716376",
@@ -2515,11 +2460,66 @@
       "has_smurf": false,
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/153485",
-      "br_rank": 46,
+      "br_rank": 45,
       "prev_avg_elo": 1129.7,
       "elo_delta": -7.4,
       "prev_br_rank": 43,
-      "rank_delta": -3
+      "rank_delta": -2
+    },
+    {
+      "pair_key": "898722_966123",
+      "team_ids": {
+        "axis": "axis_898722_966123",
+        "allies": "allies_898722_966123"
+      },
+      "players": [
+        {
+          "profile_id": 898722,
+          "steam_id": "76561198194913474",
+          "alias": "Carijo Pagao.* (Faz o L.)",
+          "current_alias": "Faz o L.",
+          "country": "br",
+          "is_expat": false,
+          "is_veterano": false,
+          "smurf_of": "",
+          "is_smurf": false
+        },
+        {
+          "profile_id": 966123,
+          "steam_id": "76561198093711916",
+          "alias": "TexugoBelga* (SuperTexugo)",
+          "current_alias": "SuperTexugo",
+          "country": "br",
+          "is_expat": false,
+          "is_veterano": false,
+          "smurf_of": "",
+          "is_smurf": false
+        }
+      ],
+      "sides": [
+        "axis",
+        "allies"
+      ],
+      "avg_elo": 1110.4,
+      "axis_elo": 1139,
+      "allies_elo": 1082,
+      "wins": 5,
+      "losses": 9,
+      "total": 14,
+      "ratio": 36,
+      "streak": -2,
+      "last_match_date": 1798607462,
+      "veteranos_count": 0,
+      "has_veterano": false,
+      "all_veteranos": false,
+      "has_smurf": false,
+      "inactive_fallback": false,
+      "coh3stats_url": "https://coh3stats.com/players/898722",
+      "br_rank": 46,
+      "prev_avg_elo": 1133.9,
+      "elo_delta": -23.5,
+      "prev_br_rank": 42,
+      "rank_delta": -4
     },
     {
       "pair_key": "5768_648514",
