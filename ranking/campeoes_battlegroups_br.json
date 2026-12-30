@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T15:46:02.307328+00:00",
-  "candidates_evaluated": 104,
+  "generated_at": "2026-12-30T03:04:19.610580+00:00",
+  "candidates_evaluated": 105,
   "total_battlegroups": 28,
   "title_tally": [
     {
@@ -80,14 +80,14 @@
       "short_name": "Air and Sea",
       "new_champion": "Armaddin",
       "prev_champion": "General Winter",
-      "score": 586.1
+      "score": 595.8
     },
     {
       "faction_short": "UKF",
       "short_name": "Indian Artillery",
       "new_champion": "arc",
       "prev_champion": "Itaperuna",
-      "score": 606.0
+      "score": 602.0
     },
     {
       "faction_short": "WER",
@@ -455,8 +455,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 635.9,
-        "score_delta": -1.4
+        "prev_score": 634.5,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 40833,
@@ -561,8 +561,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 635.9,
-          "score_delta": -1.4
+          "prev_score": 634.5,
+          "score_delta": 0.0
         },
         {
           "profile_id": 40833,
@@ -663,8 +663,8 @@
           "bayes_upset_wr": 29.1,
           "upset_avg_gap": 70.1,
           "stomp_win_rate": 21.6,
-          "prev_score": 485.9,
-          "score_delta": -1.0
+          "prev_score": 484.9,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -731,8 +731,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 713.9,
-        "score_delta": -1.4
+        "prev_score": 712.5,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 21206,
@@ -837,8 +837,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 713.9,
-          "score_delta": -1.4
+          "prev_score": 712.5,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -939,8 +939,8 @@
           "bayes_upset_wr": 29.1,
           "upset_avg_gap": 70.1,
           "stomp_win_rate": 21.6,
-          "prev_score": 542.8,
-          "score_delta": -1.0
+          "prev_score": 541.8,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -1007,8 +1007,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 714.8,
-        "score_delta": -1.4
+        "prev_score": 713.4,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 40833,
@@ -1113,8 +1113,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 714.8,
-          "score_delta": -1.4
+          "prev_score": 713.4,
+          "score_delta": 0.0
         },
         {
           "profile_id": 40833,
@@ -1283,59 +1283,59 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 574.7,
-        "score_delta": -1.3
+        "prev_score": 573.4,
+        "score_delta": 0.0
       },
       "runner_up": {
-        "profile_id": 890394,
-        "steam_id": "76561198049023794",
-        "alias": "TheKat",
-        "live_alias": "TheKat",
+        "profile_id": 991764,
+        "steam_id": "76561198115923932",
+        "alias": "SaNgar [BR]",
+        "live_alias": "SaNgar [BR]",
         "country": "br",
-        "category": "Manual BR",
-        "is_veterano": false,
-        "score": 527.4,
-        "eff_elo": 1425.0,
-        "fac_raw_elo": 1425,
-        "fac_mode": "1v1",
-        "best_12_elo": 1425,
-        "best_12_mode": "1v1",
-        "cohdb_rating": 1280,
-        "avg_enemy_adj_elo": 1221.2,
-        "days_inactive_fac": 7,
+        "category": "Veterano",
+        "is_veterano": true,
+        "score": 527.8,
+        "eff_elo": 1495.0,
+        "fac_raw_elo": 1515,
+        "fac_mode": "2v2",
+        "best_12_elo": 1515,
+        "best_12_mode": "2v2",
+        "cohdb_rating": 0,
+        "avg_enemy_adj_elo": 1369.7,
+        "days_inactive_fac": 0,
         "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
-        "carry_2v2_share": 0.4,
-        "avg_ally_elo_gap": -25.5,
-        "dmg_vs_ally": 1.16,
-        "wins": 65,
-        "losses": 33,
-        "selections": 98,
-        "win_rate": 66.3,
-        "bayes_win_rate": 66.2,
-        "l30_wins": 22,
-        "l30_losses": 8,
-        "l30_win_rate": 73.3,
-        "apm": 62.4,
-        "dmg_pm": 332.0,
-        "dmg_ratio": 1.14,
-        "kd": 1.23,
-        "net_wipes": 3.3,
-        "veh_kd": 1.67,
-        "combat_score": 58.6,
-        "pcap_ratio": 1.5,
+        "carry_2v2_share": 0.0,
+        "avg_ally_elo_gap": -62.8,
+        "dmg_vs_ally": 1.18,
+        "wins": 35,
+        "losses": 20,
+        "selections": 55,
+        "win_rate": 63.6,
+        "bayes_win_rate": 62.2,
+        "l30_wins": 20,
+        "l30_losses": 10,
+        "l30_win_rate": 66.7,
+        "apm": 70.1,
+        "dmg_pm": 343.8,
+        "dmg_ratio": 1.08,
+        "kd": 0.96,
+        "net_wipes": -0.8,
+        "veh_kd": 1.34,
+        "combat_score": 32.9,
+        "pcap_ratio": 1.41,
         "pcap_vs_enemy": 1.06,
-        "precap_pm": 0.66,
+        "precap_pm": 0.78,
         "net_cap_pm": 0.34,
-        "upset_wins": 5,
-        "upset_opps": 21,
-        "upset_win_rate": 23.8,
-        "bayes_upset_wr": 28.2,
-        "upset_avg_gap": 124.2,
-        "stomp_win_rate": 26.0,
-        "prev_score": 527.4,
-        "score_delta": 0.0
+        "upset_wins": 6,
+        "upset_opps": 11,
+        "upset_win_rate": 54.5,
+        "bayes_upset_wr": 47.6,
+        "upset_avg_gap": 76.8,
+        "stomp_win_rate": 20.2,
+        "prev_score": 523.9,
+        "score_delta": 3.9
       },
       "top3": [
         {
@@ -1389,8 +1389,59 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 574.7,
-          "score_delta": -1.3
+          "prev_score": 573.4,
+          "score_delta": 0.0
+        },
+        {
+          "profile_id": 991764,
+          "steam_id": "76561198115923932",
+          "alias": "SaNgar [BR]",
+          "live_alias": "SaNgar [BR]",
+          "country": "br",
+          "category": "Veterano",
+          "is_veterano": true,
+          "score": 527.8,
+          "eff_elo": 1495.0,
+          "fac_raw_elo": 1515,
+          "fac_mode": "2v2",
+          "best_12_elo": 1515,
+          "best_12_mode": "2v2",
+          "cohdb_rating": 0,
+          "avg_enemy_adj_elo": 1369.7,
+          "days_inactive_fac": 0,
+          "activity_mult": 1.0,
+          "carry_mult": 1.0,
+          "carry_risk": 0.0,
+          "carry_2v2_share": 0.0,
+          "avg_ally_elo_gap": -62.8,
+          "dmg_vs_ally": 1.18,
+          "wins": 35,
+          "losses": 20,
+          "selections": 55,
+          "win_rate": 63.6,
+          "bayes_win_rate": 62.2,
+          "l30_wins": 20,
+          "l30_losses": 10,
+          "l30_win_rate": 66.7,
+          "apm": 70.1,
+          "dmg_pm": 343.8,
+          "dmg_ratio": 1.08,
+          "kd": 0.96,
+          "net_wipes": -0.8,
+          "veh_kd": 1.34,
+          "combat_score": 32.9,
+          "pcap_ratio": 1.41,
+          "pcap_vs_enemy": 1.06,
+          "precap_pm": 0.78,
+          "net_cap_pm": 0.34,
+          "upset_wins": 6,
+          "upset_opps": 11,
+          "upset_win_rate": 54.5,
+          "bayes_upset_wr": 47.6,
+          "upset_avg_gap": 76.8,
+          "stomp_win_rate": 20.2,
+          "prev_score": 523.9,
+          "score_delta": 3.9
         },
         {
           "profile_id": 890394,
@@ -1442,57 +1493,6 @@
           "stomp_win_rate": 26.0,
           "prev_score": 527.4,
           "score_delta": 0.0
-        },
-        {
-          "profile_id": 991764,
-          "steam_id": "76561198115923932",
-          "alias": "SaNgar [BR]",
-          "live_alias": "SaNgar [BR]",
-          "country": "br",
-          "category": "Veterano",
-          "is_veterano": true,
-          "score": 523.9,
-          "eff_elo": 1484.0,
-          "fac_raw_elo": 1504,
-          "fac_mode": "2v2",
-          "best_12_elo": 1504,
-          "best_12_mode": "2v2",
-          "cohdb_rating": 0,
-          "avg_enemy_adj_elo": 1369.7,
-          "days_inactive_fac": 1,
-          "activity_mult": 1.0,
-          "carry_mult": 1.0,
-          "carry_risk": 0.0,
-          "carry_2v2_share": 0.0,
-          "avg_ally_elo_gap": -62.8,
-          "dmg_vs_ally": 1.18,
-          "wins": 35,
-          "losses": 20,
-          "selections": 55,
-          "win_rate": 63.6,
-          "bayes_win_rate": 62.2,
-          "l30_wins": 20,
-          "l30_losses": 10,
-          "l30_win_rate": 66.7,
-          "apm": 70.1,
-          "dmg_pm": 343.8,
-          "dmg_ratio": 1.08,
-          "kd": 0.96,
-          "net_wipes": -0.8,
-          "veh_kd": 1.34,
-          "combat_score": 32.9,
-          "pcap_ratio": 1.41,
-          "pcap_vs_enemy": 1.06,
-          "precap_pm": 0.78,
-          "net_cap_pm": 0.34,
-          "upset_wins": 6,
-          "upset_opps": 11,
-          "upset_win_rate": 54.5,
-          "bayes_upset_wr": 47.6,
-          "upset_avg_gap": 76.8,
-          "stomp_win_rate": 20.2,
-          "prev_score": 512.1,
-          "score_delta": 11.8
         }
       ],
       "belt_status": "defended",
@@ -1570,15 +1570,15 @@
         "country": "br",
         "category": "Manual BR",
         "is_veterano": false,
-        "score": 406.8,
-        "eff_elo": 1357.1,
-        "fac_raw_elo": 1347,
+        "score": 410.1,
+        "eff_elo": 1368.8,
+        "fac_raw_elo": 1362,
         "fac_mode": "2v2",
-        "best_12_elo": 1347,
+        "best_12_elo": 1362,
         "best_12_mode": "2v2",
         "cohdb_rating": 1351,
         "avg_enemy_adj_elo": 1202.1,
-        "days_inactive_fac": 1,
+        "days_inactive_fac": 0,
         "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
@@ -1610,8 +1610,8 @@
         "bayes_upset_wr": 43.3,
         "upset_avg_gap": 52.8,
         "stomp_win_rate": 10.6,
-        "prev_score": 407.1,
-        "score_delta": -0.3
+        "prev_score": 406.8,
+        "score_delta": 3.3
       },
       "top3": [
         {
@@ -1676,15 +1676,15 @@
           "country": "br",
           "category": "Manual BR",
           "is_veterano": false,
-          "score": 406.8,
-          "eff_elo": 1357.1,
-          "fac_raw_elo": 1347,
+          "score": 410.1,
+          "eff_elo": 1368.8,
+          "fac_raw_elo": 1362,
           "fac_mode": "2v2",
-          "best_12_elo": 1347,
+          "best_12_elo": 1362,
           "best_12_mode": "2v2",
           "cohdb_rating": 1351,
           "avg_enemy_adj_elo": 1202.1,
-          "days_inactive_fac": 1,
+          "days_inactive_fac": 0,
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
@@ -1716,8 +1716,8 @@
           "bayes_upset_wr": 43.3,
           "upset_avg_gap": 52.8,
           "stomp_win_rate": 10.6,
-          "prev_score": 407.1,
-          "score_delta": -0.3
+          "prev_score": 406.8,
+          "score_delta": 3.3
         },
         {
           "profile_id": 357310,
@@ -1766,7 +1766,9 @@
           "upset_win_rate": 30.0,
           "bayes_upset_wr": 36.0,
           "upset_avg_gap": 65.8,
-          "stomp_win_rate": 9.3
+          "stomp_win_rate": 9.3,
+          "prev_score": 367.3,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -1884,8 +1886,8 @@
         "bayes_upset_wr": 31.3,
         "upset_avg_gap": 67.0,
         "stomp_win_rate": 41.6,
-        "prev_score": 639.3,
-        "score_delta": -1.3
+        "prev_score": 638.0,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -1990,8 +1992,8 @@
           "bayes_upset_wr": 31.3,
           "upset_avg_gap": 67.0,
           "stomp_win_rate": 41.6,
-          "prev_score": 639.3,
-          "score_delta": -1.3
+          "prev_score": 638.0,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -2066,21 +2068,21 @@
         "country": "br",
         "category": "Manual BR",
         "is_veterano": false,
-        "score": 586.1,
+        "score": 595.8,
         "eff_elo": 1385.0,
         "fac_raw_elo": 1405,
         "fac_mode": "2v2",
         "best_12_elo": 1405,
         "best_12_mode": "2v2",
         "cohdb_rating": 1299,
-        "avg_enemy_adj_elo": 1196.4,
-        "days_inactive_fac": 101,
-        "activity_mult": 0.9069,
+        "avg_enemy_adj_elo": 1193.0,
+        "days_inactive_fac": 0,
+        "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
         "carry_2v2_share": 22.0,
-        "avg_ally_elo_gap": -72.5,
-        "dmg_vs_ally": 1.19,
+        "avg_ally_elo_gap": -66.9,
+        "dmg_vs_ally": 1.18,
         "wins": 53,
         "losses": 25,
         "selections": 78,
@@ -2089,15 +2091,15 @@
         "l30_wins": 25,
         "l30_losses": 5,
         "l30_win_rate": 83.3,
-        "apm": 73.8,
-        "dmg_pm": 319.2,
-        "dmg_ratio": 1.14,
-        "kd": 1.6,
-        "net_wipes": 1.93,
+        "apm": 73.4,
+        "dmg_pm": 319.1,
+        "dmg_ratio": 1.13,
+        "kd": 1.58,
+        "net_wipes": 1.79,
         "veh_kd": 1.24,
-        "combat_score": 57.9,
+        "combat_score": 56.8,
         "pcap_ratio": 1.64,
-        "pcap_vs_enemy": 1.09,
+        "pcap_vs_enemy": 1.1,
         "precap_pm": 0.65,
         "net_cap_pm": 0.42,
         "upset_wins": 1,
@@ -2105,12 +2107,12 @@
         "upset_win_rate": 50.0,
         "bayes_upset_wr": 43.5,
         "upset_avg_gap": 293.0,
-        "stomp_win_rate": 38.9,
+        "stomp_win_rate": 38.1,
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "General Winter",
-        "prev_score": 586.3,
-        "score_delta": -0.2
+        "prev_score": 586.1,
+        "score_delta": 9.7
       },
       "runner_up": {
         "profile_id": 79327,
@@ -2128,7 +2130,7 @@
         "best_12_mode": "2v2",
         "cohdb_rating": 1573,
         "avg_enemy_adj_elo": 1402.8,
-        "days_inactive_fac": 1,
+        "days_inactive_fac": 2,
         "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
@@ -2160,8 +2162,8 @@
         "bayes_upset_wr": 29.5,
         "upset_avg_gap": 67.0,
         "stomp_win_rate": 22.2,
-        "prev_score": 581.5,
-        "score_delta": -1.2
+        "prev_score": 580.3,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -2172,21 +2174,21 @@
           "country": "br",
           "category": "Manual BR",
           "is_veterano": false,
-          "score": 586.1,
+          "score": 595.8,
           "eff_elo": 1385.0,
           "fac_raw_elo": 1405,
           "fac_mode": "2v2",
           "best_12_elo": 1405,
           "best_12_mode": "2v2",
           "cohdb_rating": 1299,
-          "avg_enemy_adj_elo": 1196.4,
-          "days_inactive_fac": 101,
-          "activity_mult": 0.9069,
+          "avg_enemy_adj_elo": 1193.0,
+          "days_inactive_fac": 0,
+          "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
           "carry_2v2_share": 22.0,
-          "avg_ally_elo_gap": -72.5,
-          "dmg_vs_ally": 1.19,
+          "avg_ally_elo_gap": -66.9,
+          "dmg_vs_ally": 1.18,
           "wins": 53,
           "losses": 25,
           "selections": 78,
@@ -2195,15 +2197,15 @@
           "l30_wins": 25,
           "l30_losses": 5,
           "l30_win_rate": 83.3,
-          "apm": 73.8,
-          "dmg_pm": 319.2,
-          "dmg_ratio": 1.14,
-          "kd": 1.6,
-          "net_wipes": 1.93,
+          "apm": 73.4,
+          "dmg_pm": 319.1,
+          "dmg_ratio": 1.13,
+          "kd": 1.58,
+          "net_wipes": 1.79,
           "veh_kd": 1.24,
-          "combat_score": 57.9,
+          "combat_score": 56.8,
           "pcap_ratio": 1.64,
-          "pcap_vs_enemy": 1.09,
+          "pcap_vs_enemy": 1.1,
           "precap_pm": 0.65,
           "net_cap_pm": 0.42,
           "upset_wins": 1,
@@ -2211,12 +2213,12 @@
           "upset_win_rate": 50.0,
           "bayes_upset_wr": 43.5,
           "upset_avg_gap": 293.0,
-          "stomp_win_rate": 38.9,
+          "stomp_win_rate": 38.1,
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "General Winter",
-          "prev_score": 586.3,
-          "score_delta": -0.2
+          "prev_score": 586.1,
+          "score_delta": 9.7
         },
         {
           "profile_id": 79327,
@@ -2234,7 +2236,7 @@
           "best_12_mode": "2v2",
           "cohdb_rating": 1573,
           "avg_enemy_adj_elo": 1402.8,
-          "days_inactive_fac": 1,
+          "days_inactive_fac": 2,
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
@@ -2266,8 +2268,8 @@
           "bayes_upset_wr": 29.5,
           "upset_avg_gap": 67.0,
           "stomp_win_rate": 22.2,
-          "prev_score": 581.5,
-          "score_delta": -1.2
+          "prev_score": 580.3,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -2350,7 +2352,7 @@
         "best_12_mode": "2v2",
         "cohdb_rating": 1573,
         "avg_enemy_adj_elo": 1402.8,
-        "days_inactive_fac": 1,
+        "days_inactive_fac": 2,
         "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
@@ -2385,8 +2387,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 608.0,
-        "score_delta": -1.2
+        "prev_score": 606.8,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 462597,
@@ -2456,7 +2458,7 @@
           "best_12_mode": "2v2",
           "cohdb_rating": 1573,
           "avg_enemy_adj_elo": 1402.8,
-          "days_inactive_fac": 1,
+          "days_inactive_fac": 2,
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
@@ -2491,8 +2493,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 608.0,
-          "score_delta": -1.2
+          "prev_score": 606.8,
+          "score_delta": 0.0
         },
         {
           "profile_id": 462597,
@@ -2546,53 +2548,53 @@
           "score_delta": 0.0
         },
         {
-          "profile_id": 991764,
-          "steam_id": "76561198115923932",
-          "alias": "SaNgar [BR]",
-          "live_alias": "SaNgar [BR]",
+          "profile_id": 197937,
+          "steam_id": "76561198066944603",
+          "alias": "Armaddin",
+          "live_alias": "Armaddin",
           "country": "br",
-          "category": "Veterano",
-          "is_veterano": true,
-          "score": 517.1,
-          "eff_elo": 1456.7,
-          "fac_raw_elo": 1449,
-          "fac_mode": "1v1",
-          "best_12_elo": 1456,
+          "category": "Manual BR",
+          "is_veterano": false,
+          "score": 518.3,
+          "eff_elo": 1385.0,
+          "fac_raw_elo": 1405,
+          "fac_mode": "2v2",
+          "best_12_elo": 1405,
           "best_12_mode": "2v2",
-          "cohdb_rating": 0,
-          "avg_enemy_adj_elo": 1284.0,
-          "days_inactive_fac": 1,
+          "cohdb_rating": 1299,
+          "avg_enemy_adj_elo": 1193.0,
+          "days_inactive_fac": 0,
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
-          "carry_2v2_share": 0.0,
-          "avg_ally_elo_gap": -62.8,
+          "carry_2v2_share": 22.0,
+          "avg_ally_elo_gap": -66.9,
           "dmg_vs_ally": 1.18,
-          "wins": 24,
-          "losses": 15,
-          "selections": 39,
-          "win_rate": 61.5,
-          "bayes_win_rate": 58.7,
+          "wins": 18,
+          "losses": 9,
+          "selections": 27,
+          "win_rate": 66.7,
+          "bayes_win_rate": 62.4,
           "l30_wins": 18,
-          "l30_losses": 12,
-          "l30_win_rate": 60.0,
-          "apm": 62.5,
-          "dmg_pm": 329.4,
-          "dmg_ratio": 1.17,
-          "kd": 1.28,
-          "net_wipes": 1.09,
-          "veh_kd": 1.79,
-          "combat_score": 56.2,
-          "pcap_ratio": 1.56,
-          "pcap_vs_enemy": 1.12,
-          "precap_pm": 0.64,
-          "net_cap_pm": 0.37,
-          "upset_wins": 6,
-          "upset_opps": 11,
-          "upset_win_rate": 54.5,
-          "bayes_upset_wr": 51.4,
-          "upset_avg_gap": 76.8,
-          "stomp_win_rate": 20.7
+          "l30_losses": 9,
+          "l30_win_rate": 66.7,
+          "apm": 73.4,
+          "dmg_pm": 319.1,
+          "dmg_ratio": 1.13,
+          "kd": 1.58,
+          "net_wipes": 1.79,
+          "veh_kd": 1.24,
+          "combat_score": 56.8,
+          "pcap_ratio": 1.64,
+          "pcap_vs_enemy": 1.1,
+          "precap_pm": 0.65,
+          "net_cap_pm": 0.42,
+          "upset_wins": 1,
+          "upset_opps": 2,
+          "upset_win_rate": 50.0,
+          "bayes_upset_wr": 43.5,
+          "upset_avg_gap": 293.0,
+          "stomp_win_rate": 38.1
         }
       ],
       "belt_status": "defended",
@@ -2612,15 +2614,15 @@
         "profile_id": 1005730,
         "steam_id": "76561199791811246",
         "alias": "arc",
-        "live_alias": "TIRADOR DE VERMELHINHAS",
+        "live_alias": "PRODUTOR DE VERMELHINHAS",
         "country": "br",
         "category": "Veterano",
         "is_veterano": true,
-        "score": 606.0,
-        "eff_elo": 1544.0,
-        "fac_raw_elo": 1564,
+        "score": 602.0,
+        "eff_elo": 1530.0,
+        "fac_raw_elo": 1550,
         "fac_mode": "2v2",
-        "best_12_elo": 1564,
+        "best_12_elo": 1550,
         "best_12_mode": "2v2",
         "cohdb_rating": 1692,
         "avg_enemy_adj_elo": 1205.0,
@@ -2628,7 +2630,7 @@
         "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
-        "carry_2v2_share": 8.2,
+        "carry_2v2_share": 9.4,
         "avg_ally_elo_gap": -147.4,
         "dmg_vs_ally": 1.18,
         "wins": 58,
@@ -2659,8 +2661,8 @@
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "Itaperuna",
-        "prev_score": 608.4,
-        "score_delta": -2.4
+        "prev_score": 606.0,
+        "score_delta": -4.0
       },
       "runner_up": {
         "profile_id": 639157,
@@ -2710,23 +2712,23 @@
         "bayes_upset_wr": 29.0,
         "upset_avg_gap": 70.1,
         "stomp_win_rate": 16.9,
-        "prev_score": 556.0,
-        "score_delta": -1.0
+        "prev_score": 555.0,
+        "score_delta": 0.0
       },
       "top3": [
         {
           "profile_id": 1005730,
           "steam_id": "76561199791811246",
           "alias": "arc",
-          "live_alias": "TIRADOR DE VERMELHINHAS",
+          "live_alias": "PRODUTOR DE VERMELHINHAS",
           "country": "br",
           "category": "Veterano",
           "is_veterano": true,
-          "score": 606.0,
-          "eff_elo": 1544.0,
-          "fac_raw_elo": 1564,
+          "score": 602.0,
+          "eff_elo": 1530.0,
+          "fac_raw_elo": 1550,
           "fac_mode": "2v2",
-          "best_12_elo": 1564,
+          "best_12_elo": 1550,
           "best_12_mode": "2v2",
           "cohdb_rating": 1692,
           "avg_enemy_adj_elo": 1205.0,
@@ -2734,7 +2736,7 @@
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
-          "carry_2v2_share": 8.2,
+          "carry_2v2_share": 9.4,
           "avg_ally_elo_gap": -147.4,
           "dmg_vs_ally": 1.18,
           "wins": 58,
@@ -2765,8 +2767,8 @@
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "Itaperuna",
-          "prev_score": 608.4,
-          "score_delta": -2.4
+          "prev_score": 606.0,
+          "score_delta": -4.0
         },
         {
           "profile_id": 639157,
@@ -2816,8 +2818,8 @@
           "bayes_upset_wr": 29.0,
           "upset_avg_gap": 70.1,
           "stomp_win_rate": 16.9,
-          "prev_score": 556.0,
-          "score_delta": -1.0
+          "prev_score": 555.0,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -2900,7 +2902,7 @@
         "best_12_mode": "2v2",
         "cohdb_rating": 1573,
         "avg_enemy_adj_elo": 1402.8,
-        "days_inactive_fac": 1,
+        "days_inactive_fac": 2,
         "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
@@ -2935,8 +2937,8 @@
         "belt_status": "defended",
         "streak_weeks": 4,
         "prev_champion_alias": "Armaddin",
-        "prev_score": 592.5,
-        "score_delta": -1.2
+        "prev_score": 591.3,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 639157,
@@ -2986,8 +2988,8 @@
         "bayes_upset_wr": 29.0,
         "upset_avg_gap": 70.1,
         "stomp_win_rate": 16.9,
-        "prev_score": 574.1,
-        "score_delta": -1.0
+        "prev_score": 573.1,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -3006,7 +3008,7 @@
           "best_12_mode": "2v2",
           "cohdb_rating": 1573,
           "avg_enemy_adj_elo": 1402.8,
-          "days_inactive_fac": 1,
+          "days_inactive_fac": 2,
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
@@ -3041,8 +3043,8 @@
           "belt_status": "defended",
           "streak_weeks": 4,
           "prev_champion_alias": "Armaddin",
-          "prev_score": 592.5,
-          "score_delta": -1.2
+          "prev_score": 591.3,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -3092,8 +3094,8 @@
           "bayes_upset_wr": 29.0,
           "upset_avg_gap": 70.1,
           "stomp_win_rate": 16.9,
-          "prev_score": 574.1,
-          "score_delta": -1.0
+          "prev_score": 573.1,
+          "score_delta": 0.0
         },
         {
           "profile_id": 197937,
@@ -3103,21 +3105,21 @@
           "country": "br",
           "category": "Manual BR",
           "is_veterano": false,
-          "score": 555.7,
+          "score": 565.4,
           "eff_elo": 1385.0,
           "fac_raw_elo": 1405,
           "fac_mode": "2v2",
           "best_12_elo": 1405,
           "best_12_mode": "2v2",
           "cohdb_rating": 1299,
-          "avg_enemy_adj_elo": 1196.4,
-          "days_inactive_fac": 101,
-          "activity_mult": 0.9069,
+          "avg_enemy_adj_elo": 1193.0,
+          "days_inactive_fac": 0,
+          "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
           "carry_2v2_share": 22.0,
-          "avg_ally_elo_gap": -72.5,
-          "dmg_vs_ally": 1.19,
+          "avg_ally_elo_gap": -66.9,
+          "dmg_vs_ally": 1.18,
           "wins": 15,
           "losses": 5,
           "selections": 20,
@@ -3126,15 +3128,15 @@
           "l30_wins": 15,
           "l30_losses": 5,
           "l30_win_rate": 75.0,
-          "apm": 73.8,
-          "dmg_pm": 319.2,
-          "dmg_ratio": 1.14,
-          "kd": 1.6,
-          "net_wipes": 1.93,
+          "apm": 73.4,
+          "dmg_pm": 319.1,
+          "dmg_ratio": 1.13,
+          "kd": 1.58,
+          "net_wipes": 1.79,
           "veh_kd": 1.24,
-          "combat_score": 57.9,
+          "combat_score": 56.8,
           "pcap_ratio": 1.64,
-          "pcap_vs_enemy": 1.09,
+          "pcap_vs_enemy": 1.1,
           "precap_pm": 0.65,
           "net_cap_pm": 0.42,
           "upset_wins": 1,
@@ -3142,9 +3144,9 @@
           "upset_win_rate": 50.0,
           "bayes_upset_wr": 43.5,
           "upset_avg_gap": 293.0,
-          "stomp_win_rate": 38.9,
-          "prev_score": 555.9,
-          "score_delta": -0.2
+          "stomp_win_rate": 38.1,
+          "prev_score": 555.7,
+          "score_delta": 9.7
         }
       ],
       "belt_status": "defended",
@@ -3176,7 +3178,7 @@
         "best_12_mode": "2v2",
         "cohdb_rating": 1573,
         "avg_enemy_adj_elo": 1402.8,
-        "days_inactive_fac": 1,
+        "days_inactive_fac": 2,
         "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
@@ -3211,22 +3213,22 @@
         "belt_status": "defended",
         "streak_weeks": 4,
         "prev_champion_alias": "arc",
-        "prev_score": 557.2,
-        "score_delta": -1.2
+        "prev_score": 556.0,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 1005730,
         "steam_id": "76561199791811246",
         "alias": "arc",
-        "live_alias": "TIRADOR DE VERMELHINHAS",
+        "live_alias": "PRODUTOR DE VERMELHINHAS",
         "country": "br",
         "category": "Veterano",
         "is_veterano": true,
-        "score": 497.9,
-        "eff_elo": 1544.0,
-        "fac_raw_elo": 1564,
+        "score": 493.9,
+        "eff_elo": 1530.0,
+        "fac_raw_elo": 1550,
         "fac_mode": "2v2",
-        "best_12_elo": 1564,
+        "best_12_elo": 1550,
         "best_12_mode": "2v2",
         "cohdb_rating": 1692,
         "avg_enemy_adj_elo": 1205.0,
@@ -3234,7 +3236,7 @@
         "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
-        "carry_2v2_share": 8.2,
+        "carry_2v2_share": 9.4,
         "avg_ally_elo_gap": -147.4,
         "dmg_vs_ally": 1.18,
         "wins": 90,
@@ -3262,8 +3264,8 @@
         "bayes_upset_wr": 32.4,
         "upset_avg_gap": 0.0,
         "stomp_win_rate": 16.3,
-        "prev_score": 500.3,
-        "score_delta": -2.4
+        "prev_score": 497.9,
+        "score_delta": -4.0
       },
       "top3": [
         {
@@ -3282,7 +3284,7 @@
           "best_12_mode": "2v2",
           "cohdb_rating": 1573,
           "avg_enemy_adj_elo": 1402.8,
-          "days_inactive_fac": 1,
+          "days_inactive_fac": 2,
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
@@ -3317,22 +3319,22 @@
           "belt_status": "defended",
           "streak_weeks": 4,
           "prev_champion_alias": "arc",
-          "prev_score": 557.2,
-          "score_delta": -1.2
+          "prev_score": 556.0,
+          "score_delta": 0.0
         },
         {
           "profile_id": 1005730,
           "steam_id": "76561199791811246",
           "alias": "arc",
-          "live_alias": "TIRADOR DE VERMELHINHAS",
+          "live_alias": "PRODUTOR DE VERMELHINHAS",
           "country": "br",
           "category": "Veterano",
           "is_veterano": true,
-          "score": 497.9,
-          "eff_elo": 1544.0,
-          "fac_raw_elo": 1564,
+          "score": 493.9,
+          "eff_elo": 1530.0,
+          "fac_raw_elo": 1550,
           "fac_mode": "2v2",
-          "best_12_elo": 1564,
+          "best_12_elo": 1550,
           "best_12_mode": "2v2",
           "cohdb_rating": 1692,
           "avg_enemy_adj_elo": 1205.0,
@@ -3340,7 +3342,7 @@
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
-          "carry_2v2_share": 8.2,
+          "carry_2v2_share": 9.4,
           "avg_ally_elo_gap": -147.4,
           "dmg_vs_ally": 1.18,
           "wins": 90,
@@ -3368,8 +3370,8 @@
           "bayes_upset_wr": 32.4,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 16.3,
-          "prev_score": 500.3,
-          "score_delta": -2.4
+          "prev_score": 497.9,
+          "score_delta": -4.0
         },
         {
           "profile_id": 639157,
@@ -3419,8 +3421,8 @@
           "bayes_upset_wr": 29.0,
           "upset_avg_gap": 70.1,
           "stomp_win_rate": 16.9,
-          "prev_score": 491.4,
-          "score_delta": -1.0
+          "prev_score": 490.4,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -3498,21 +3500,21 @@
         "country": "br",
         "category": "Manual BR",
         "is_veterano": false,
-        "score": 504.2,
+        "score": 513.9,
         "eff_elo": 1385.0,
         "fac_raw_elo": 1405,
         "fac_mode": "2v2",
         "best_12_elo": 1405,
         "best_12_mode": "2v2",
         "cohdb_rating": 1299,
-        "avg_enemy_adj_elo": 1196.4,
-        "days_inactive_fac": 101,
-        "activity_mult": 0.9069,
+        "avg_enemy_adj_elo": 1193.0,
+        "days_inactive_fac": 0,
+        "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
         "carry_2v2_share": 22.0,
-        "avg_ally_elo_gap": -72.5,
-        "dmg_vs_ally": 1.19,
+        "avg_ally_elo_gap": -66.9,
+        "dmg_vs_ally": 1.18,
         "wins": 33,
         "losses": 19,
         "selections": 52,
@@ -3521,15 +3523,15 @@
         "l30_wins": 20,
         "l30_losses": 10,
         "l30_win_rate": 66.7,
-        "apm": 73.8,
-        "dmg_pm": 319.2,
-        "dmg_ratio": 1.14,
-        "kd": 1.6,
-        "net_wipes": 1.93,
+        "apm": 73.4,
+        "dmg_pm": 319.1,
+        "dmg_ratio": 1.13,
+        "kd": 1.58,
+        "net_wipes": 1.79,
         "veh_kd": 1.24,
-        "combat_score": 57.9,
+        "combat_score": 56.8,
         "pcap_ratio": 1.64,
-        "pcap_vs_enemy": 1.09,
+        "pcap_vs_enemy": 1.1,
         "precap_pm": 0.65,
         "net_cap_pm": 0.42,
         "upset_wins": 1,
@@ -3537,9 +3539,9 @@
         "upset_win_rate": 50.0,
         "bayes_upset_wr": 43.5,
         "upset_avg_gap": 293.0,
-        "stomp_win_rate": 38.9,
-        "prev_score": 504.4,
-        "score_delta": -0.2
+        "stomp_win_rate": 38.1,
+        "prev_score": 504.2,
+        "score_delta": 9.7
       },
       "top3": [
         {
@@ -3604,21 +3606,21 @@
           "country": "br",
           "category": "Manual BR",
           "is_veterano": false,
-          "score": 504.2,
+          "score": 513.9,
           "eff_elo": 1385.0,
           "fac_raw_elo": 1405,
           "fac_mode": "2v2",
           "best_12_elo": 1405,
           "best_12_mode": "2v2",
           "cohdb_rating": 1299,
-          "avg_enemy_adj_elo": 1196.4,
-          "days_inactive_fac": 101,
-          "activity_mult": 0.9069,
+          "avg_enemy_adj_elo": 1193.0,
+          "days_inactive_fac": 0,
+          "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
           "carry_2v2_share": 22.0,
-          "avg_ally_elo_gap": -72.5,
-          "dmg_vs_ally": 1.19,
+          "avg_ally_elo_gap": -66.9,
+          "dmg_vs_ally": 1.18,
           "wins": 33,
           "losses": 19,
           "selections": 52,
@@ -3627,15 +3629,15 @@
           "l30_wins": 20,
           "l30_losses": 10,
           "l30_win_rate": 66.7,
-          "apm": 73.8,
-          "dmg_pm": 319.2,
-          "dmg_ratio": 1.14,
-          "kd": 1.6,
-          "net_wipes": 1.93,
+          "apm": 73.4,
+          "dmg_pm": 319.1,
+          "dmg_ratio": 1.13,
+          "kd": 1.58,
+          "net_wipes": 1.79,
           "veh_kd": 1.24,
-          "combat_score": 57.9,
+          "combat_score": 56.8,
           "pcap_ratio": 1.64,
-          "pcap_vs_enemy": 1.09,
+          "pcap_vs_enemy": 1.1,
           "precap_pm": 0.65,
           "net_cap_pm": 0.42,
           "upset_wins": 1,
@@ -3643,9 +3645,9 @@
           "upset_win_rate": 50.0,
           "bayes_upset_wr": 43.5,
           "upset_avg_gap": 293.0,
-          "stomp_win_rate": 38.9,
-          "prev_score": 504.4,
-          "score_delta": -0.2
+          "stomp_win_rate": 38.1,
+          "prev_score": 504.2,
+          "score_delta": 9.7
         },
         {
           "profile_id": 79327,
@@ -3663,7 +3665,7 @@
           "best_12_mode": "2v2",
           "cohdb_rating": 1573,
           "avg_enemy_adj_elo": 1402.8,
-          "days_inactive_fac": 1,
+          "days_inactive_fac": 2,
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
@@ -3695,8 +3697,8 @@
           "bayes_upset_wr": 29.5,
           "upset_avg_gap": 67.0,
           "stomp_win_rate": 22.2,
-          "prev_score": 498.4,
-          "score_delta": -1.2
+          "prev_score": 497.2,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -3728,7 +3730,7 @@
         "best_12_mode": "2v2",
         "cohdb_rating": 1573,
         "avg_enemy_adj_elo": 1402.8,
-        "days_inactive_fac": 1,
+        "days_inactive_fac": 2,
         "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
@@ -3763,59 +3765,59 @@
         "belt_status": "defended",
         "streak_weeks": 5,
         "prev_champion_alias": "Armaddin",
-        "prev_score": 486.7,
-        "score_delta": -1.2
+        "prev_score": 485.5,
+        "score_delta": 0.0
       },
       "runner_up": {
-        "profile_id": 21206,
-        "steam_id": "76561198061434984",
-        "alias": "hjax",
-        "live_alias": "Hjax",
+        "profile_id": 197937,
+        "steam_id": "76561198066944603",
+        "alias": "Armaddin",
+        "live_alias": "Armaddin",
         "country": "br",
-        "category": "Veterano",
-        "is_veterano": true,
-        "score": 466.8,
-        "eff_elo": 1570.3,
-        "fac_raw_elo": 1560,
-        "fac_mode": "1v1",
-        "best_12_elo": 1565,
+        "category": "Manual BR",
+        "is_veterano": false,
+        "score": 474.9,
+        "eff_elo": 1385.0,
+        "fac_raw_elo": 1405,
+        "fac_mode": "2v2",
+        "best_12_elo": 1405,
         "best_12_mode": "2v2",
-        "cohdb_rating": 1598,
-        "avg_enemy_adj_elo": 1479.4,
-        "days_inactive_fac": 10,
+        "cohdb_rating": 1299,
+        "avg_enemy_adj_elo": 1193.0,
+        "days_inactive_fac": 0,
         "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
-        "carry_2v2_share": 0.0,
-        "avg_ally_elo_gap": -239.9,
-        "dmg_vs_ally": 0.98,
-        "wins": 6,
-        "losses": 4,
-        "selections": 10,
-        "win_rate": 60.0,
-        "bayes_win_rate": 55.1,
-        "l30_wins": 6,
-        "l30_losses": 4,
-        "l30_win_rate": 60.0,
-        "apm": 106.9,
-        "dmg_pm": 292.3,
-        "dmg_ratio": 1.03,
-        "kd": 1.0,
-        "net_wipes": -2.77,
-        "veh_kd": 0.85,
-        "combat_score": 22.3,
-        "pcap_ratio": 1.5,
-        "pcap_vs_enemy": 0.95,
-        "precap_pm": 0.5,
-        "net_cap_pm": 0.27,
-        "upset_wins": 0,
-        "upset_opps": 1,
-        "upset_win_rate": 0.0,
-        "bayes_upset_wr": 36.7,
-        "upset_avg_gap": 0.0,
-        "stomp_win_rate": 21.7,
-        "prev_score": 466.8,
-        "score_delta": 0.0
+        "carry_2v2_share": 22.0,
+        "avg_ally_elo_gap": -66.9,
+        "dmg_vs_ally": 1.18,
+        "wins": 24,
+        "losses": 17,
+        "selections": 41,
+        "win_rate": 58.5,
+        "bayes_win_rate": 58.3,
+        "l30_wins": 19,
+        "l30_losses": 11,
+        "l30_win_rate": 63.3,
+        "apm": 73.4,
+        "dmg_pm": 319.1,
+        "dmg_ratio": 1.13,
+        "kd": 1.58,
+        "net_wipes": 1.79,
+        "veh_kd": 1.24,
+        "combat_score": 56.8,
+        "pcap_ratio": 1.64,
+        "pcap_vs_enemy": 1.1,
+        "precap_pm": 0.65,
+        "net_cap_pm": 0.42,
+        "upset_wins": 1,
+        "upset_opps": 2,
+        "upset_win_rate": 50.0,
+        "bayes_upset_wr": 43.5,
+        "upset_avg_gap": 293.0,
+        "stomp_win_rate": 38.1,
+        "prev_score": 465.2,
+        "score_delta": 9.7
       },
       "top3": [
         {
@@ -3834,7 +3836,7 @@
           "best_12_mode": "2v2",
           "cohdb_rating": 1573,
           "avg_enemy_adj_elo": 1402.8,
-          "days_inactive_fac": 1,
+          "days_inactive_fac": 2,
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
@@ -3869,8 +3871,59 @@
           "belt_status": "defended",
           "streak_weeks": 5,
           "prev_champion_alias": "Armaddin",
-          "prev_score": 486.7,
-          "score_delta": -1.2
+          "prev_score": 485.5,
+          "score_delta": 0.0
+        },
+        {
+          "profile_id": 197937,
+          "steam_id": "76561198066944603",
+          "alias": "Armaddin",
+          "live_alias": "Armaddin",
+          "country": "br",
+          "category": "Manual BR",
+          "is_veterano": false,
+          "score": 474.9,
+          "eff_elo": 1385.0,
+          "fac_raw_elo": 1405,
+          "fac_mode": "2v2",
+          "best_12_elo": 1405,
+          "best_12_mode": "2v2",
+          "cohdb_rating": 1299,
+          "avg_enemy_adj_elo": 1193.0,
+          "days_inactive_fac": 0,
+          "activity_mult": 1.0,
+          "carry_mult": 1.0,
+          "carry_risk": 0.0,
+          "carry_2v2_share": 22.0,
+          "avg_ally_elo_gap": -66.9,
+          "dmg_vs_ally": 1.18,
+          "wins": 24,
+          "losses": 17,
+          "selections": 41,
+          "win_rate": 58.5,
+          "bayes_win_rate": 58.3,
+          "l30_wins": 19,
+          "l30_losses": 11,
+          "l30_win_rate": 63.3,
+          "apm": 73.4,
+          "dmg_pm": 319.1,
+          "dmg_ratio": 1.13,
+          "kd": 1.58,
+          "net_wipes": 1.79,
+          "veh_kd": 1.24,
+          "combat_score": 56.8,
+          "pcap_ratio": 1.64,
+          "pcap_vs_enemy": 1.1,
+          "precap_pm": 0.65,
+          "net_cap_pm": 0.42,
+          "upset_wins": 1,
+          "upset_opps": 2,
+          "upset_win_rate": 50.0,
+          "bayes_upset_wr": 43.5,
+          "upset_avg_gap": 293.0,
+          "stomp_win_rate": 38.1,
+          "prev_score": 465.2,
+          "score_delta": 9.7
         },
         {
           "profile_id": 21206,
@@ -3922,57 +3975,6 @@
           "stomp_win_rate": 21.7,
           "prev_score": 466.8,
           "score_delta": 0.0
-        },
-        {
-          "profile_id": 197937,
-          "steam_id": "76561198066944603",
-          "alias": "Armaddin",
-          "live_alias": "Armaddin",
-          "country": "br",
-          "category": "Manual BR",
-          "is_veterano": false,
-          "score": 465.2,
-          "eff_elo": 1385.0,
-          "fac_raw_elo": 1405,
-          "fac_mode": "2v2",
-          "best_12_elo": 1405,
-          "best_12_mode": "2v2",
-          "cohdb_rating": 1299,
-          "avg_enemy_adj_elo": 1196.4,
-          "days_inactive_fac": 101,
-          "activity_mult": 0.9069,
-          "carry_mult": 1.0,
-          "carry_risk": 0.0,
-          "carry_2v2_share": 22.0,
-          "avg_ally_elo_gap": -72.5,
-          "dmg_vs_ally": 1.19,
-          "wins": 24,
-          "losses": 17,
-          "selections": 41,
-          "win_rate": 58.5,
-          "bayes_win_rate": 58.3,
-          "l30_wins": 19,
-          "l30_losses": 11,
-          "l30_win_rate": 63.3,
-          "apm": 73.8,
-          "dmg_pm": 319.2,
-          "dmg_ratio": 1.14,
-          "kd": 1.6,
-          "net_wipes": 1.93,
-          "veh_kd": 1.24,
-          "combat_score": 57.9,
-          "pcap_ratio": 1.64,
-          "pcap_vs_enemy": 1.09,
-          "precap_pm": 0.65,
-          "net_cap_pm": 0.42,
-          "upset_wins": 1,
-          "upset_opps": 2,
-          "upset_win_rate": 50.0,
-          "bayes_upset_wr": 43.5,
-          "upset_avg_gap": 293.0,
-          "stomp_win_rate": 38.9,
-          "prev_score": 465.4,
-          "score_delta": -0.2
         }
       ],
       "belt_status": "defended",
@@ -3987,7 +3989,7 @@
       "bg_name": "Breakthrough Battlegroup",
       "short_name": "Breakthrough",
       "icon_slug": "german_breakthrough_battlegroup",
-      "candidates_count": 72,
+      "candidates_count": 73,
       "champion": {
         "profile_id": 79327,
         "steam_id": "76561197963172584",
@@ -4039,8 +4041,8 @@
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "General Winter",
-        "prev_score": 505.7,
-        "score_delta": 10.5
+        "prev_score": 516.2,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 462597,
@@ -4145,8 +4147,8 @@
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "General Winter",
-          "prev_score": 505.7,
-          "score_delta": 10.5
+          "prev_score": 516.2,
+          "score_delta": 0.0
         },
         {
           "profile_id": 462597,
@@ -4263,7 +4265,7 @@
       "bg_name": "Luftwaffe Battlegroup",
       "short_name": "Luftwaffe",
       "icon_slug": "german_luftwaffe_battlegroup",
-      "candidates_count": 73,
+      "candidates_count": 74,
       "champion": {
         "profile_id": 79327,
         "steam_id": "76561197963172584",
@@ -4315,8 +4317,8 @@
         "belt_status": "defended",
         "streak_weeks": 2,
         "prev_champion_alias": "General Winter",
-        "prev_score": 601.1,
-        "score_delta": 10.5
+        "prev_score": 611.6,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 11710,
@@ -4421,8 +4423,8 @@
           "belt_status": "defended",
           "streak_weeks": 2,
           "prev_champion_alias": "General Winter",
-          "prev_score": 601.1,
-          "score_delta": 10.5
+          "prev_score": 611.6,
+          "score_delta": 0.0
         },
         {
           "profile_id": 11710,
@@ -4539,7 +4541,7 @@
       "bg_name": "Mechanized Battlegroup",
       "short_name": "Mechanized",
       "icon_slug": "german_mechanized_battlegroup",
-      "candidates_count": 71,
+      "candidates_count": 72,
       "champion": {
         "profile_id": 79327,
         "steam_id": "76561197963172584",
@@ -4591,8 +4593,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 584.6,
-        "score_delta": 10.4
+        "prev_score": 595.0,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 11710,
@@ -4697,8 +4699,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 584.6,
-          "score_delta": 10.4
+          "prev_score": 595.0,
+          "score_delta": 0.0
         },
         {
           "profile_id": 11710,
@@ -4867,8 +4869,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 493.0,
-        "score_delta": -4.6
+        "prev_score": 488.4,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 21206,
@@ -4973,8 +4975,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 493.0,
-          "score_delta": -4.6
+          "prev_score": 488.4,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -5035,8 +5037,8 @@
           "country": "us",
           "category": "Veterano",
           "is_veterano": true,
-          "score": 424.0,
-          "eff_elo": 1351.7,
+          "score": 422.9,
+          "eff_elo": 1348.0,
           "fac_raw_elo": 1587,
           "fac_mode": "4v4",
           "best_12_elo": 1252,
@@ -5075,8 +5077,8 @@
           "bayes_upset_wr": 28.6,
           "upset_avg_gap": 120.2,
           "stomp_win_rate": 5.2,
-          "prev_score": 423.8,
-          "score_delta": 0.2
+          "prev_score": 424.0,
+          "score_delta": -1.1
         }
       ],
       "belt_status": "defended",
@@ -5143,8 +5145,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 593.7,
-        "score_delta": 10.5
+        "prev_score": 604.2,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 81751,
@@ -5166,7 +5168,7 @@
         "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
-        "carry_2v2_share": 5.2,
+        "carry_2v2_share": 5.1,
         "avg_ally_elo_gap": -82.5,
         "dmg_vs_ally": 1.21,
         "wins": 17,
@@ -5194,8 +5196,8 @@
         "bayes_upset_wr": 39.2,
         "upset_avg_gap": 86.5,
         "stomp_win_rate": 30.8,
-        "prev_score": 459.5,
-        "score_delta": 0.3
+        "prev_score": 459.8,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -5249,8 +5251,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 593.7,
-          "score_delta": 10.5
+          "prev_score": 604.2,
+          "score_delta": 0.0
         },
         {
           "profile_id": 81751,
@@ -5272,7 +5274,7 @@
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
-          "carry_2v2_share": 5.2,
+          "carry_2v2_share": 5.1,
           "avg_ally_elo_gap": -82.5,
           "dmg_vs_ally": 1.21,
           "wins": 17,
@@ -5300,8 +5302,8 @@
           "bayes_upset_wr": 39.2,
           "upset_avg_gap": 86.5,
           "stomp_win_rate": 30.8,
-          "prev_score": 459.5,
-          "score_delta": 0.3
+          "prev_score": 459.8,
+          "score_delta": 0.0
         },
         {
           "profile_id": 31145,
@@ -5319,11 +5321,11 @@
           "best_12_mode": "2v2",
           "cohdb_rating": 1329,
           "avg_enemy_adj_elo": 1333.7,
-          "days_inactive_fac": 0,
+          "days_inactive_fac": 1,
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
-          "carry_2v2_share": 16.6,
+          "carry_2v2_share": 15.7,
           "avg_ally_elo_gap": -70.1,
           "dmg_vs_ally": 1.1,
           "wins": 12,
@@ -5351,8 +5353,8 @@
           "bayes_upset_wr": 22.7,
           "upset_avg_gap": 24.0,
           "stomp_win_rate": 19.2,
-          "prev_score": 448.1,
-          "score_delta": 1.5
+          "prev_score": 449.6,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -5419,30 +5421,30 @@
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "arc",
-        "prev_score": 519.2,
-        "score_delta": 10.4
+        "prev_score": 529.6,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 1005730,
         "steam_id": "76561199791811246",
         "alias": "arc",
-        "live_alias": "TIRADOR DE VERMELHINHAS",
+        "live_alias": "PRODUTOR DE VERMELHINHAS",
         "country": "br",
         "category": "Veterano",
         "is_veterano": true,
-        "score": 526.4,
-        "eff_elo": 1340.4,
-        "fac_raw_elo": 1303,
+        "score": 505.4,
+        "eff_elo": 1328.0,
+        "fac_raw_elo": 1291,
         "fac_mode": "2v2",
-        "best_12_elo": 1303,
+        "best_12_elo": 1291,
         "best_12_mode": "2v2",
         "cohdb_rating": 1641,
         "avg_enemy_adj_elo": 1181.6,
-        "days_inactive_fac": 1,
+        "days_inactive_fac": 0,
         "activity_mult": 1.0,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
-        "carry_2v2_share": 8.2,
+        "carry_2v2_share": 9.4,
         "avg_ally_elo_gap": -147.4,
         "dmg_vs_ally": 1.18,
         "wins": 46,
@@ -5470,8 +5472,8 @@
         "bayes_upset_wr": 33.3,
         "upset_avg_gap": 0.0,
         "stomp_win_rate": 23.4,
-        "prev_score": 531.2,
-        "score_delta": -4.8
+        "prev_score": 526.4,
+        "score_delta": -21.0
       },
       "top3": [
         {
@@ -5525,30 +5527,30 @@
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "arc",
-          "prev_score": 519.2,
-          "score_delta": 10.4
+          "prev_score": 529.6,
+          "score_delta": 0.0
         },
         {
           "profile_id": 1005730,
           "steam_id": "76561199791811246",
           "alias": "arc",
-          "live_alias": "TIRADOR DE VERMELHINHAS",
+          "live_alias": "PRODUTOR DE VERMELHINHAS",
           "country": "br",
           "category": "Veterano",
           "is_veterano": true,
-          "score": 526.4,
-          "eff_elo": 1340.4,
-          "fac_raw_elo": 1303,
+          "score": 505.4,
+          "eff_elo": 1328.0,
+          "fac_raw_elo": 1291,
           "fac_mode": "2v2",
-          "best_12_elo": 1303,
+          "best_12_elo": 1291,
           "best_12_mode": "2v2",
           "cohdb_rating": 1641,
           "avg_enemy_adj_elo": 1181.6,
-          "days_inactive_fac": 1,
+          "days_inactive_fac": 0,
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
-          "carry_2v2_share": 8.2,
+          "carry_2v2_share": 9.4,
           "avg_ally_elo_gap": -147.4,
           "dmg_vs_ally": 1.18,
           "wins": 46,
@@ -5576,8 +5578,8 @@
           "bayes_upset_wr": 33.3,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 23.4,
-          "prev_score": 531.2,
-          "score_delta": -4.8
+          "prev_score": 526.4,
+          "score_delta": -21.0
         },
         {
           "profile_id": 639157,
@@ -5627,8 +5629,8 @@
           "bayes_upset_wr": 31.3,
           "upset_avg_gap": 70.1,
           "stomp_win_rate": 39.5,
-          "prev_score": 430.2,
-          "score_delta": -4.5
+          "prev_score": 425.7,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "new",
@@ -5706,7 +5708,7 @@
         "country": "br",
         "category": "Veterano",
         "is_veterano": true,
-        "score": 478.4,
+        "score": 478.3,
         "eff_elo": 1544.0,
         "fac_raw_elo": 1544,
         "fac_mode": "1v1",
@@ -5715,7 +5717,7 @@
         "cohdb_rating": 1552,
         "avg_enemy_adj_elo": 1449.6,
         "days_inactive_fac": 51,
-        "activity_mult": 0.9904,
+        "activity_mult": 0.9896,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
         "carry_2v2_share": 0.0,
@@ -5746,8 +5748,8 @@
         "bayes_upset_wr": 18.5,
         "upset_avg_gap": 38.0,
         "stomp_win_rate": 16.9,
-        "prev_score": 478.7,
-        "score_delta": -0.3
+        "prev_score": 478.4,
+        "score_delta": -0.1
       },
       "top3": [
         {
@@ -5812,7 +5814,7 @@
           "country": "br",
           "category": "Veterano",
           "is_veterano": true,
-          "score": 478.4,
+          "score": 478.3,
           "eff_elo": 1544.0,
           "fac_raw_elo": 1544,
           "fac_mode": "1v1",
@@ -5821,7 +5823,7 @@
           "cohdb_rating": 1552,
           "avg_enemy_adj_elo": 1449.6,
           "days_inactive_fac": 51,
-          "activity_mult": 0.9904,
+          "activity_mult": 0.9896,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
           "carry_2v2_share": 0.0,
@@ -5852,8 +5854,8 @@
           "bayes_upset_wr": 18.5,
           "upset_avg_gap": 38.0,
           "stomp_win_rate": 16.9,
-          "prev_score": 478.7,
-          "score_delta": -0.3
+          "prev_score": 478.4,
+          "score_delta": -0.1
         },
         {
           "profile_id": 79327,
@@ -5903,8 +5905,8 @@
           "bayes_upset_wr": 28.9,
           "upset_avg_gap": 67.0,
           "stomp_win_rate": 19.6,
-          "prev_score": 462.5,
-          "score_delta": 10.5
+          "prev_score": 473.0,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -5919,7 +5921,7 @@
       "bg_name": "Armored Support Battlegroup",
       "short_name": "Armored Support",
       "icon_slug": "afrika_corps_armored_support_battlegroup",
-      "candidates_count": 62,
+      "candidates_count": 63,
       "champion": {
         "profile_id": 21206,
         "steam_id": "76561198061434984",
@@ -6022,8 +6024,8 @@
         "bayes_upset_wr": 38.1,
         "upset_avg_gap": 67.0,
         "stomp_win_rate": 52.8,
-        "prev_score": 585.4,
-        "score_delta": -1.5
+        "prev_score": 583.9,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -6128,8 +6130,8 @@
           "bayes_upset_wr": 38.1,
           "upset_avg_gap": 67.0,
           "stomp_win_rate": 52.8,
-          "prev_score": 585.4,
-          "score_delta": -1.5
+          "prev_score": 583.9,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -6179,8 +6181,8 @@
           "bayes_upset_wr": 27.6,
           "upset_avg_gap": 70.1,
           "stomp_win_rate": 53.2,
-          "prev_score": 567.2,
-          "score_delta": 0.5
+          "prev_score": 567.7,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "new",
@@ -6195,7 +6197,7 @@
       "bg_name": "Italian Combined Arms Battlegroup",
       "short_name": "Italian Combined Arms",
       "icon_slug": "afrika_corps_italian_combined_arms_battlegroup",
-      "candidates_count": 56,
+      "candidates_count": 57,
       "champion": {
         "profile_id": 79327,
         "steam_id": "76561197963172584",
@@ -6247,8 +6249,8 @@
         "belt_status": "defended",
         "streak_weeks": 5,
         "prev_champion_alias": "Tokai Teio",
-        "prev_score": 638.1,
-        "score_delta": -1.5
+        "prev_score": 636.6,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 40833,
@@ -6353,8 +6355,8 @@
           "belt_status": "defended",
           "streak_weeks": 5,
           "prev_champion_alias": "Tokai Teio",
-          "prev_score": 638.1,
-          "score_delta": -1.5
+          "prev_score": 636.6,
+          "score_delta": 0.0
         },
         {
           "profile_id": 40833,
@@ -6471,7 +6473,7 @@
       "bg_name": "Italian Infantry",
       "short_name": "Italian Infantry",
       "icon_slug": "afrika_corps_italian_infantry",
-      "candidates_count": 69,
+      "candidates_count": 70,
       "champion": {
         "profile_id": 79327,
         "steam_id": "76561197963172584",
@@ -6523,8 +6525,8 @@
         "belt_status": "defended",
         "streak_weeks": 4,
         "prev_champion_alias": "Tokai Teio",
-        "prev_score": 562.2,
-        "score_delta": -1.4
+        "prev_score": 560.8,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 21206,
@@ -6629,8 +6631,8 @@
           "belt_status": "defended",
           "streak_weeks": 4,
           "prev_champion_alias": "Tokai Teio",
-          "prev_score": 562.2,
-          "score_delta": -1.4
+          "prev_score": 560.8,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -6799,8 +6801,8 @@
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "Correia",
-        "prev_score": 477.0,
-        "score_delta": -1.5
+        "prev_score": 475.5,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 11710,
@@ -6905,8 +6907,8 @@
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "Correia",
-          "prev_score": 477.0,
-          "score_delta": -1.5
+          "prev_score": 475.5,
+          "score_delta": 0.0
         },
         {
           "profile_id": 11710,
@@ -7007,8 +7009,8 @@
           "bayes_upset_wr": 41.3,
           "upset_avg_gap": 84.0,
           "stomp_win_rate": 17.9,
-          "prev_score": 448.8,
-          "score_delta": 0.4
+          "prev_score": 449.2,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "new",
@@ -7075,8 +7077,8 @@
         "belt_status": "defended",
         "streak_weeks": 5,
         "prev_champion_alias": "General Winter",
-        "prev_score": 580.5,
-        "score_delta": -1.4
+        "prev_score": 579.1,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 639157,
@@ -7126,8 +7128,8 @@
         "bayes_upset_wr": 27.6,
         "upset_avg_gap": 70.1,
         "stomp_win_rate": 53.2,
-        "prev_score": 480.7,
-        "score_delta": 0.5
+        "prev_score": 481.2,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -7181,8 +7183,8 @@
           "belt_status": "defended",
           "streak_weeks": 5,
           "prev_champion_alias": "General Winter",
-          "prev_score": 580.5,
-          "score_delta": -1.4
+          "prev_score": 579.1,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -7232,8 +7234,8 @@
           "bayes_upset_wr": 27.6,
           "upset_avg_gap": 70.1,
           "stomp_win_rate": 53.2,
-          "prev_score": 480.7,
-          "score_delta": 0.5
+          "prev_score": 481.2,
+          "score_delta": 0.0
         },
         {
           "profile_id": 462597,
@@ -7243,7 +7245,7 @@
           "country": "br",
           "category": "Manual BR",
           "is_veterano": false,
-          "score": 459.0,
+          "score": 458.9,
           "eff_elo": 1441.3,
           "fac_raw_elo": 1574,
           "fac_mode": "3v3",
@@ -7252,7 +7254,7 @@
           "cohdb_rating": 1458,
           "avg_enemy_adj_elo": 1271.1,
           "days_inactive_fac": 47,
-          "activity_mult": 0.9973,
+          "activity_mult": 0.9966,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
           "carry_2v2_share": 1.6,
@@ -7283,8 +7285,8 @@
           "bayes_upset_wr": 45.7,
           "upset_avg_gap": 139.1,
           "stomp_win_rate": 17.5,
-          "prev_score": 459.2,
-          "score_delta": -0.2
+          "prev_score": 459.0,
+          "score_delta": -0.1
         }
       ],
       "belt_status": "defended",
@@ -7351,8 +7353,8 @@
         "belt_status": "defended",
         "streak_weeks": 2,
         "prev_champion_alias": "Itaperuna",
-        "prev_score": 513.4,
-        "score_delta": 0.3
+        "prev_score": 513.7,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 639157,
@@ -7402,8 +7404,8 @@
         "bayes_upset_wr": 27.6,
         "upset_avg_gap": 70.1,
         "stomp_win_rate": 53.2,
-        "prev_score": 482.7,
-        "score_delta": 0.6
+        "prev_score": 483.3,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -7457,8 +7459,8 @@
           "belt_status": "defended",
           "streak_weeks": 2,
           "prev_champion_alias": "Itaperuna",
-          "prev_score": 513.4,
-          "score_delta": 0.3
+          "prev_score": 513.7,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -7508,8 +7510,8 @@
           "bayes_upset_wr": 27.6,
           "upset_avg_gap": 70.1,
           "stomp_win_rate": 53.2,
-          "prev_score": 482.7,
-          "score_delta": 0.6
+          "prev_score": 483.3,
+          "score_delta": 0.0
         },
         {
           "profile_id": 79327,
@@ -7559,8 +7561,8 @@
           "bayes_upset_wr": 38.1,
           "upset_avg_gap": 67.0,
           "stomp_win_rate": 52.8,
-          "prev_score": 442.6,
-          "score_delta": -1.4
+          "prev_score": 441.2,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -7627,8 +7629,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 529.5,
-        "score_delta": 0.6
+        "prev_score": 530.1,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 21206,
@@ -7733,8 +7735,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 529.5,
-          "score_delta": 0.6
+          "prev_score": 530.1,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -7835,8 +7837,8 @@
           "bayes_upset_wr": 38.1,
           "upset_avg_gap": 67.0,
           "stomp_win_rate": 52.8,
-          "prev_score": 511.3,
-          "score_delta": -1.5
+          "prev_score": 509.8,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -7844,6 +7846,6 @@
       "prev_champion_alias": ""
     }
   ],
-  "delta_baseline_updated_at": 1798489859,
-  "delta_baseline_date_brt": "2026-12-28"
+  "delta_baseline_updated_at": 1798559162,
+  "delta_baseline_date_brt": "2026-12-29"
 }
