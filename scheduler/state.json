@@ -1,14 +1,14 @@
 {
-  "last_checked_ts": 1798597850,
-  "last_dispatch_ts": 1798597850,
+  "last_checked_ts": 1798602444,
+  "last_dispatch_ts": 1798602444,
   "last_full_stat_audit_ts": 1798543854,
   "last_ranking_bg_slot": "2026-W52",
   "last_ranking_daily_date": "2026-12-29",
-  "last_ranking_slot": "2026-12-29-00",
+  "last_ranking_slot": "2026-12-30-00",
   "last_weekly_summary_iso_week": "2026-W53",
-  "pending_bg_followup_due_ts": 0,
-  "pending_bg_followup_match_id": 0,
-  "pending_bg_followup_wave": 0,
+  "pending_bg_followup_due_ts": 1798603944,
+  "pending_bg_followup_match_id": 96207402,
+  "pending_bg_followup_wave": 2,
   "players": {
     "1005730": {
       "max_completion_time": 1798594139,
@@ -16,9 +16,9 @@
       "max_stat_lmd": 1798594139
     },
     "1022333": {
-      "max_completion_time": 1798583101,
-      "max_match_id": 96191929,
-      "max_stat_lmd": 1798583101
+      "max_completion_time": 1798602011,
+      "max_match_id": 96207402,
+      "max_stat_lmd": 1798602011
     },
     "1088455": {
       "max_completion_time": 1798594139,
@@ -121,9 +121,9 @@
       "max_stat_lmd": 1797797760
     },
     "337051": {
-      "max_completion_time": 1798595771,
-      "max_match_id": 96201344,
-      "max_stat_lmd": 1798595771
+      "max_completion_time": 1798602011,
+      "max_match_id": 96207402,
+      "max_stat_lmd": 1798602011
     },
     "35952": {
       "max_completion_time": 1794450126,
@@ -141,9 +141,9 @@
       "max_stat_lmd": 1788390907
     },
     "55693": {
-      "max_completion_time": 1798592366,
-      "max_match_id": 96200012,
-      "max_stat_lmd": 1798592366
+      "max_completion_time": 1798602011,
+      "max_match_id": 96207402,
+      "max_stat_lmd": 1798602011
     },
     "557890": {
       "max_completion_time": 1794083736,
@@ -241,7 +241,11 @@
       "max_stat_lmd": 1779742217
     }
   },
-  "radar_coh3_pids": [],
-  "radar_last_sync_ts": 1798597813,
+  "radar_coh3_pids": [
+    55693,
+    337051,
+    1022333
+  ],
+  "radar_last_sync_ts": 1798602390,
   "schema_version": 2
 }
