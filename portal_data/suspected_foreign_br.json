@@ -92,6 +92,68 @@
   "min_confirm_foreign_checks": 3,
   "min_confirm_foreign_span_days": 6.0,
   "players": {
+    "1020355": {
+      "alias": "2FAT-ystliiN-",
+      "br_score": 90,
+      "checks_count": 1,
+      "evidence": {
+        "asia_peak_share": 0.067,
+        "asia_sleep_03_09_share": 0.067,
+        "br_allies_matches": 1,
+        "br_coplayer_pct": 0.011,
+        "brt_prime_share": 0.433,
+        "coh1_country": "",
+        "coh2_arranged_team_countries": {},
+        "coh2_country": "br",
+        "coh2_matches": 0,
+        "coplayer_slots": 90,
+        "east_asia_coplayer_pct": 0.333,
+        "foreign_script_allies_matches": 23,
+        "live_relic_country": "br",
+        "ptbr_alias_evidence": false,
+        "recent_matches_analyzed": 30,
+        "steam_br_groups": false,
+        "steam_friends_br_count": 0,
+        "steam_friends_br_pct": 0.0,
+        "steam_friends_coh_countries": {
+          "br": 2
+        },
+        "steam_friends_total": 14,
+        "steam_location": "Sao Paulo, Brazil",
+        "top_foreign_country": "cn",
+        "top_foreign_country_pct": 0.278,
+        "top_foreign_squad_country": "",
+        "top_foreign_squad_matches": 0,
+        "unique_br_allies": 1
+      },
+      "exclude_from_rankings": false,
+      "first_flagged_at": 1798642923,
+      "foreign_score": 15,
+      "history": [
+        {
+          "br_score": 90,
+          "foreign_score": 15,
+          "reasons": [
+            "steam_location_brazil",
+            "zero_br_steam_friends:0/14",
+            "steam_friends_coh_br:2/2"
+          ],
+          "ts": 1798642923,
+          "verdict": "confirmed_br"
+        }
+      ],
+      "last_checked_at": 1798642923,
+      "profile_id": 1020355,
+      "reasons": [
+        "steam_location_brazil",
+        "zero_br_steam_friends:0/14",
+        "steam_friends_coh_br:2/2"
+      ],
+      "remove_from_br_list": false,
+      "span_days": 0.0,
+      "status": "confirmed_br",
+      "steam_id": "76561199728456278"
+    },
     "1026189": {
       "alias": "TimesN",
       "br_score": 0,
@@ -4019,5 +4081,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": 1798559060
+  "updated_at": 1798642923
 }
