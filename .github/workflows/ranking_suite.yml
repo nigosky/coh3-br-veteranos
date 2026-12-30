@@ -99,9 +99,14 @@ jobs:
           fi
 
           if [ "${TARGET}" = "battlegroups" ] || [ "${TARGET}" = "all" ]; then
-            ARGS=()
-            [ "${IN_FORCE}" = "true" ] && ARGS+=(--force)
-            python3 coh3.py battlegroups "${ARGS[@]}"
+            BRT_DOW="$(TZ='America/Sao_Paulo' date +%u)"
+            if [ "${BRT_DOW}" = "6" ] || ([ "${EVENT_NAME}" = "workflow_dispatch" ] && [ "${TARGET}" = "battlegroups" ] && [ "${IN_FORCE}" = "true" ]); then
+              ARGS=()
+              [ "${IN_FORCE}" = "true" ] && ARGS+=(--force)
+              python3 coh3.py battlegroups "${ARGS[@]}"
+            else
+              echo "::notice::Atualizacao de Campeoes por Battlegroup e executada apenas aos sabados (BRT); pulando hoje (dia=${BRT_DOW})."
+            fi
           fi
 
           if [ "${TARGET}" = "portal_routines" ] || [ "${TARGET}" = "all" ]; then
