@@ -63,6 +63,7 @@ jobs:
         id: sync
         env:
           PYTHONDONTWRITEBYTECODE: "1"
+          GH_TOKEN: ${{ github.token }}
           DISCORD_LOBBY_WEBHOOK_URL: ${{ secrets.DISCORD_LOBBY_WEBHOOK_URL }}
           STEAM_WEB_API_KEY: ${{ secrets.STEAM_WEB_API_KEY }}
           TRACKER_DISPATCH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -102,6 +103,28 @@ jobs:
             fi
 
             python3 coh3.py radar "${ARGS[@]}"
+            # Publica radar/live_presence_br.json na branch orfa live-presence (1 commit fixo, zero historico na main)
+            if [ -f "radar/live_presence_br.json" ] && [ ! -L "radar/live_presence_br.json" ] && python3 -m json.tool "radar/live_presence_br.json" >/dev/null 2>&1; then
+              PUB_DIR="${RUNNER_TEMP}/live_presence_pub"
+              rm -rf "${PUB_DIR}"
+              mkdir -p "${PUB_DIR}"
+              cp -f -- "radar/live_presence_br.json" "${PUB_DIR}/live_presence_br.json"
+              (
+                cd "${PUB_DIR}"
+                git init -q -b live-presence
+                git config user.name "github-actions[bot]"
+                git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+                git add live_presence_br.json
+                git commit -q -m "chore(presence): live BR presence snapshot [skip ci]"
+                git remote add origin "$(git -C "${GITHUB_WORKSPACE}" remote get-url origin)"
+                if [ -n "${GH_TOKEN:-}" ]; then
+                  git -c credential.helper='!f() { echo "username=x-access-token"; echo "password=${GH_TOKEN}"; }; f' push -q --force origin live-presence:live-presence \
+                    && echo "[LIVE PRESENCE] live_presence_br.json publicado na branch live-presence." \
+                    || echo "::warning::Falha ao publicar live_presence_br.json na branch live-presence."
+                fi
+              )
+              rm -rf "${PUB_DIR}"
+            fi
             # Conversa direta: checa partidas novas na Relic e dispara Tracker/Ranking no mesmo repo via GITHUB_TOKEN
             python3 coh3.py precheck --loop-cycles 1 || echo "::warning::Pre-check retornou erro nao fatal neste ciclo."
 
