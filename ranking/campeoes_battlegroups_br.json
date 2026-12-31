@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:41:38.739835+00:00",
+  "generated_at": "2026-12-31T16:00:24.569445+00:00",
   "candidates_evaluated": 103,
   "total_battlegroups": 28,
   "title_tally": [
@@ -179,8 +179,8 @@
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "General Winter",
-        "prev_score": 601.4,
-        "score_delta": 4.5
+        "prev_score": 605.9,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 462597,
@@ -230,8 +230,8 @@
         "bayes_upset_wr": 49.4,
         "upset_avg_gap": 139.0,
         "stomp_win_rate": 19.7,
-        "prev_score": 551.1,
-        "score_delta": -15.8
+        "prev_score": 535.3,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -285,8 +285,8 @@
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "General Winter",
-          "prev_score": 601.4,
-          "score_delta": 4.5
+          "prev_score": 605.9,
+          "score_delta": 0.0
         },
         {
           "profile_id": 462597,
@@ -336,8 +336,8 @@
           "bayes_upset_wr": 49.4,
           "upset_avg_gap": 139.0,
           "stomp_win_rate": 19.7,
-          "prev_score": 551.1,
-          "score_delta": -15.8
+          "prev_score": 535.3,
+          "score_delta": 0.0
         },
         {
           "profile_id": 40833,
@@ -387,8 +387,8 @@
           "bayes_upset_wr": 46.3,
           "upset_avg_gap": 134.1,
           "stomp_win_rate": 3.3,
-          "prev_score": 501.4,
-          "score_delta": -1.1
+          "prev_score": 500.3,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "new",
@@ -455,8 +455,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 632.5,
-        "score_delta": -5.4
+        "prev_score": 627.1,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 40833,
@@ -506,8 +506,8 @@
         "bayes_upset_wr": 46.3,
         "upset_avg_gap": 134.1,
         "stomp_win_rate": 3.3,
-        "prev_score": 516.8,
-        "score_delta": -1.1
+        "prev_score": 515.7,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -561,8 +561,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 632.5,
-          "score_delta": -5.4
+          "prev_score": 627.1,
+          "score_delta": 0.0
         },
         {
           "profile_id": 40833,
@@ -612,8 +612,8 @@
           "bayes_upset_wr": 46.3,
           "upset_avg_gap": 134.1,
           "stomp_win_rate": 3.3,
-          "prev_score": 516.8,
-          "score_delta": -1.1
+          "prev_score": 515.7,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -631,7 +631,7 @@
           "best_12_mode": "1v1",
           "cohdb_rating": 1395,
           "avg_enemy_adj_elo": 1506.3,
-          "days_inactive_fac": 5,
+          "days_inactive_fac": 6,
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
@@ -663,8 +663,8 @@
           "bayes_upset_wr": 29.1,
           "upset_avg_gap": 66.4,
           "stomp_win_rate": 21.7,
-          "prev_score": 485.0,
-          "score_delta": -1.1
+          "prev_score": 483.9,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -731,8 +731,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 710.6,
-        "score_delta": -5.5
+        "prev_score": 705.1,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 21206,
@@ -782,8 +782,8 @@
         "bayes_upset_wr": 33.9,
         "upset_avg_gap": 0.0,
         "stomp_win_rate": 23.3,
-        "prev_score": 552.2,
-        "score_delta": 4.5
+        "prev_score": 556.7,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -837,8 +837,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 710.6,
-          "score_delta": -5.5
+          "prev_score": 705.1,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -888,8 +888,8 @@
           "bayes_upset_wr": 33.9,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 23.3,
-          "prev_score": 552.2,
-          "score_delta": 4.5
+          "prev_score": 556.7,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -907,7 +907,7 @@
           "best_12_mode": "1v1",
           "cohdb_rating": 1395,
           "avg_enemy_adj_elo": 1506.3,
-          "days_inactive_fac": 5,
+          "days_inactive_fac": 6,
           "activity_mult": 1.0,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
@@ -939,8 +939,8 @@
           "bayes_upset_wr": 29.1,
           "upset_avg_gap": 66.4,
           "stomp_win_rate": 21.7,
-          "prev_score": 541.9,
-          "score_delta": -1.1
+          "prev_score": 540.8,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -1007,8 +1007,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 711.4,
-        "score_delta": -5.4
+        "prev_score": 706.0,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 40833,
@@ -1058,8 +1058,8 @@
         "bayes_upset_wr": 46.3,
         "upset_avg_gap": 134.1,
         "stomp_win_rate": 3.3,
-        "prev_score": 610.8,
-        "score_delta": -1.1
+        "prev_score": 609.7,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -1113,8 +1113,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 711.4,
-          "score_delta": -5.4
+          "prev_score": 706.0,
+          "score_delta": 0.0
         },
         {
           "profile_id": 40833,
@@ -1164,8 +1164,8 @@
           "bayes_upset_wr": 46.3,
           "upset_avg_gap": 134.1,
           "stomp_win_rate": 3.3,
-          "prev_score": 610.8,
-          "score_delta": -1.1
+          "prev_score": 609.7,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -1215,8 +1215,8 @@
           "bayes_upset_wr": 33.9,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 23.3,
-          "prev_score": 594.0,
-          "score_delta": 4.5
+          "prev_score": 598.5,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -1283,8 +1283,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 571.4,
-        "score_delta": -5.4
+        "prev_score": 566.0,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 991764,
@@ -1334,8 +1334,8 @@
         "bayes_upset_wr": 51.2,
         "upset_avg_gap": 90.1,
         "stomp_win_rate": 17.1,
-        "prev_score": 526.3,
-        "score_delta": 6.1
+        "prev_score": 532.4,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -1389,8 +1389,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 571.4,
-          "score_delta": -5.4
+          "prev_score": 566.0,
+          "score_delta": 0.0
         },
         {
           "profile_id": 991764,
@@ -1440,8 +1440,8 @@
           "bayes_upset_wr": 51.2,
           "upset_avg_gap": 90.1,
           "stomp_win_rate": 17.1,
-          "prev_score": 526.3,
-          "score_delta": 6.1
+          "prev_score": 532.4,
+          "score_delta": 0.0
         },
         {
           "profile_id": 890394,
@@ -1491,8 +1491,8 @@
           "bayes_upset_wr": 28.2,
           "upset_avg_gap": 126.0,
           "stomp_win_rate": 22.1,
-          "prev_score": 527.4,
-          "score_delta": -7.0
+          "prev_score": 520.4,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -1559,8 +1559,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 602.6,
-        "score_delta": -15.9
+        "prev_score": 586.7,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 16507,
@@ -1610,8 +1610,8 @@
         "bayes_upset_wr": 43.3,
         "upset_avg_gap": 56.5,
         "stomp_win_rate": 9.5,
-        "prev_score": 411.6,
-        "score_delta": 2.5
+        "prev_score": 414.1,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -1665,8 +1665,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 602.6,
-          "score_delta": -15.9
+          "prev_score": 586.7,
+          "score_delta": 0.0
         },
         {
           "profile_id": 16507,
@@ -1716,8 +1716,8 @@
           "bayes_upset_wr": 43.3,
           "upset_avg_gap": 56.5,
           "stomp_win_rate": 9.5,
-          "prev_score": 411.6,
-          "score_delta": 2.5
+          "prev_score": 414.1,
+          "score_delta": 0.0
         },
         {
           "profile_id": 2583,
@@ -1766,7 +1766,9 @@
           "upset_win_rate": 0.0,
           "bayes_upset_wr": 29.4,
           "upset_avg_gap": 0.0,
-          "stomp_win_rate": 15.7
+          "stomp_win_rate": 15.7,
+          "prev_score": 368.6,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -1833,8 +1835,8 @@
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "Chacineiro",
-        "prev_score": 652.8,
-        "score_delta": 5.8
+        "prev_score": 658.6,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 79327,
@@ -1884,8 +1886,8 @@
         "bayes_upset_wr": 31.3,
         "upset_avg_gap": 67.9,
         "stomp_win_rate": 37.8,
-        "prev_score": 636.0,
-        "score_delta": -5.4
+        "prev_score": 630.6,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -1939,8 +1941,8 @@
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "Chacineiro",
-          "prev_score": 652.8,
-          "score_delta": 5.8
+          "prev_score": 658.6,
+          "score_delta": 0.0
         },
         {
           "profile_id": 79327,
@@ -1990,8 +1992,8 @@
           "bayes_upset_wr": 31.3,
           "upset_avg_gap": 67.9,
           "stomp_win_rate": 37.8,
-          "prev_score": 636.0,
-          "score_delta": -5.4
+          "prev_score": 630.6,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -2041,8 +2043,8 @@
           "bayes_upset_wr": 33.9,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 23.3,
-          "prev_score": 503.1,
-          "score_delta": 4.6
+          "prev_score": 507.7,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "new",
@@ -2109,8 +2111,8 @@
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "Armaddin",
-        "prev_score": 580.2,
-        "score_delta": 3.1
+        "prev_score": 583.3,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 197937,
@@ -2160,8 +2162,8 @@
         "bayes_upset_wr": 43.5,
         "upset_avg_gap": 293.0,
         "stomp_win_rate": 38.1,
-        "prev_score": 595.8,
-        "score_delta": -12.7
+        "prev_score": 583.1,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -2215,8 +2217,8 @@
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "Armaddin",
-          "prev_score": 580.2,
-          "score_delta": 3.1
+          "prev_score": 583.3,
+          "score_delta": 0.0
         },
         {
           "profile_id": 197937,
@@ -2266,8 +2268,8 @@
           "bayes_upset_wr": 43.5,
           "upset_avg_gap": 293.0,
           "stomp_win_rate": 38.1,
-          "prev_score": 595.8,
-          "score_delta": -12.7
+          "prev_score": 583.1,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -2317,8 +2319,8 @@
           "bayes_upset_wr": 36.7,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 21.7,
-          "prev_score": 578.6,
-          "score_delta": 2.6
+          "prev_score": 581.2,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "new",
@@ -2385,8 +2387,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 606.7,
-        "score_delta": 3.1
+        "prev_score": 609.8,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 462597,
@@ -2436,8 +2438,8 @@
         "bayes_upset_wr": 45.7,
         "upset_avg_gap": 139.0,
         "stomp_win_rate": 11.6,
-        "prev_score": 559.6,
-        "score_delta": -6.8
+        "prev_score": 552.8,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -2491,8 +2493,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 606.7,
-          "score_delta": 3.1
+          "prev_score": 609.8,
+          "score_delta": 0.0
         },
         {
           "profile_id": 462597,
@@ -2542,8 +2544,8 @@
           "bayes_upset_wr": 45.7,
           "upset_avg_gap": 139.0,
           "stomp_win_rate": 11.6,
-          "prev_score": 559.6,
-          "score_delta": -6.8
+          "prev_score": 552.8,
+          "score_delta": 0.0
         },
         {
           "profile_id": 991764,
@@ -2593,8 +2595,8 @@
           "bayes_upset_wr": 53.3,
           "upset_avg_gap": 90.1,
           "stomp_win_rate": 23.6,
-          "prev_score": 519.5,
-          "score_delta": 9.1
+          "prev_score": 528.6,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -2661,8 +2663,8 @@
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "Itaperuna",
-        "prev_score": 597.1,
-        "score_delta": -11.7
+        "prev_score": 585.4,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 21206,
@@ -2712,8 +2714,8 @@
         "bayes_upset_wr": 36.7,
         "upset_avg_gap": 0.0,
         "stomp_win_rate": 21.7,
-        "prev_score": 553.9,
-        "score_delta": 2.6
+        "prev_score": 556.5,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -2767,8 +2769,8 @@
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "Itaperuna",
-          "prev_score": 597.1,
-          "score_delta": -11.7
+          "prev_score": 585.4,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -2818,8 +2820,8 @@
           "bayes_upset_wr": 36.7,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 21.7,
-          "prev_score": 553.9,
-          "score_delta": 2.6
+          "prev_score": 556.5,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -2869,8 +2871,8 @@
           "bayes_upset_wr": 29.0,
           "upset_avg_gap": 66.4,
           "stomp_win_rate": 17.0,
-          "prev_score": 555.1,
-          "score_delta": 0.4
+          "prev_score": 555.5,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "new",
@@ -2937,8 +2939,8 @@
         "belt_status": "defended",
         "streak_weeks": 4,
         "prev_champion_alias": "Armaddin",
-        "prev_score": 591.2,
-        "score_delta": 3.1
+        "prev_score": 594.3,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 639157,
@@ -2988,8 +2990,8 @@
         "bayes_upset_wr": 29.0,
         "upset_avg_gap": 66.4,
         "stomp_win_rate": 17.0,
-        "prev_score": 573.2,
-        "score_delta": 0.3
+        "prev_score": 573.5,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -3043,8 +3045,8 @@
           "belt_status": "defended",
           "streak_weeks": 4,
           "prev_champion_alias": "Armaddin",
-          "prev_score": 591.2,
-          "score_delta": 3.1
+          "prev_score": 594.3,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -3094,8 +3096,8 @@
           "bayes_upset_wr": 29.0,
           "upset_avg_gap": 66.4,
           "stomp_win_rate": 17.0,
-          "prev_score": 573.2,
-          "score_delta": 0.3
+          "prev_score": 573.5,
+          "score_delta": 0.0
         },
         {
           "profile_id": 197937,
@@ -3145,8 +3147,8 @@
           "bayes_upset_wr": 43.5,
           "upset_avg_gap": 293.0,
           "stomp_win_rate": 38.1,
-          "prev_score": 565.4,
-          "score_delta": -12.7
+          "prev_score": 552.7,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -3213,8 +3215,8 @@
         "belt_status": "defended",
         "streak_weeks": 4,
         "prev_champion_alias": "arc",
-        "prev_score": 555.9,
-        "score_delta": 3.1
+        "prev_score": 559.0,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 639157,
@@ -3264,8 +3266,8 @@
         "bayes_upset_wr": 29.0,
         "upset_avg_gap": 66.4,
         "stomp_win_rate": 17.0,
-        "prev_score": 490.5,
-        "score_delta": 0.4
+        "prev_score": 490.9,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -3319,8 +3321,8 @@
           "belt_status": "defended",
           "streak_weeks": 4,
           "prev_champion_alias": "arc",
-          "prev_score": 555.9,
-          "score_delta": 3.1
+          "prev_score": 559.0,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -3370,8 +3372,8 @@
           "bayes_upset_wr": 29.0,
           "upset_avg_gap": 66.4,
           "stomp_win_rate": 17.0,
-          "prev_score": 490.5,
-          "score_delta": 0.4
+          "prev_score": 490.9,
+          "score_delta": 0.0
         },
         {
           "profile_id": 1005730,
@@ -3420,7 +3422,9 @@
           "upset_win_rate": 0.0,
           "bayes_upset_wr": 26.2,
           "upset_avg_gap": 0.0,
-          "stomp_win_rate": 18.1
+          "stomp_win_rate": 18.1,
+          "prev_score": 477.3,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -3487,8 +3491,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 560.3,
-        "score_delta": -6.8
+        "prev_score": 553.5,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 197937,
@@ -3538,8 +3542,8 @@
         "bayes_upset_wr": 43.5,
         "upset_avg_gap": 293.0,
         "stomp_win_rate": 38.1,
-        "prev_score": 513.9,
-        "score_delta": -12.7
+        "prev_score": 501.2,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -3593,8 +3597,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 560.3,
-          "score_delta": -6.8
+          "prev_score": 553.5,
+          "score_delta": 0.0
         },
         {
           "profile_id": 197937,
@@ -3644,8 +3648,8 @@
           "bayes_upset_wr": 43.5,
           "upset_avg_gap": 293.0,
           "stomp_win_rate": 38.1,
-          "prev_score": 513.9,
-          "score_delta": -12.7
+          "prev_score": 501.2,
+          "score_delta": 0.0
         },
         {
           "profile_id": 79327,
@@ -3695,8 +3699,8 @@
           "bayes_upset_wr": 29.5,
           "upset_avg_gap": 67.9,
           "stomp_win_rate": 22.0,
-          "prev_score": 497.1,
-          "score_delta": 3.1
+          "prev_score": 500.2,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -3763,8 +3767,8 @@
         "belt_status": "defended",
         "streak_weeks": 5,
         "prev_champion_alias": "Armaddin",
-        "prev_score": 485.4,
-        "score_delta": 3.1
+        "prev_score": 488.5,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 21206,
@@ -3814,8 +3818,8 @@
         "bayes_upset_wr": 36.7,
         "upset_avg_gap": 0.0,
         "stomp_win_rate": 21.7,
-        "prev_score": 466.8,
-        "score_delta": 2.6
+        "prev_score": 469.4,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -3869,8 +3873,8 @@
           "belt_status": "defended",
           "streak_weeks": 5,
           "prev_champion_alias": "Armaddin",
-          "prev_score": 485.4,
-          "score_delta": 3.1
+          "prev_score": 488.5,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -3920,8 +3924,8 @@
           "bayes_upset_wr": 36.7,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 21.7,
-          "prev_score": 466.8,
-          "score_delta": 2.6
+          "prev_score": 469.4,
+          "score_delta": 0.0
         },
         {
           "profile_id": 197937,
@@ -3971,8 +3975,8 @@
           "bayes_upset_wr": 43.5,
           "upset_avg_gap": 293.0,
           "stomp_win_rate": 38.1,
-          "prev_score": 474.9,
-          "score_delta": -12.7
+          "prev_score": 462.2,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -4039,8 +4043,8 @@
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "General Winter",
-        "prev_score": 516.1,
-        "score_delta": 1.7
+        "prev_score": 517.8,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 462597,
@@ -4090,8 +4094,8 @@
         "bayes_upset_wr": 45.7,
         "upset_avg_gap": 139.0,
         "stomp_win_rate": 20.3,
-        "prev_score": 511.1,
-        "score_delta": -3.0
+        "prev_score": 508.1,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -4145,8 +4149,8 @@
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "General Winter",
-          "prev_score": 516.1,
-          "score_delta": 1.7
+          "prev_score": 517.8,
+          "score_delta": 0.0
         },
         {
           "profile_id": 462597,
@@ -4196,8 +4200,8 @@
           "bayes_upset_wr": 45.7,
           "upset_avg_gap": 139.0,
           "stomp_win_rate": 20.3,
-          "prev_score": 511.1,
-          "score_delta": -3.0
+          "prev_score": 508.1,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -4247,8 +4251,8 @@
           "bayes_upset_wr": 36.7,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 16.7,
-          "prev_score": 475.5,
-          "score_delta": 3.6
+          "prev_score": 479.1,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "new",
@@ -4315,8 +4319,8 @@
         "belt_status": "defended",
         "streak_weeks": 2,
         "prev_champion_alias": "General Winter",
-        "prev_score": 611.5,
-        "score_delta": 1.7
+        "prev_score": 613.2,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 11710,
@@ -4366,8 +4370,8 @@
         "bayes_upset_wr": 36.7,
         "upset_avg_gap": 0.0,
         "stomp_win_rate": 23.9,
-        "prev_score": 569.9,
-        "score_delta": -6.9
+        "prev_score": 563.0,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -4421,8 +4425,8 @@
           "belt_status": "defended",
           "streak_weeks": 2,
           "prev_champion_alias": "General Winter",
-          "prev_score": 611.5,
-          "score_delta": 1.7
+          "prev_score": 613.2,
+          "score_delta": 0.0
         },
         {
           "profile_id": 11710,
@@ -4472,8 +4476,8 @@
           "bayes_upset_wr": 36.7,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 23.9,
-          "prev_score": 569.9,
-          "score_delta": -6.9
+          "prev_score": 563.0,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -4522,7 +4526,9 @@
           "upset_win_rate": 0.0,
           "bayes_upset_wr": 36.7,
           "upset_avg_gap": 0.0,
-          "stomp_win_rate": 16.7
+          "stomp_win_rate": 16.7,
+          "prev_score": 559.2,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -4589,8 +4595,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 594.9,
-        "score_delta": 1.8
+        "prev_score": 596.7,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 11710,
@@ -4640,8 +4646,8 @@
         "bayes_upset_wr": 36.7,
         "upset_avg_gap": 0.0,
         "stomp_win_rate": 23.9,
-        "prev_score": 540.4,
-        "score_delta": -6.9
+        "prev_score": 533.5,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -4695,8 +4701,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 594.9,
-          "score_delta": 1.8
+          "prev_score": 596.7,
+          "score_delta": 0.0
         },
         {
           "profile_id": 11710,
@@ -4746,8 +4752,8 @@
           "bayes_upset_wr": 36.7,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 23.9,
-          "prev_score": 540.4,
-          "score_delta": -6.9
+          "prev_score": 533.5,
+          "score_delta": 0.0
         },
         {
           "profile_id": 462597,
@@ -4797,8 +4803,8 @@
           "bayes_upset_wr": 45.7,
           "upset_avg_gap": 139.0,
           "stomp_win_rate": 20.3,
-          "prev_score": 514.2,
-          "score_delta": -3.0
+          "prev_score": 511.2,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -4865,8 +4871,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 488.4,
-        "score_delta": -0.6
+        "prev_score": 487.8,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 21206,
@@ -4916,8 +4922,8 @@
         "bayes_upset_wr": 36.7,
         "upset_avg_gap": 0.0,
         "stomp_win_rate": 16.7,
-        "prev_score": 445.5,
-        "score_delta": 3.6
+        "prev_score": 449.1,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -4971,8 +4977,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 488.4,
-          "score_delta": -0.6
+          "prev_score": 487.8,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -5022,8 +5028,8 @@
           "bayes_upset_wr": 36.7,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 16.7,
-          "prev_score": 445.5,
-          "score_delta": 3.6
+          "prev_score": 449.1,
+          "score_delta": 0.0
         },
         {
           "profile_id": 366826,
@@ -5073,8 +5079,8 @@
           "bayes_upset_wr": 28.6,
           "upset_avg_gap": 120.2,
           "stomp_win_rate": 16.1,
-          "prev_score": 431.9,
-          "score_delta": 1.1
+          "prev_score": 433.0,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -5141,8 +5147,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 604.1,
-        "score_delta": 1.7
+        "prev_score": 605.8,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 81751,
@@ -5192,8 +5198,8 @@
         "bayes_upset_wr": 39.2,
         "upset_avg_gap": 86.5,
         "stomp_win_rate": 32.3,
-        "prev_score": 461.1,
-        "score_delta": 1.5
+        "prev_score": 462.6,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -5247,8 +5253,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 604.1,
-          "score_delta": 1.7
+          "prev_score": 605.8,
+          "score_delta": 0.0
         },
         {
           "profile_id": 81751,
@@ -5298,8 +5304,8 @@
           "bayes_upset_wr": 39.2,
           "upset_avg_gap": 86.5,
           "stomp_win_rate": 32.3,
-          "prev_score": 461.1,
-          "score_delta": 1.5
+          "prev_score": 462.6,
+          "score_delta": 0.0
         },
         {
           "profile_id": 31145,
@@ -5349,8 +5355,8 @@
           "bayes_upset_wr": 29.6,
           "upset_avg_gap": 39.4,
           "stomp_win_rate": 16.6,
-          "prev_score": 459.7,
-          "score_delta": -3.1
+          "prev_score": 456.6,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -5417,8 +5423,8 @@
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "arc",
-        "prev_score": 529.6,
-        "score_delta": 1.7
+        "prev_score": 531.3,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 1005730,
@@ -5468,8 +5474,8 @@
         "bayes_upset_wr": 29.7,
         "upset_avg_gap": 0.0,
         "stomp_win_rate": 21.6,
-        "prev_score": 501.0,
-        "score_delta": -47.6
+        "prev_score": 453.4,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -5523,8 +5529,8 @@
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "arc",
-          "prev_score": 529.6,
-          "score_delta": 1.7
+          "prev_score": 531.3,
+          "score_delta": 0.0
         },
         {
           "profile_id": 1005730,
@@ -5574,8 +5580,8 @@
           "bayes_upset_wr": 29.7,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 21.6,
-          "prev_score": 501.0,
-          "score_delta": -47.6
+          "prev_score": 453.4,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -5625,8 +5631,8 @@
           "bayes_upset_wr": 31.3,
           "upset_avg_gap": 66.4,
           "stomp_win_rate": 39.5,
-          "prev_score": 425.7,
-          "score_delta": -0.7
+          "prev_score": 425.0,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "new",
@@ -5693,8 +5699,8 @@
         "belt_status": "defended",
         "streak_weeks": 6,
         "prev_champion_alias": "",
-        "prev_score": 575.5,
-        "score_delta": -3.1
+        "prev_score": 572.4,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 691,
@@ -5713,7 +5719,7 @@
         "cohdb_rating": 1552,
         "avg_enemy_adj_elo": 1384.5,
         "days_inactive_fac": 53,
-        "activity_mult": 0.9871,
+        "activity_mult": 0.987,
         "carry_mult": 1.0,
         "carry_risk": 0.0,
         "carry_2v2_share": 0.0,
@@ -5744,8 +5750,8 @@
         "bayes_upset_wr": 18.5,
         "upset_avg_gap": 38.0,
         "stomp_win_rate": 16.9,
-        "prev_score": 478.1,
-        "score_delta": 0.1
+        "prev_score": 478.2,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -5799,8 +5805,8 @@
           "belt_status": "defended",
           "streak_weeks": 6,
           "prev_champion_alias": "",
-          "prev_score": 575.5,
-          "score_delta": -3.1
+          "prev_score": 572.4,
+          "score_delta": 0.0
         },
         {
           "profile_id": 691,
@@ -5819,7 +5825,7 @@
           "cohdb_rating": 1552,
           "avg_enemy_adj_elo": 1384.5,
           "days_inactive_fac": 53,
-          "activity_mult": 0.9871,
+          "activity_mult": 0.987,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
           "carry_2v2_share": 0.0,
@@ -5850,8 +5856,8 @@
           "bayes_upset_wr": 18.5,
           "upset_avg_gap": 38.0,
           "stomp_win_rate": 16.9,
-          "prev_score": 478.1,
-          "score_delta": 0.1
+          "prev_score": 478.2,
+          "score_delta": 0.0
         },
         {
           "profile_id": 79327,
@@ -5901,8 +5907,8 @@
           "bayes_upset_wr": 28.9,
           "upset_avg_gap": 67.9,
           "stomp_win_rate": 19.4,
-          "prev_score": 472.9,
-          "score_delta": 1.7
+          "prev_score": 474.6,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -5969,8 +5975,8 @@
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "Chacineiro",
-        "prev_score": 593.2,
-        "score_delta": 2.8
+        "prev_score": 596.0,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 79327,
@@ -6020,8 +6026,8 @@
         "bayes_upset_wr": 38.1,
         "upset_avg_gap": 67.9,
         "stomp_win_rate": 52.5,
-        "prev_score": 583.8,
-        "score_delta": -0.6
+        "prev_score": 583.2,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -6075,8 +6081,8 @@
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "Chacineiro",
-          "prev_score": 593.2,
-          "score_delta": 2.8
+          "prev_score": 596.0,
+          "score_delta": 0.0
         },
         {
           "profile_id": 79327,
@@ -6126,8 +6132,8 @@
           "bayes_upset_wr": 38.1,
           "upset_avg_gap": 67.9,
           "stomp_win_rate": 52.5,
-          "prev_score": 583.8,
-          "score_delta": -0.6
+          "prev_score": 583.2,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -6177,8 +6183,8 @@
           "bayes_upset_wr": 27.6,
           "upset_avg_gap": 66.4,
           "stomp_win_rate": 53.0,
-          "prev_score": 567.7,
-          "score_delta": 1.0
+          "prev_score": 568.7,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "new",
@@ -6245,8 +6251,8 @@
         "belt_status": "defended",
         "streak_weeks": 5,
         "prev_champion_alias": "Tokai Teio",
-        "prev_score": 636.5,
-        "score_delta": -0.6
+        "prev_score": 635.9,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 40833,
@@ -6296,8 +6302,8 @@
         "bayes_upset_wr": 45.7,
         "upset_avg_gap": 134.1,
         "stomp_win_rate": 7.1,
-        "prev_score": 542.7,
-        "score_delta": 10.0
+        "prev_score": 552.7,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -6351,8 +6357,8 @@
           "belt_status": "defended",
           "streak_weeks": 5,
           "prev_champion_alias": "Tokai Teio",
-          "prev_score": 636.5,
-          "score_delta": -0.6
+          "prev_score": 635.9,
+          "score_delta": 0.0
         },
         {
           "profile_id": 40833,
@@ -6402,8 +6408,8 @@
           "bayes_upset_wr": 45.7,
           "upset_avg_gap": 134.1,
           "stomp_win_rate": 7.1,
-          "prev_score": 542.7,
-          "score_delta": 10.0
+          "prev_score": 552.7,
+          "score_delta": 0.0
         },
         {
           "profile_id": 11710,
@@ -6453,8 +6459,8 @@
           "bayes_upset_wr": 33.9,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 15.8,
-          "prev_score": 519.2,
-          "score_delta": -29.7
+          "prev_score": 489.5,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -6521,8 +6527,8 @@
         "belt_status": "defended",
         "streak_weeks": 4,
         "prev_champion_alias": "Tokai Teio",
-        "prev_score": 560.7,
-        "score_delta": -0.7
+        "prev_score": 560.0,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 21206,
@@ -6572,8 +6578,8 @@
         "bayes_upset_wr": 36.7,
         "upset_avg_gap": 0.0,
         "stomp_win_rate": 35.2,
-        "prev_score": 533.6,
-        "score_delta": 2.9
+        "prev_score": 536.5,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -6627,8 +6633,8 @@
           "belt_status": "defended",
           "streak_weeks": 4,
           "prev_champion_alias": "Tokai Teio",
-          "prev_score": 560.7,
-          "score_delta": -0.7
+          "prev_score": 560.0,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -6678,8 +6684,8 @@
           "bayes_upset_wr": 36.7,
           "upset_avg_gap": 0.0,
           "stomp_win_rate": 35.2,
-          "prev_score": 533.6,
-          "score_delta": 2.9
+          "prev_score": 536.5,
+          "score_delta": 0.0
         },
         {
           "profile_id": 40833,
@@ -6729,8 +6735,8 @@
           "bayes_upset_wr": 45.7,
           "upset_avg_gap": 134.1,
           "stomp_win_rate": 7.1,
-          "prev_score": 486.2,
-          "score_delta": 10.0
+          "prev_score": 496.2,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -6797,8 +6803,8 @@
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "Correia",
-        "prev_score": 475.4,
-        "score_delta": -0.6
+        "prev_score": 474.8,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 1178218,
@@ -6848,8 +6854,8 @@
         "bayes_upset_wr": 41.3,
         "upset_avg_gap": 81.9,
         "stomp_win_rate": 18.6,
-        "prev_score": 447.8,
-        "score_delta": 1.7
+        "prev_score": 449.5,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -6903,8 +6909,8 @@
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "Correia",
-          "prev_score": 475.4,
-          "score_delta": -0.6
+          "prev_score": 474.8,
+          "score_delta": 0.0
         },
         {
           "profile_id": 1178218,
@@ -6954,8 +6960,8 @@
           "bayes_upset_wr": 41.3,
           "upset_avg_gap": 81.9,
           "stomp_win_rate": 18.6,
-          "prev_score": 447.8,
-          "score_delta": 1.7
+          "prev_score": 449.5,
+          "score_delta": 0.0
         },
         {
           "profile_id": 21206,
@@ -7004,7 +7010,9 @@
           "upset_win_rate": 0.0,
           "bayes_upset_wr": 36.7,
           "upset_avg_gap": 0.0,
-          "stomp_win_rate": 35.2
+          "stomp_win_rate": 35.2,
+          "prev_score": 447.5,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "new",
@@ -7071,8 +7079,8 @@
         "belt_status": "defended",
         "streak_weeks": 5,
         "prev_champion_alias": "General Winter",
-        "prev_score": 579.0,
-        "score_delta": -0.7
+        "prev_score": 578.3,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 639157,
@@ -7122,8 +7130,8 @@
         "bayes_upset_wr": 27.6,
         "upset_avg_gap": 66.4,
         "stomp_win_rate": 53.0,
-        "prev_score": 481.3,
-        "score_delta": 0.9
+        "prev_score": 482.2,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -7177,8 +7185,8 @@
           "belt_status": "defended",
           "streak_weeks": 5,
           "prev_champion_alias": "General Winter",
-          "prev_score": 579.0,
-          "score_delta": -0.7
+          "prev_score": 578.3,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -7228,8 +7236,8 @@
           "bayes_upset_wr": 27.6,
           "upset_avg_gap": 66.4,
           "stomp_win_rate": 53.0,
-          "prev_score": 481.3,
-          "score_delta": 0.9
+          "prev_score": 482.2,
+          "score_delta": 0.0
         },
         {
           "profile_id": 462597,
@@ -7279,8 +7287,8 @@
           "bayes_upset_wr": 45.7,
           "upset_avg_gap": 139.0,
           "stomp_win_rate": 16.7,
-          "prev_score": 458.7,
-          "score_delta": -8.3
+          "prev_score": 450.4,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -7347,8 +7355,8 @@
         "belt_status": "defended",
         "streak_weeks": 2,
         "prev_champion_alias": "Itaperuna",
-        "prev_score": 512.3,
-        "score_delta": 1.7
+        "prev_score": 514.0,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 639157,
@@ -7398,8 +7406,8 @@
         "bayes_upset_wr": 27.6,
         "upset_avg_gap": 66.4,
         "stomp_win_rate": 53.0,
-        "prev_score": 483.3,
-        "score_delta": 0.9
+        "prev_score": 484.2,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -7453,8 +7461,8 @@
           "belt_status": "defended",
           "streak_weeks": 2,
           "prev_champion_alias": "Itaperuna",
-          "prev_score": 512.3,
-          "score_delta": 1.7
+          "prev_score": 514.0,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -7504,8 +7512,8 @@
           "bayes_upset_wr": 27.6,
           "upset_avg_gap": 66.4,
           "stomp_win_rate": 53.0,
-          "prev_score": 483.3,
-          "score_delta": 0.9
+          "prev_score": 484.2,
+          "score_delta": 0.0
         },
         {
           "profile_id": 79327,
@@ -7555,8 +7563,8 @@
           "bayes_upset_wr": 38.1,
           "upset_avg_gap": 67.9,
           "stomp_win_rate": 52.5,
-          "prev_score": 441.1,
-          "score_delta": -0.7
+          "prev_score": 440.4,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "defended",
@@ -7623,8 +7631,8 @@
         "belt_status": "new",
         "streak_weeks": 1,
         "prev_champion_alias": "Itaperuna",
-        "prev_score": 529.5,
-        "score_delta": 2.8
+        "prev_score": 532.3,
+        "score_delta": 0.0
       },
       "runner_up": {
         "profile_id": 639157,
@@ -7674,8 +7682,8 @@
         "bayes_upset_wr": 27.6,
         "upset_avg_gap": 66.4,
         "stomp_win_rate": 53.0,
-        "prev_score": 530.1,
-        "score_delta": 1.0
+        "prev_score": 531.1,
+        "score_delta": 0.0
       },
       "top3": [
         {
@@ -7729,8 +7737,8 @@
           "belt_status": "new",
           "streak_weeks": 1,
           "prev_champion_alias": "Itaperuna",
-          "prev_score": 529.5,
-          "score_delta": 2.8
+          "prev_score": 532.3,
+          "score_delta": 0.0
         },
         {
           "profile_id": 639157,
@@ -7780,8 +7788,8 @@
           "bayes_upset_wr": 27.6,
           "upset_avg_gap": 66.4,
           "stomp_win_rate": 53.0,
-          "prev_score": 530.1,
-          "score_delta": 1.0
+          "prev_score": 531.1,
+          "score_delta": 0.0
         },
         {
           "profile_id": 79327,
@@ -7831,8 +7839,8 @@
           "bayes_upset_wr": 38.1,
           "upset_avg_gap": 67.9,
           "stomp_win_rate": 52.5,
-          "prev_score": 509.8,
-          "score_delta": -0.7
+          "prev_score": 509.1,
+          "score_delta": 0.0
         }
       ],
       "belt_status": "new",
@@ -7840,6 +7848,7 @@
       "prev_champion_alias": "Itaperuna"
     }
   ],
-  "delta_baseline_updated_at": 1798643031,
-  "delta_baseline_date_brt": "2026-12-30"
+  "anti_carry_version": "v5_calibrated_anticarry",
+  "delta_baseline_updated_at": 1798732824,
+  "delta_baseline_date_brt": "2026-12-31"
 }
