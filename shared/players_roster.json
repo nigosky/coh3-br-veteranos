@@ -352,9 +352,14 @@
                       {
                           "profile_id":  59864,
                           "steam_id":  "76561198123446420",
-                          "original_alias":  "Lion Heart",
+                          "original_alias":  "Lion Heart (Marechal)",
                           "country":  "br",
-                          "in_ranking":  true
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "Lion Heart",
+                                                "Marechal",
+                                                "Lion Heart (Marechal)"
+                                            ]
                       },
                       {
                           "profile_id":  84821,

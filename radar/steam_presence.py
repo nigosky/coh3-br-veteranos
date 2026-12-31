@@ -315,7 +315,12 @@ _FALLBACK_CORE_BR_ROSTER: list[dict[str, Any]] = [
     {"profile_id": 31145, "steam_id": "76561197985268629", "original_alias": "vonMises"},
     {"profile_id": 58737, "steam_id": "76561197993922195", "original_alias": "INFIEL"},
     {"profile_id": 431802, "steam_id": "76561198000099422", "original_alias": "Conflict.BR"},
-    {"profile_id": 59864, "steam_id": "76561198123446420", "original_alias": "Lion Heart"},
+    {
+        "profile_id": 59864,
+        "steam_id": "76561198123446420",
+        "original_alias": "Lion Heart (Marechal)",
+        "known_aliases": ["Lion Heart", "Marechal", "Lion Heart (Marechal)"],
+    },
     {"profile_id": 84821, "steam_id": "76561198076576055", "original_alias": "TJBR"},
     {"profile_id": 99722, "steam_id": "76561198021071716", "original_alias": "MonteiroBR"},
     {"profile_id": 31061, "steam_id": "76561198009056438", "original_alias": "ACB"},
