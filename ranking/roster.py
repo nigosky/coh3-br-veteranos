@@ -101,7 +101,12 @@ CORE_BR_ROSTER: list[dict[str, Any]] = [
         "known_aliases": ["É o Gabe", "Gabe"],
     },
     {"profile_id": 648514, "steam_id": "76561198372757032", "original_alias": "Halokoo"},
-    {"profile_id": 35952, "steam_id": "76561198121484554", "original_alias": "Sauronzinho"},
+    {
+        "profile_id": 35952,
+        "steam_id": "76561198121484554",
+        "original_alias": "Sauronzinho (Stark)",
+        "known_aliases": ["Sauronzinho", "Stark", "Sauronzinho (Stark)"],
+    },
     {"profile_id": 900358, "steam_id": "76561198070545853", "original_alias": "Margheriti"},
     {"profile_id": 691, "steam_id": "76561198001604015", "original_alias": "Vítor"},
     {"profile_id": 944488, "steam_id": "76561198063124280", "original_alias": "gbytes™"},
