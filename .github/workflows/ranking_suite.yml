@@ -86,7 +86,7 @@ jobs:
           echo "Executando Ranking Suite target=${TARGET}"
 
           if [ "${TARGET}" = "ranking" ] || [ "${TARGET}" = "all" ]; then
-            ARGS=()
+            ARGS=(--skip-battlegroups)
             [ "${IN_FORCE}" = "true" ] && ARGS+=(--force)
             [ "${IN_RECREATE}" = "true" ] && ARGS+=(--recreate-message)
             python3 coh3.py ranking "${ARGS[@]}"
