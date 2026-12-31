@@ -22,6 +22,7 @@ from pathlib import Path
 from typing import Any
 
 from anti_carry import (
+    ANTI_CARRY_VERSION,
     KNOWN_SMURF_PIDS,
     MODE_COMBAT_WEIGHT,
     MODE_ELO_OFFSET,
@@ -31,8 +32,8 @@ from anti_carry import (
     UPSET_MIN_ENEMY_ADJ_ELO,
     blend_team_ally_elo_gap,
     build_smurf_owner_maps,
-    compute_2v2_carry_profiles,
     compute_carry_adjustment,
+    compute_team_carry_profiles,
     evaluate_match_ally_carry,
     load_arranged_3v3_4v4_teams,
     resolve_smurf_owner_name,
@@ -1356,6 +1357,14 @@ def compute_battlegroup_champions(
                 ),
                 default=0,
             )
+            peer_2v2_elo = max(
+                (
+                    int(q.get("rating") or 0)
+                    for kq, q in (p.get("queues") or {}).items()
+                    if kq.endswith(":2v2") and int(q.get("games") or 0) >= 8
+                ),
+                default=0,
+            )
 
             if f_adj > 0.0:
                 eff_elo = 0.78 * f_adj + 0.22 * g_adj
@@ -1462,6 +1471,7 @@ def compute_battlegroup_champions(
                 loss_ally_elo_gap=float(c_over.get("loss_ally_elo_gap") or avg_ally_elo_gap),
                 avg_pcap_vs_enemy=float(c_over.get("pcap_vs_enemy") or 1.0),
                 avg_veh_kd=float(c_over.get("veh_kd") or 1.0),
+                peer_2v2_elo=peer_2v2_elo,
             )
             adj_skill_elo = max(800.0, skill_elo - elo_deflation)
             adj_eff_elo = max(800.0, eff_elo - elo_deflation)
@@ -1798,7 +1808,7 @@ def sync_battlegroup_champions(
     )
     arranged_pairs = db.load_arranged_2v2_pairs() if hasattr(db, "load_arranged_2v2_pairs") else []
     arranged_3v4 = load_arranged_3v3_4v4_teams(Path(__file__).resolve().parent)
-    carry_profiles = compute_2v2_carry_profiles(
+    carry_profiles = compute_team_carry_profiles(
         arranged_pairs,
         qualified,
         smurf_owner_map=smurf_owner_map,
@@ -1898,6 +1908,21 @@ def _apply_bg_daily_deltas(
     prev_ts = _parse_report_generated_unix(prev_doc.get("generated_at"))
     today_brt = _brt_date_str(now_ts)
     prev_brt = _brt_date_str(prev_ts)
+    prev_ac_version = str(prev_doc.get("anti_carry_version") or "")
+    if prev_champions and prev_ac_version != ANTI_CARRY_VERSION:
+        # Evita deltas artificiais na primeira rodada semanal após mudança da fórmula Anti-Carry
+        clean_report["delta_baseline_updated_at"] = int(now_ts)
+        clean_report["delta_baseline_date_brt"] = today_brt
+        for entry in clean_report.get("champions") or []:
+            if not isinstance(entry, dict):
+                continue
+            for cand in [entry.get("champion"), entry.get("runner_up"), *(entry.get("top3") or [])]:
+                if not isinstance(cand, dict) or cand.get("score") is None:
+                    continue
+                curr_sc = round(float(cand["score"]), 1)
+                cand["prev_score"] = curr_sc
+                cand["score_delta"] = 0.0
+        return
     baseline_map: dict[str, dict[int, float]] = {}
 
     if prev_brt and prev_brt != today_brt:
@@ -1984,6 +2009,7 @@ def export_battlegroup_champions_files(
     clean_report = json.loads(
         json.dumps({k: v for k, v in report.items() if not str(k).startswith("_")}, ensure_ascii=False)
     )
+    clean_report["anti_carry_version"] = ANTI_CARRY_VERSION
     _apply_bg_daily_deltas(clean_report, json_path, ref_ts)
     atomic_write_text(json_path, json.dumps(clean_report, ensure_ascii=False, indent=2) + "\n")
 

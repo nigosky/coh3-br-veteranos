@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rotina diária de Skill Points, Anti-Carry v4 e deltas (vs. dia BRT anterior) para toda a comunidade BR (ativos e inativos)."""
+"""Rotina diária de Skill Points, Anti-Carry v5 e deltas (vs. dia BRT anterior) para toda a comunidade BR (ativos e inativos)."""
 
 from __future__ import annotations
 
@@ -691,10 +691,10 @@ def build_community_deltas_payload(
     exclude_pids: set[int] | None = None,
     all_br_active_ranks: dict[int, int] | None = None,
 ) -> dict[str, Any]:
-    """Combina o snapshot anterior com o cálculo atual (com Anti-Carry v4) preservando a base BRT.
+    """Combina o snapshot anterior com o cálculo atual (com Anti-Carry v5) preservando a base BRT.
 
     Formato compacto de cada entrada (17 campos) em `by_profile_id`:
-      [0]  curr_sp          (SP final pós Anti-Carry v4)
+      [0]  curr_sp          (SP final pós Anti-Carry v5)
       [1]  prev_sp          (SP base do dia BRT anterior)
       [2]  delta_sp         (variação diária curr_sp - prev_sp)
       [3]  elo_1v1
@@ -750,7 +750,7 @@ def build_community_deltas_payload(
     is_migration = bool(prev_by_pid) and prev_ac_version != ANTI_CARRY_VERSION
 
     if is_migration:
-        # Evita setas vermelhas artificiais no dia de ativação do Anti-Carry v4 para a comunidade
+        # Evita setas artificiais no dia de migração da fórmula Anti-Carry
         baseline_updated_at = now_ts
         baseline_date_brt = today_brt
         is_new_day = False
@@ -807,7 +807,7 @@ def build_community_deltas_payload(
                 team_n=int(tn_map.get(pid, 0)),
             )
 
-    # Preserva apenas entradas v4 válidas ausentes por falha pontual (descarta legado de 7 campos ou excluídos)
+    # Preserva apenas entradas de 17 campos válidas ausentes por falha pontual (descarta legado ou excluídos)
     for pid_key, prev_entry in prev_by_pid.items():
         pid_int = int(pid_key)
         if pid_key in out_map or pid_int in excl_set or pid_int in KNOWN_SMURF_PIDS:
@@ -1092,7 +1092,7 @@ def sync_community_deltas(base_dir: Path, *, now_ts: int | None = None) -> dict[
         json.dumps(cache_doc, ensure_ascii=False, separators=(",", ":")) + "\n",
     )
 
-    # 4) Contexto Anti-Carry v4 unificado (mesmo motor de Veteranos e Battlegroups!)
+    # 4) Contexto Anti-Carry v5 unificado (mesmo motor de Veteranos e Battlegroups!)
     combined_combat_rows, combined_pairs, extra_peer_adj, extra_peer_1v1 = _collect_combined_anticarry_inputs(
         db_combat_rows=db_combat_rows,
         db_pairs_2v2=db_pairs_2v2,
@@ -1110,7 +1110,7 @@ def sync_community_deltas(base_dir: Path, *, now_ts: int | None = None) -> dict[
         now_ts=ref_ts,
     )
 
-    # 5) Calcula Skill Points com Anti-Carry v4 via `compute_unified_skill_ranking` (mesma fórmula oficial!)
+    # 5) Calcula Skill Points com Anti-Carry v5 via `compute_unified_skill_ranking` (mesma fórmula oficial!)
     community_player_list = [players_by_pid[pid] for pid in calibrated_community_pids]
     ranked_entries = compute_unified_skill_ranking(
         community_player_list,
@@ -1183,7 +1183,7 @@ def sync_community_deltas(base_dir: Path, *, now_ts: int | None = None) -> dict[
     )
     changed_cnt = sum(1 for v in payload["by_profile_id"].values() if len(v) >= 3 and v[2] != 0)
     logger.info(
-        "Gravado %s e %s: %d calibrados (%d ativos, %d inativos; %d ajustados pelo Anti-Carry v4, %d c/ telemetria, %d c/ delta != 0, base BRT %s).",
+        "Gravado %s e %s: %d calibrados (%d ativos, %d inativos; %d ajustados pelo Anti-Carry v5, %d c/ telemetria, %d c/ delta != 0, base BRT %s).",
         OUTPUT_FILENAME,
         RELIC_STATS_FILENAME,
         payload["total_tracked"],

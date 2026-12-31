@@ -625,25 +625,6 @@ def compute_team_carry_profiles(
     return out
 
 
-def compute_2v2_carry_profiles(
-    arranged_pairs: list[tuple[int, int, int]],
-    players_by_pid: dict[int, dict[str, Any]],
-    smurf_owner_map: dict[int, int] | None = None,
-    peer_adj_elos: dict[int, float] | None = None,
-    peer_1v1_elos: dict[int, int] | None = None,
-    arranged_teams_3v34v4: list[dict[str, Any]] | None = None,
-) -> dict[int, dict[str, Any]]:
-    """Alias retrocompatível para `compute_team_carry_profiles`."""
-    return compute_team_carry_profiles(
-        arranged_pairs,
-        players_by_pid,
-        smurf_owner_map=smurf_owner_map,
-        peer_adj_elos=peer_adj_elos,
-        peer_1v1_elos=peer_1v1_elos,
-        arranged_teams_3v34v4=arranged_teams_3v34v4,
-    )
-
-
 def compute_carry_adjustment(
     *,
     mode: str,

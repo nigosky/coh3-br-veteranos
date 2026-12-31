@@ -22,7 +22,7 @@ from battlegroup_champions import (
     _display_player_name,
     apply_weekly_belt_tracking,
     build_smurf_owner_maps,
-    compute_2v2_carry_profiles,
+    compute_team_carry_profiles,
     compute_battlegroup_champions,
     compute_battlegroup_champions_digest,
     export_battlegroup_champions_files,
@@ -792,7 +792,7 @@ class TestAutomatchExtractionAndScoring(unittest.TestCase):
             + [(1114404, 500001, 1)] * 10
             + [(1114404, 500001, 0)] * 10
         )
-        carry_profiles = compute_2v2_carry_profiles(arranged_pairs, qualified, smurf_owner_map=smurf_owner_map)
+        carry_profiles = compute_team_carry_profiles(arranged_pairs, qualified, smurf_owner_map=smurf_owner_map)
         self.assertIn(1114404, carry_profiles)
         self.assertAlmostEqual(carry_profiles[1114404]["carry_2v2_share"], 0.60, places=2)
         self.assertEqual(carry_profiles[1114404]["smurf_carry_games"], 10)

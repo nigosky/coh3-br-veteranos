@@ -42,3 +42,6 @@ jobs:
 
       - name: Executar suite completa de testes (Radar + Tracker + Ranking + Scheduler)
         run: python3 coh3.py test all
+
+      - name: Auditoria matematica e invariantes dos rankings (Anti-Carry v5)
+        run: PYTHONPATH="$(pwd)/ranking" python3 ranking/health_check.py --audit-only --data-dir ranking

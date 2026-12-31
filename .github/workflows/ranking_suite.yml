@@ -90,6 +90,7 @@ jobs:
             [ "${IN_FORCE}" = "true" ] && ARGS+=(--force)
             [ "${IN_RECREATE}" = "true" ] && ARGS+=(--recreate-message)
             python3 coh3.py ranking "${ARGS[@]}"
+            PYTHONPATH="$(pwd)/ranking" python3 ranking/health_check.py --audit-only --data-dir ranking
           fi
 
           if [ "${TARGET}" = "boletim" ] || [ "${TARGET}" = "all" ]; then

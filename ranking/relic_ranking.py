@@ -841,14 +841,6 @@ def _load_daily_delta_baseline_state(
     return saved_updated_at, saved_date_brt, baseline, False
 
 
-def _load_daily_delta_baseline(
-    json_path: Path,
-    now_ts: int,
-) -> tuple[int, str, dict[int, tuple[float, int]]]:
-    saved_updated_at, saved_date_brt, baseline, _ = _load_daily_delta_baseline_state(json_path, now_ts)
-    return saved_updated_at, saved_date_brt, baseline
-
-
 def export_unified_skill_ranking(
     entries: list[dict[str, Any]],
     json_path: Path,
