@@ -110,6 +110,7 @@ jobs:
           fi
 
           if [ "${TARGET}" = "portal_routines" ] || [ "${TARGET}" = "all" ]; then
+            PYTHONPATH="$(pwd)" python3 ranking/steam_profiles_sync.py || echo "::warning::steam_profiles_sync falhou"
             PYTHONPATH="$(pwd)" python3 ranking/daily_modes_sync.py || echo "::warning::daily_modes_sync falhou"
             PYTHONPATH="$(pwd)" python3 ranking/community_deltas.py || echo "::warning::community_deltas falhou"
             PYTHONPATH="$(pwd)" python3 ranking/comebacks.py || echo "::warning::comebacks falhou"

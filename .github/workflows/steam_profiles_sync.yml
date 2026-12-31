@@ -1,0 +1,42 @@
+name: Steam Profiles Sync — Avatares e Nicks BR (6 em 6h)
+
+on:
+  schedule:
+    # Varre toda a comunidade BR a cada 6 horas (00:20, 06:20, 12:20, 18:20 UTC)
+    - cron: "20 */6 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: coh3-br-steam-profiles-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-steam-profiles:
+    if: github.repository == 'nigosky/coh3-br-veteranos' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout seguro (SHA imutavel)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Varrer avatares e nicks Steam de toda a comunidade BR
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+          STEAM_WEB_API_KEY: ${{ secrets.STEAM_WEB_API_KEY }}
+        run: |
+          set -euo pipefail
+          PYTHONPATH="$(pwd)" python3 ranking/steam_profiles_sync.py
+
+      - name: Persistir avatars_br.json e sincronizar portal_data
+        uses: ./.github/actions/safe-commit-push
+        with:
+          paths: "ranking/avatars_br.json"
+          commit_message: "chore(portal): atualizar avatares e nomes Steam BR [skip ci]"
+          sync_portal: "true"
