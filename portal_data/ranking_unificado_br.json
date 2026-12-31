@@ -18,8 +18,8 @@
   "active_players": 30,
   "inactive_players": 14,
   "smurf_accounts_count": 8,
-  "delta_baseline_updated_at": 1798730846,
-  "delta_baseline_date_brt": "2026-12-31",
+  "delta_baseline_updated_at": 1798643031,
+  "delta_baseline_date_brt": "2026-12-30",
   "rankings": [
     {
       "profile_id": 639157,
@@ -202,10 +202,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/79327",
       "br_rank": 3,
-      "prev_skill_points": 2403.0,
+      "prev_skill_points": 2407.0,
       "prev_br_rank": 3,
       "rank_delta": 0,
-      "sp_delta": 0.0
+      "sp_delta": -4.0
     },
     {
       "profile_id": 1333418,
@@ -260,10 +260,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/1333418",
       "br_rank": 4,
-      "prev_skill_points": 2237.0,
+      "prev_skill_points": 2239.0,
       "prev_br_rank": 4,
       "rank_delta": 0,
-      "sp_delta": 0.0
+      "sp_delta": -2.0
     },
     {
       "profile_id": 1390350,
@@ -377,8 +377,8 @@
       "coh3stats_url": "https://coh3stats.com/players/991764",
       "br_rank": 6,
       "prev_skill_points": 2089.6,
-      "prev_br_rank": 6,
-      "rank_delta": 0,
+      "prev_br_rank": 7,
+      "rank_delta": 1,
       "sp_delta": 0.0
     },
     {
@@ -438,10 +438,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/366826",
       "br_rank": 7,
-      "prev_skill_points": 2079.2,
-      "prev_br_rank": 7,
-      "rank_delta": 0,
-      "sp_delta": 0.0
+      "prev_skill_points": 2094.6,
+      "prev_br_rank": 6,
+      "rank_delta": -1,
+      "sp_delta": -15.4
     },
     {
       "profile_id": 1088455,
@@ -500,10 +500,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/1088455",
       "br_rank": 8,
-      "prev_skill_points": 1979.9,
-      "prev_br_rank": 8,
-      "rank_delta": 0,
-      "sp_delta": 0.0
+      "prev_skill_points": 1947.3,
+      "prev_br_rank": 9,
+      "rank_delta": 1,
+      "sp_delta": 32.6
     },
     {
       "profile_id": 1005730,
@@ -558,10 +558,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/1005730",
       "br_rank": 9,
-      "prev_skill_points": 1940.0,
-      "prev_br_rank": 9,
-      "rank_delta": 0,
-      "sp_delta": 0.0
+      "prev_skill_points": 1960.9,
+      "prev_br_rank": 8,
+      "rank_delta": -1,
+      "sp_delta": -20.9
     },
     {
       "profile_id": 31145,
@@ -682,10 +682,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/900358",
       "br_rank": 11,
-      "prev_skill_points": 1910.5,
+      "prev_skill_points": 1918.2,
       "prev_br_rank": 11,
       "rank_delta": 0,
-      "sp_delta": 0.0
+      "sp_delta": -7.7
     },
     {
       "profile_id": 1114404,
@@ -744,10 +744,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/1114404",
       "br_rank": 12,
-      "prev_skill_points": 1825.1,
+      "prev_skill_points": 1828.0,
       "prev_br_rank": 12,
       "rank_delta": 0,
-      "sp_delta": 0.0
+      "sp_delta": -2.9
     },
     {
       "profile_id": 55693,
@@ -806,10 +806,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/55693",
       "br_rank": 13,
-      "prev_skill_points": 1702.8,
+      "prev_skill_points": 1694.9,
       "prev_br_rank": 13,
       "rank_delta": 0,
-      "sp_delta": 0.0
+      "sp_delta": 7.9
     },
     {
       "profile_id": 735940,
@@ -930,10 +930,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/110078",
       "br_rank": 15,
-      "prev_skill_points": 1607.3,
+      "prev_skill_points": 1602.8,
       "prev_br_rank": 15,
       "rank_delta": 0,
-      "sp_delta": 0.0
+      "sp_delta": 4.5
     },
     {
       "profile_id": 6557,
@@ -1174,10 +1174,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/26910",
       "br_rank": 19,
-      "prev_skill_points": 1411.0,
+      "prev_skill_points": 1401.5,
       "prev_br_rank": 19,
       "rank_delta": 0,
-      "sp_delta": 0.0
+      "sp_delta": 9.5
     },
     {
       "profile_id": 35952,
@@ -1236,10 +1236,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/35952",
       "br_rank": 20,
-      "prev_skill_points": 1410.3,
-      "prev_br_rank": 20,
-      "rank_delta": 0,
-      "sp_delta": 0.0
+      "prev_skill_points": 1413.1,
+      "prev_br_rank": 33,
+      "rank_delta": 13,
+      "sp_delta": -2.8
     },
     {
       "profile_id": 1487738,
@@ -1287,8 +1287,8 @@
       "coh3stats_url": "https://coh3stats.com/players/1487738",
       "br_rank": 21,
       "prev_skill_points": 1338.0,
-      "prev_br_rank": 21,
-      "rank_delta": 0,
+      "prev_br_rank": 20,
+      "rank_delta": -1,
       "sp_delta": 0.0
     },
     {
@@ -1348,10 +1348,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/648514",
       "br_rank": 22,
-      "prev_skill_points": 1321.5,
-      "prev_br_rank": 22,
-      "rank_delta": 0,
-      "sp_delta": 0.0
+      "prev_skill_points": 1316.7,
+      "prev_br_rank": 21,
+      "rank_delta": -1,
+      "sp_delta": 4.8
     },
     {
       "profile_id": 1226910,
@@ -1407,8 +1407,8 @@
       "coh3stats_url": "https://coh3stats.com/players/1226910",
       "br_rank": 23,
       "prev_skill_points": 1311.5,
-      "prev_br_rank": 23,
-      "rank_delta": 0,
+      "prev_br_rank": 22,
+      "rank_delta": -1,
       "sp_delta": 0.0
     },
     {
@@ -1468,10 +1468,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/559962",
       "br_rank": 24,
-      "prev_skill_points": 1288.1,
-      "prev_br_rank": 24,
-      "rank_delta": 0,
-      "sp_delta": 0.0
+      "prev_skill_points": 1282.3,
+      "prev_br_rank": 23,
+      "rank_delta": -1,
+      "sp_delta": 5.8
     },
     {
       "profile_id": 1282592,
@@ -1530,10 +1530,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/1282592",
       "br_rank": 25,
-      "prev_skill_points": 1258.8,
-      "prev_br_rank": 25,
-      "rank_delta": 0,
-      "sp_delta": 0.0
+      "prev_skill_points": 1260.9,
+      "prev_br_rank": 24,
+      "rank_delta": -1,
+      "sp_delta": -2.1
     },
     {
       "profile_id": 59864,
@@ -1592,10 +1592,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/59864",
       "br_rank": 26,
-      "prev_skill_points": 1232.7,
-      "prev_br_rank": 26,
-      "rank_delta": 0,
-      "sp_delta": 0.0
+      "prev_skill_points": 1233.5,
+      "prev_br_rank": 25,
+      "rank_delta": -1,
+      "sp_delta": -0.8
     },
     {
       "profile_id": 1143262,
@@ -1712,10 +1712,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/944488",
       "br_rank": 28,
-      "prev_skill_points": 1141.5,
-      "prev_br_rank": 28,
-      "rank_delta": 0,
-      "sp_delta": 0.0
+      "prev_skill_points": 1193.4,
+      "prev_br_rank": 26,
+      "rank_delta": -2,
+      "sp_delta": -51.9
     },
     {
       "profile_id": 337051,
@@ -1774,10 +1774,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/337051",
       "br_rank": 29,
-      "prev_skill_points": 1134.5,
-      "prev_br_rank": 29,
-      "rank_delta": 0,
-      "sp_delta": 0.0
+      "prev_skill_points": 1144.8,
+      "prev_br_rank": 28,
+      "rank_delta": -1,
+      "sp_delta": -10.3
     },
     {
       "profile_id": 1097608,
@@ -1836,10 +1836,10 @@
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/1097608",
       "br_rank": 30,
-      "prev_skill_points": 844.1,
-      "prev_br_rank": 30,
-      "rank_delta": 0,
-      "sp_delta": 0.0
+      "prev_skill_points": 846.1,
+      "prev_br_rank": 29,
+      "rank_delta": -1,
+      "sp_delta": -2.0
     },
     {
       "profile_id": 691,
@@ -1899,8 +1899,8 @@
       "coh3stats_url": "https://coh3stats.com/players/691",
       "br_rank": 31,
       "prev_skill_points": 2352.9,
-      "prev_br_rank": 31,
-      "rank_delta": 0,
+      "prev_br_rank": 30,
+      "rank_delta": -1,
       "sp_delta": 0.0
     },
     {
@@ -1961,8 +1961,8 @@
       "coh3stats_url": "https://coh3stats.com/players/153969",
       "br_rank": 32,
       "prev_skill_points": 1499.3,
-      "prev_br_rank": 32,
-      "rank_delta": 0,
+      "prev_br_rank": 31,
+      "rank_delta": -1,
       "sp_delta": 0.0
     },
     {
@@ -2011,8 +2011,8 @@
       "coh3stats_url": "https://coh3stats.com/players/1423426",
       "br_rank": 33,
       "prev_skill_points": 1462.0,
-      "prev_br_rank": 33,
-      "rank_delta": 0,
+      "prev_br_rank": 32,
+      "rank_delta": -1,
       "sp_delta": 0.0
     },
     {
@@ -2231,8 +2231,8 @@
       "coh3stats_url": "https://coh3stats.com/players/58737",
       "br_rank": 37,
       "prev_skill_points": 1091.6,
-      "prev_br_rank": 37,
-      "rank_delta": 0,
+      "prev_br_rank": 39,
+      "rank_delta": 2,
       "sp_delta": 0.0
     },
     {
@@ -2284,10 +2284,10 @@
       "inactive_fallback": true,
       "coh3stats_url": "https://coh3stats.com/players/737235",
       "br_rank": 38,
-      "prev_skill_points": 1091.0,
-      "prev_br_rank": 38,
-      "rank_delta": 0,
-      "sp_delta": 0.0
+      "prev_skill_points": 1117.7,
+      "prev_br_rank": 37,
+      "rank_delta": -1,
+      "sp_delta": -26.7
     },
     {
       "profile_id": 1119784,
@@ -2342,10 +2342,10 @@
       "inactive_fallback": true,
       "coh3stats_url": "https://coh3stats.com/players/1119784",
       "br_rank": 39,
-      "prev_skill_points": 1088.1,
-      "prev_br_rank": 39,
-      "rank_delta": 0,
-      "sp_delta": 0.0
+      "prev_skill_points": 1114.8,
+      "prev_br_rank": 38,
+      "rank_delta": -1,
+      "sp_delta": -26.7
     },
     {
       "profile_id": 84821,
@@ -2462,10 +2462,10 @@
       "inactive_fallback": true,
       "coh3stats_url": "https://coh3stats.com/players/31061",
       "br_rank": 41,
-      "prev_skill_points": 1000.0,
+      "prev_skill_points": 1013.2,
       "prev_br_rank": 41,
       "rank_delta": 0,
-      "sp_delta": 0.0
+      "sp_delta": -13.2
     },
     {
       "profile_id": 557890,
