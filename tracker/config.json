@@ -81,8 +81,8 @@
     },
     {
       "profile_id": 35952,
-      "alias": "Sauronzinho",
-      "original_alias": "Sauronzinho",
+      "alias": "Sauronzinho (Stark)",
+      "original_alias": "Sauronzinho (Stark)",
       "steam_id": "76561198121484554",
       "placements": [
         "#84 1v1 (média 1156.0) ⭐",
@@ -589,9 +589,14 @@
     {
       "profile_id": 35952,
       "steam_id": "76561198121484554",
-      "original_alias": "Sauronzinho",
-      "alias": "Sauronzinho",
-      "is_core_roster": true
+      "original_alias": "Sauronzinho (Stark)",
+      "alias": "Sauronzinho (Stark)",
+      "is_core_roster": true,
+      "known_aliases": [
+        "Sauronzinho",
+        "Stark",
+        "Sauronzinho (Stark)"
+      ]
     },
     {
       "profile_id": 900358,
