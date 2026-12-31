@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798730446,
+  "updated_at": 1798730846,
   "methodology": "unified_skill_points_anchor_plus_secondary_bonus_no_smurf_merge",
   "anti_carry_version": "v5_calibrated_anticarry",
   "anti_carry_adjusted_players": 19,
@@ -155,24 +155,24 @@
       "is_smurf": false,
       "country": "br",
       "is_expat": false,
-      "skill_points": 2407.0,
-      "raw_skill_points": 2407.0,
+      "skill_points": 2403.0,
+      "raw_skill_points": 2403.0,
       "carry_mult": 1.0,
       "carry_risk": 0.0,
       "carry_sp_delta": 0.0,
       "carry_2v2_share": 0.0,
       "avg_ally_elo_gap": -125.2,
       "anchor_mode": "1v1",
-      "anchor_score": 2102.0,
+      "anchor_score": 2098.0,
       "bonus_score": 305.0,
       "mode_max_elos": {
-        "1v1": 1551,
+        "1v1": 1549,
         "2v2": 1653,
         "3v3": 1507,
         "4v4": 1547
       },
       "mode_effective_elos": {
-        "1v1": 1551.0,
+        "1v1": 1549.0,
         "2v2": 1653.0,
         "3v3": 1507.0,
         "4v4": 1547.0
@@ -184,7 +184,7 @@
         "4v4": "american"
       },
       "mode_weighted_scores": {
-        "1v1": 2102.0,
+        "1v1": 2098.0,
         "2v2": 1979.5,
         "3v3": 1507.0,
         "4v4": 1547.0
@@ -205,7 +205,7 @@
       "prev_skill_points": 2407.0,
       "prev_br_rank": 3,
       "rank_delta": 0,
-      "sp_delta": 0.0
+      "sp_delta": -4.0
     },
     {
       "profile_id": 1333418,
@@ -508,7 +508,7 @@
     {
       "profile_id": 1005730,
       "alias": "arc",
-      "current_alias": "xenojdsh",
+      "current_alias": "MATADOR DO BISHOP MALUCO",
       "original_alias": "arc",
       "steam_id": "76561199791811246",
       "smurf_of": "",
@@ -883,8 +883,8 @@
       "is_smurf": false,
       "country": "br",
       "is_expat": false,
-      "skill_points": 1603.1,
-      "raw_skill_points": 1603.1,
+      "skill_points": 1607.3,
+      "raw_skill_points": 1607.3,
       "carry_mult": 0.9214,
       "carry_risk": 0.357,
       "carry_sp_delta": 0.0,
@@ -892,16 +892,16 @@
       "avg_ally_elo_gap": 32.8,
       "anchor_mode": "1v1",
       "anchor_score": 1522.0,
-      "bonus_score": 81.1,
+      "bonus_score": 85.3,
       "mode_max_elos": {
         "1v1": 1261,
-        "2v2": 1177,
+        "2v2": 1196,
         "3v3": 1222,
         "4v4": 1053
       },
       "mode_effective_elos": {
         "1v1": 1261.0,
-        "2v2": 1177.0,
+        "2v2": 1196.0,
         "3v3": 1222.0,
         "4v4": 1053.0
       },
@@ -913,18 +913,18 @@
       },
       "mode_weighted_scores": {
         "1v1": 1522.0,
-        "2v2": 1265.5,
+        "2v2": 1294.0,
         "3v3": 1222.0,
         "4v4": 1053.0
       },
       "valid_modes_count": 4,
       "max_elo": 1261,
-      "streak": 3,
-      "wins": 4136,
+      "streak": 4,
+      "wins": 4137,
       "losses": 3966,
-      "total": 8102,
+      "total": 8103,
       "ratio": 51,
-      "last_match_date": 1798724469,
+      "last_match_date": 1798730633,
       "is_custom": true,
       "is_br_roster": true,
       "inactive_fallback": false,
@@ -933,7 +933,7 @@
       "prev_skill_points": 1602.8,
       "prev_br_rank": 15,
       "rank_delta": 0,
-      "sp_delta": 0.3
+      "sp_delta": 4.5
     },
     {
       "profile_id": 6557,

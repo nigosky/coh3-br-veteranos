@@ -1,7 +1,7 @@
 br_rank,is_monitored,inactive_fallback,smurf_of,profile_id,steam_id,original_alias,display_alias,skill_points,raw_skill_points,carry_mult,carry_sp_delta,carry_2v2_pct,ally_elo_gap,anchor_mode,anchor_score,bonus_score,elo_1v1,elo_2v2,elo_3v3,elo_4v4,wins,losses,ratio,total,last_match_date,coh3stats_url
 1,sim,nao,,639157,76561197979883434,Itaperuna,Itaperuna,2528.0,2528.0,1.0,0.0,0.0,204.3,1v1,2228.0,300.0,1614,1634,1562,1487,2244,1425,61,3669,1798505245,https://coh3stats.com/players/639157
 2,sim,nao,,21206,76561198061434984,hjax,hjax,2433.8,2433.8,1.0,0.0,0.0,-245.6,1v1,2146.0,287.8,1573,1627,1466,1512,1054,650,62,1704,1797779220,https://coh3stats.com/players/21206
-3,sim,nao,,79327,76561197963172584,Chacineiro,Chacineiro,2407.0,2407.0,1.0,0.0,0.0,-125.2,1v1,2102.0,305.0,1551,1653,1507,1547,1132,692,62,1824,1798495098,https://coh3stats.com/players/79327
+3,sim,nao,,79327,76561197963172584,Chacineiro,Chacineiro,2403.0,2403.0,1.0,0.0,0.0,-125.2,1v1,2098.0,305.0,1549,1653,1507,1547,1132,692,62,1824,1798495098,https://coh3stats.com/players/79327
 4,sim,nao,Chacineiro,1333418,76561198698969876,Charles Bronson (Smurf: Chacineiro),Charles Bronson (Smurf: Chacineiro),2237.0,2237.0,1.0,0.0,0.0,-125.2,1v1,2070.0,167.0,1535,1561,1272,,175,49,78,224,1798544850,https://coh3stats.com/players/1333418
 5,sim,nao,Chacineiro,1390350,76561198089278659,TearsInTheRain (Smurf: Chacineiro),TearsInTheRain (Smurf: Chacineiro)* (Armeegruppe Steiner),2200.7,2200.7,1.0,0.0,0.0,-125.2,1v1,2124.0,76.7,1562,1341,,,109,29,79,138,1798379132,https://coh3stats.com/players/1390350
 6,sim,nao,,991764,76561198115923932,SaNgar [BR],SaNgar [BR],2089.6,2089.6,1.0,0.0,0.0,-71.4,1v1,1898.0,191.6,1449,1515,1313,1192,912,706,56,1618,1798665844,https://coh3stats.com/players/991764
@@ -13,7 +13,7 @@ br_rank,is_monitored,inactive_fallback,smurf_of,profile_id,steam_id,original_ali
 12,sim,nao,,1114404,76561198024118058,Vikitor,Vikitor,1825.1,1941.8,0.838,-116.7,55.0,88.8,2v2,1642.3,182.8,1314,1506,1364,1227,688,454,60,1142,1797973896,https://coh3stats.com/players/1114404
 13,sim,nao,,55693,76561197996817129,Alface aka BinhoBiceps,Alface aka BinhoBiceps,1702.8,1794.4,0.8951,-91.6,40.3,-70.3,2v2,1527.1,175.7,1212,1401,1439,1423,1215,1030,54,2245,1798690771,https://coh3stats.com/players/55693
 14,sim,nao,,735940,76561198034510845,Jimmy Duelista,Jimmy Duelista,1691.6,1691.6,0.8809,0.0,52.0,50.2,1v1,1602.0,89.6,1301,1125,1205,1205,977,904,52,1881,1798681513,https://coh3stats.com/players/735940
-15,sim,nao,,110078,76561198024839791,Bineto,Bineto,1603.1,1603.1,0.9214,0.0,36.1,32.8,1v1,1522.0,81.1,1261,1177,1222,1053,4136,3966,51,8102,1798724469,https://coh3stats.com/players/110078
+15,sim,nao,,110078,76561198024839791,Bineto,Bineto,1607.3,1607.3,0.9214,0.0,36.1,32.8,1v1,1522.0,85.3,1261,1196,1222,1053,4137,3966,51,8103,1798730633,https://coh3stats.com/players/110078
 16,sim,nao,,6557,76561198135142137,Dragoness,Dragoness,1538.8,1716.5,0.8639,-177.7,84.9,22.9,3v3,1400.3,138.5,1116,1276,1547,1484,2301,2115,52,4416,1798514992,https://coh3stats.com/players/6557
 17,sim,nao,,32922,76561197986271242,Showtaro,Showtaro,1509.1,1684.3,0.8772,-175.2,89.5,-7.6,2v2,1402.3,106.8,1054,1363,1351,1473,688,518,57,1206,1797797759,https://coh3stats.com/players/32922
 18,sim,nao,,1022333,76561198264285149,gaules,gaules,1456.1,1456.1,1.0,0.0,3.5,-51.3,3v3,1396.0,60.1,,1173,1396,1141,1462,1367,52,2829,1798605770,https://coh3stats.com/players/1022333
