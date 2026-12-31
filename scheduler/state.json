@@ -1,13 +1,13 @@
 {
-  "last_checked_ts": 1798672738,
-  "last_dispatch_ts": 1798672738,
+  "last_checked_ts": 1798676441,
+  "last_dispatch_ts": 1798676441,
   "last_full_stat_audit_ts": 1798634619,
   "last_ranking_bg_slot": "2026-W52",
   "last_ranking_daily_date": "2026-12-30",
   "last_ranking_slot": "2026-12-30-00",
   "last_weekly_summary_iso_week": "2026-W53",
-  "pending_bg_followup_due_ts": 1798674238,
-  "pending_bg_followup_match_id": 96291777,
+  "pending_bg_followup_due_ts": 1798677941,
+  "pending_bg_followup_match_id": 96294633,
   "pending_bg_followup_wave": 2,
   "players": {
     "1005730": {
@@ -31,9 +31,9 @@
       "max_stat_lmd": 1797141304
     },
     "110078": {
-      "max_completion_time": 1798672322,
-      "max_match_id": 96291429,
-      "max_stat_lmd": 1798672322
+      "max_completion_time": 1798675938,
+      "max_match_id": 96294633,
+      "max_stat_lmd": 1798675938
     },
     "1114404": {
       "max_completion_time": 1797973897,
@@ -61,9 +61,9 @@
       "max_stat_lmd": 1798664201
     },
     "1282592": {
-      "max_completion_time": 1798671218,
-      "max_match_id": 96291304,
-      "max_stat_lmd": 1798671218
+      "max_completion_time": 1798675251,
+      "max_match_id": 96295005,
+      "max_stat_lmd": 1798675251
     },
     "1333418": {
       "max_completion_time": 1798544850,
@@ -131,9 +131,9 @@
       "max_stat_lmd": 1794450126
     },
     "366826": {
-      "max_completion_time": 1798672179,
-      "max_match_id": 96291777,
-      "max_stat_lmd": 1798672179
+      "max_completion_time": 1798674212,
+      "max_match_id": 96293681,
+      "max_stat_lmd": 1798674212
     },
     "431802": {
       "max_completion_time": 1788390907,
@@ -141,9 +141,9 @@
       "max_stat_lmd": 1788390907
     },
     "55693": {
-      "max_completion_time": 1798671218,
-      "max_match_id": 96291304,
-      "max_stat_lmd": 1798671218
+      "max_completion_time": 1798675251,
+      "max_match_id": 96295005,
+      "max_stat_lmd": 1798675251
     },
     "557890": {
       "max_completion_time": 1794083736,
@@ -242,11 +242,11 @@
     }
   },
   "radar_coh3_pids": [
-    26910,
     55693,
+    110078,
     366826,
     1282592
   ],
-  "radar_last_sync_ts": 1798672663,
+  "radar_last_sync_ts": 1798676391,
   "schema_version": 2
 }
