@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798730186,
+  "updated_at": 1798730446,
   "methodology": "unified_skill_points_anchor_plus_secondary_bonus_no_smurf_merge",
   "anti_carry_version": "v5_calibrated_anticarry",
   "anti_carry_adjusted_players": 19,
@@ -1181,9 +1181,9 @@
     },
     {
       "profile_id": 35952,
-      "alias": "Sauronzinho",
+      "alias": "Sauronzinho (Stark)",
       "current_alias": "Sauronzinho",
-      "original_alias": "Sauronzinho",
+      "original_alias": "Sauronzinho (Stark)",
       "steam_id": "76561198121484554",
       "smurf_of": "",
       "is_smurf": false,

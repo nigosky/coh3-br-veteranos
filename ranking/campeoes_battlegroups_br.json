@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:16:25.901481+00:00",
+  "generated_at": "2026-12-31T15:20:45.727115+00:00",
   "candidates_evaluated": 103,
   "total_battlegroups": 28,
   "title_tally": [
@@ -7248,7 +7248,7 @@
           "cohdb_rating": 1458,
           "avg_enemy_adj_elo": 1262.5,
           "days_inactive_fac": 49,
-          "activity_mult": 0.9941,
+          "activity_mult": 0.994,
           "carry_mult": 1.0,
           "carry_risk": 0.0,
           "carry_2v2_share": 1.6,
