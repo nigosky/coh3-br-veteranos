@@ -366,8 +366,8 @@
     },
     {
       "profile_id": 59864,
-      "alias": "Lion Heart",
-      "original_alias": "Lion Heart",
+      "alias": "Lion Heart (Marechal)",
+      "original_alias": "Lion Heart (Marechal)",
       "steam_id": "76561198123446420",
       "placements": [
         "#94 1v1 (média 1006.5) ⭐",
@@ -782,9 +782,14 @@
     {
       "profile_id": 59864,
       "steam_id": "76561198123446420",
-      "original_alias": "Lion Heart",
-      "alias": "Lion Heart",
-      "is_core_roster": true
+      "original_alias": "Lion Heart (Marechal)",
+      "alias": "Lion Heart (Marechal)",
+      "is_core_roster": true,
+      "known_aliases": [
+        "Lion Heart",
+        "Marechal",
+        "Lion Heart (Marechal)"
+      ]
     },
     {
       "profile_id": 84821,
