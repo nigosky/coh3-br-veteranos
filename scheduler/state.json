@@ -1,13 +1,13 @@
 {
-  "last_checked_ts": 1798676441,
-  "last_dispatch_ts": 1798676441,
+  "last_checked_ts": 1798680147,
+  "last_dispatch_ts": 1798680147,
   "last_full_stat_audit_ts": 1798634619,
   "last_ranking_bg_slot": "2026-W52",
   "last_ranking_daily_date": "2026-12-30",
   "last_ranking_slot": "2026-12-30-00",
   "last_weekly_summary_iso_week": "2026-W53",
-  "pending_bg_followup_due_ts": 1798677941,
-  "pending_bg_followup_match_id": 96294633,
+  "pending_bg_followup_due_ts": 1798681647,
+  "pending_bg_followup_match_id": 96297861,
   "pending_bg_followup_wave": 2,
   "players": {
     "1005730": {
@@ -56,14 +56,14 @@
       "max_stat_lmd": 1758226952
     },
     "1226910": {
-      "max_completion_time": 1798664200,
-      "max_match_id": 96284178,
-      "max_stat_lmd": 1798664201
+      "max_completion_time": 1798679785,
+      "max_match_id": 96297861,
+      "max_stat_lmd": 1798679785
     },
     "1282592": {
-      "max_completion_time": 1798675251,
-      "max_match_id": 96295005,
-      "max_stat_lmd": 1798675251
+      "max_completion_time": 1798679355,
+      "max_match_id": 96297884,
+      "max_stat_lmd": 1798679355
     },
     "1333418": {
       "max_completion_time": 1798544850,
@@ -186,9 +186,9 @@
       "max_stat_lmd": 1794173117
     },
     "735940": {
-      "max_completion_time": 1798588088,
-      "max_match_id": 96196681,
-      "max_stat_lmd": 1798588088
+      "max_completion_time": 1798678296,
+      "max_match_id": 96296852,
+      "max_stat_lmd": 1798678296
     },
     "737235": {
       "max_completion_time": 1783802508,
@@ -206,9 +206,9 @@
       "max_stat_lmd": 1783991339
     },
     "900358": {
-      "max_completion_time": 1798514993,
-      "max_match_id": 96111162,
-      "max_stat_lmd": 1798514993
+      "max_completion_time": 1798678296,
+      "max_match_id": 96296852,
+      "max_stat_lmd": 1798678296
     },
     "917917": {
       "max_completion_time": 1762021597,
@@ -242,11 +242,11 @@
     }
   },
   "radar_coh3_pids": [
-    55693,
-    110078,
-    366826,
+    735940,
+    900358,
+    1226910,
     1282592
   ],
-  "radar_last_sync_ts": 1798676391,
+  "radar_last_sync_ts": 1798680084,
   "schema_version": 2
 }
