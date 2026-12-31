@@ -14,6 +14,7 @@ Importante:
 
 from __future__ import annotations
 
+import html
 import json
 import logging
 import os
@@ -84,10 +85,10 @@ def sanitize_steam_avatar_url(raw: Any) -> str:
 
 
 def sanitize_steam_personaname(raw: Any) -> str:
-    """Remove caracteres de controle/bidi e colapsa espaços do `personaname` oficial da Steam."""
+    """Decodifica entidades HTML, remove caracteres de controle/bidi e colapsa espaços."""
     if not isinstance(raw, str):
         return ""
-    clean = strip_unsafe_chars(raw)
+    clean = strip_unsafe_chars(html.unescape(raw))
     clean = " ".join(clean.split()).strip()
     if not clean:
         return ""

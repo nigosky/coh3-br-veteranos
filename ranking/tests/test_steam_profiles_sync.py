@@ -27,6 +27,8 @@ class TestSteamProfilesSync(unittest.TestCase):
 
     def test_sanitize_steam_personaname(self) -> None:
         self.assertEqual(sanitize_steam_personaname("  Novo\u202e   Nick\x00  "), "Novo Nick")
+        self.assertEqual(sanitize_steam_personaname("MiiNu &lt;3"), "MiiNu <3")
+        self.assertEqual(sanitize_steam_personaname("A &amp; B &quot;C&quot;"), 'A & B "C"')
         self.assertEqual(len(sanitize_steam_personaname("A" * 120)), 64)
         self.assertEqual(sanitize_steam_personaname("   "), "")
 
