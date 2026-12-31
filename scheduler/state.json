@@ -1,19 +1,19 @@
 {
-  "last_checked_ts": 1798724619,
-  "last_dispatch_ts": 1798724619,
+  "last_checked_ts": 1798728017,
+  "last_dispatch_ts": 1798728017,
   "last_full_stat_audit_ts": 1798722221,
   "last_ranking_bg_slot": "2026-W52",
   "last_ranking_daily_date": "2026-12-31",
   "last_ranking_slot": "2026-12-31-00",
   "last_weekly_summary_iso_week": "2026-W53",
-  "pending_bg_followup_due_ts": 1798724859,
-  "pending_bg_followup_match_id": 96342705,
+  "pending_bg_followup_due_ts": 1798728257,
+  "pending_bg_followup_match_id": 96349712,
   "pending_bg_followup_wave": 1,
   "players": {
     "1005730": {
-      "max_completion_time": 1798724449,
-      "max_match_id": 96342705,
-      "max_stat_lmd": 1798724449
+      "max_completion_time": 1798727910,
+      "max_match_id": 96349712,
+      "max_stat_lmd": 1798727910
     },
     "1022333": {
       "max_completion_time": 1798605771,
@@ -56,14 +56,14 @@
       "max_stat_lmd": 1758226952
     },
     "1226910": {
-      "max_completion_time": 1798684920,
-      "max_match_id": 96300747,
-      "max_stat_lmd": 1798684920
+      "max_completion_time": 1798725749,
+      "max_match_id": 96343443,
+      "max_stat_lmd": 1798725749
     },
     "1282592": {
-      "max_completion_time": 1798724449,
-      "max_match_id": 96342705,
-      "max_stat_lmd": 1798724449
+      "max_completion_time": 1798727910,
+      "max_match_id": 96349712,
+      "max_stat_lmd": 1798727910
     },
     "1333418": {
       "max_completion_time": 1798544850,
@@ -101,9 +101,9 @@
       "max_stat_lmd": 1797779221
     },
     "26910": {
-      "max_completion_time": 1798690771,
-      "max_match_id": 96305471,
-      "max_stat_lmd": 1798690771
+      "max_completion_time": 1798727910,
+      "max_match_id": 96349712,
+      "max_stat_lmd": 1798727910
     },
     "31061": {
       "max_completion_time": 1748181998,
@@ -242,10 +242,13 @@
     }
   },
   "radar_coh3_pids": [
+    26910,
+    58737,
     110078,
     1005730,
+    1226910,
     1282592
   ],
-  "radar_last_sync_ts": 1798724556,
+  "radar_last_sync_ts": 1798727965,
   "schema_version": 2
 }
