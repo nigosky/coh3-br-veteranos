@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798631485,
+  "updated_at": 1798719485,
   "source": "coh3stats_open_data_full_history",
   "mode": "4v4",
   "methodology": "full_history_open_data_br_or_minority_foreign_gt10_no_smurfs_active_30d",
@@ -334,8 +334,8 @@
       "br_rank": 4,
       "prev_avg_elo": 994.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 5,
-      "rank_delta": 1
+      "prev_br_rank": 4,
+      "rank_delta": 0
     },
     {
       "pair_key": "761678_763806_1017708_1456842",
@@ -414,8 +414,8 @@
       "br_rank": 5,
       "prev_avg_elo": 917.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 6,
-      "rank_delta": 1
+      "prev_br_rank": 5,
+      "rank_delta": 0
     },
     {
       "pair_key": "2834_9799_55399_942083",
@@ -494,8 +494,8 @@
       "br_rank": 6,
       "prev_avg_elo": 905.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 7,
-      "rank_delta": 1
+      "prev_br_rank": 6,
+      "rank_delta": 0
     },
     {
       "pair_key": "2834_83351_821542_942083",
@@ -574,8 +574,8 @@
       "br_rank": 7,
       "prev_avg_elo": 904.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 8,
-      "rank_delta": 1
+      "prev_br_rank": 7,
+      "rank_delta": 0
     },
     {
       "pair_key": "2834_24539_31504_821542",
@@ -654,8 +654,8 @@
       "br_rank": 8,
       "prev_avg_elo": 839.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 9,
-      "rank_delta": 1
+      "prev_br_rank": 8,
+      "rank_delta": 0
     },
     {
       "pair_key": "9492_15129_110317_1305454",
@@ -734,8 +734,8 @@
       "br_rank": 9,
       "prev_avg_elo": 799.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 10,
-      "rank_delta": 1
+      "prev_br_rank": 9,
+      "rank_delta": 0
     },
     {
       "pair_key": "2834_9799_744908_942083",
@@ -814,8 +814,8 @@
       "br_rank": 10,
       "prev_avg_elo": 775.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 11,
-      "rank_delta": 1
+      "prev_br_rank": 10,
+      "rank_delta": 0
     },
     {
       "pair_key": "2834_31504_55399_942083",
@@ -894,8 +894,8 @@
       "br_rank": 11,
       "prev_avg_elo": 771.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 12,
-      "rank_delta": 1
+      "prev_br_rank": 11,
+      "rank_delta": 0
     },
     {
       "pair_key": "2834_9799_24539_1209303",
@@ -974,8 +974,8 @@
       "br_rank": 12,
       "prev_avg_elo": 770.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 13,
-      "rank_delta": 1
+      "prev_br_rank": 12,
+      "rank_delta": 0
     },
     {
       "pair_key": "2834_9799_31504_942083",
@@ -1054,8 +1054,8 @@
       "br_rank": 13,
       "prev_avg_elo": 740.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 14,
-      "rank_delta": 1
+      "prev_br_rank": 13,
+      "rank_delta": 0
     },
     {
       "pair_key": "2834_24539_31504_942083",
@@ -1134,8 +1134,8 @@
       "br_rank": 14,
       "prev_avg_elo": 726.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 15,
-      "rank_delta": 1
+      "prev_br_rank": 14,
+      "rank_delta": 0
     },
     {
       "pair_key": "24539_31504_83351_942083",
@@ -1214,8 +1214,8 @@
       "br_rank": 15,
       "prev_avg_elo": 717.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 16,
-      "rank_delta": 1
+      "prev_br_rank": 15,
+      "rank_delta": 0
     },
     {
       "pair_key": "2834_31504_83351_942083",
@@ -1294,10 +1294,10 @@
       "br_rank": 16,
       "prev_avg_elo": 698.0,
       "elo_delta": 0.0,
-      "prev_br_rank": 17,
-      "rank_delta": 1
+      "prev_br_rank": 16,
+      "rank_delta": 0
     }
   ],
-  "delta_baseline_updated_at": 1798547452,
-  "delta_baseline_date_brt": "2026-12-29"
+  "delta_baseline_updated_at": 1798631485,
+  "delta_baseline_date_brt": "2026-12-30"
 }
