@@ -778,31 +778,38 @@ def _brt_date_str(ts: int) -> str:
     return datetime.fromtimestamp(int(ts), tz=_BRT_TZ).strftime("%Y-%m-%d")
 
 
-def _load_daily_delta_baseline(
+def _load_daily_delta_baseline_state(
     json_path: Path,
     now_ts: int,
-) -> tuple[int, str, dict[int, tuple[float, int]]]:
+) -> tuple[int, str, dict[int, tuple[float, int]], bool]:
     """Carrega a referência do dia anterior (BRT) para calcular sp_delta e rank_delta.
 
+    - Se a versão da fórmula Anti-Carry mudou (ex.: v4 -> v5), sinaliza migração
+      para reiniciar a base em cima do cálculo atual e evitar setas artificiais.
     - Se o arquivo existente for de um dia BRT anterior, promove-o como nova base.
     - Se já foi atualizado hoje (execução manual/backup no mesmo dia BRT), preserva
       a base já gravada para não zerar as setas do dia.
     """
     if not json_path.is_file():
-        return 0, "", {}
+        return 0, "", {}, False
     try:
         prev_doc = json.loads(json_path.read_text(encoding="utf-8-sig"))
     except Exception:
-        return 0, "", {}
+        return 0, "", {}, False
     if not isinstance(prev_doc, dict):
-        return 0, "", {}
+        return 0, "", {}, False
 
-    prev_updated_at = int(prev_doc.get("updated_at") or 0)
-    today_brt = _brt_date_str(now_ts)
-    prev_brt = _brt_date_str(prev_updated_at)
     prev_rows = prev_doc.get("rankings")
     if not isinstance(prev_rows, list):
-        return 0, "", {}
+        return 0, "", {}, False
+
+    today_brt = _brt_date_str(now_ts)
+    prev_ac_version = str(prev_doc.get("anti_carry_version") or "")
+    if prev_rows and prev_ac_version != ANTI_CARRY_VERSION:
+        return now_ts, today_brt, {}, True
+
+    prev_updated_at = int(prev_doc.get("updated_at") or 0)
+    prev_brt = _brt_date_str(prev_updated_at)
 
     baseline: dict[int, tuple[float, int]] = {}
     if prev_brt and prev_brt != today_brt:
@@ -816,7 +823,7 @@ def _load_daily_delta_baseline(
             except (KeyError, TypeError, ValueError):
                 continue
             baseline[pid] = (round(sp, 1), rk)
-        return prev_updated_at, prev_brt, baseline
+        return prev_updated_at, prev_brt, baseline, False
 
     # Mesmo dia BRT: preserva a base anterior já registrada
     saved_updated_at = int(prev_doc.get("delta_baseline_updated_at") or 0)
@@ -831,6 +838,14 @@ def _load_daily_delta_baseline(
         except (KeyError, TypeError, ValueError):
             continue
         baseline[pid] = (round(sp, 1), rk)
+    return saved_updated_at, saved_date_brt, baseline, False
+
+
+def _load_daily_delta_baseline(
+    json_path: Path,
+    now_ts: int,
+) -> tuple[int, str, dict[int, tuple[float, int]]]:
+    saved_updated_at, saved_date_brt, baseline, _ = _load_daily_delta_baseline_state(json_path, now_ts)
     return saved_updated_at, saved_date_brt, baseline
 
 
@@ -844,7 +859,9 @@ def export_unified_skill_ranking(
 ) -> list[dict[str, Any]]:
     """Exporta atomicamente o Ranking Unificado BR (Skill Points) em JSON e CSV."""
     now_ts = int(time.time())
-    baseline_updated_at, baseline_date_brt, baseline_map = _load_daily_delta_baseline(json_path, now_ts)
+    baseline_updated_at, baseline_date_brt, baseline_map, is_migration = _load_daily_delta_baseline_state(
+        json_path, now_ts
+    )
 
     custom_ids = {int(cp["profile_id"]) for cp in (custom_players or []) if int(cp.get("profile_id", 0)) > 0}
     custom_sids = {str(cp.get("steam_id") or "") for cp in (custom_players or []) if cp.get("steam_id")}
@@ -863,6 +880,13 @@ def export_unified_skill_ranking(
     for rank_pos, entry in enumerate(filtered, start=1):
         entry["br_rank"] = rank_pos
         pid_int = int(entry["profile_id"])
+        curr_sp = round(float(entry["skill_points"]), 1)
+        if is_migration:
+            entry["prev_skill_points"] = curr_sp
+            entry["prev_br_rank"] = int(rank_pos)
+            entry["rank_delta"] = 0
+            entry["sp_delta"] = 0.0
+            continue
         prev_info = baseline_map.get(pid_int)
         if prev_info is not None:
             prev_sp, prev_rank = prev_info

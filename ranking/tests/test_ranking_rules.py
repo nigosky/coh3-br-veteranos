@@ -617,6 +617,8 @@ class TestUnifiedSkillPointsRules(unittest.TestCase):
             self.assertEqual(top_row["elo_2v2"], "1400")
 
     def test_export_unified_skill_ranking_tracks_daily_deltas_and_preserves_same_day(self) -> None:
+        from anti_carry import ANTI_CARRY_VERSION
+
         base_ranking = compute_unified_skill_ranking(self._sample_players(), custom_ids={101, 102}, only_custom=True)
         prev_day_ts = int(time.time()) - 2 * 86400
         with tempfile.TemporaryDirectory() as td:
@@ -624,6 +626,7 @@ class TestUnifiedSkillPointsRules(unittest.TestCase):
             cpath = Path(td) / "unified.csv"
             seed = {
                 "updated_at": prev_day_ts,
+                "anti_carry_version": ANTI_CARRY_VERSION,
                 "rankings": [
                     {"profile_id": 101, "skill_points": base_ranking[0]["skill_points"] - 12.0, "br_rank": 2},
                     {"profile_id": 102, "skill_points": base_ranking[1]["skill_points"] + 5.0, "br_rank": 1},
@@ -647,6 +650,49 @@ class TestUnifiedSkillPointsRules(unittest.TestCase):
             self.assertEqual(doc2["delta_baseline_updated_at"], prev_day_ts)
             p101_again = next(r for r in doc2["rankings"] if r["profile_id"] == 101)
             self.assertEqual(p101_again["sp_delta"], 12.0)
+
+    def test_export_unified_skill_ranking_resets_deltas_on_anticarry_version_change(self) -> None:
+        from anti_carry import ANTI_CARRY_VERSION
+        from relic_ranking import _brt_date_str
+
+        base_ranking = compute_unified_skill_ranking(self._sample_players(), custom_ids={101, 102}, only_custom=True)
+        prev_day_ts = int(time.time()) - 86400
+        today_brt = _brt_date_str(int(time.time()))
+
+        for old_version in ("v4_shared_anticarry", ""):
+            with tempfile.TemporaryDirectory() as td:
+                jpath = Path(td) / "unified.json"
+                cpath = Path(td) / "unified.csv"
+                seed: dict = {
+                    "updated_at": prev_day_ts,
+                    "delta_baseline_date_brt": _brt_date_str(prev_day_ts),
+                    "rankings": [
+                        {"profile_id": 101, "skill_points": base_ranking[0]["skill_points"] - 5.8, "br_rank": 2},
+                        {"profile_id": 102, "skill_points": base_ranking[1]["skill_points"] + 50.9, "br_rank": 1},
+                    ],
+                }
+                if old_version:
+                    seed["anti_carry_version"] = old_version
+                jpath.write_text(json.dumps(seed), encoding="utf-8")
+
+                export_unified_skill_ranking(base_ranking, jpath, cpath, custom_players=[{"profile_id": 101}, {"profile_id": 102}])
+                doc = json.loads(jpath.read_text(encoding="utf-8"))
+                self.assertEqual(doc["anti_carry_version"], ANTI_CARRY_VERSION)
+                self.assertEqual(doc["delta_baseline_date_brt"], today_brt)
+                for row in doc["rankings"]:
+                    self.assertEqual(row["sp_delta"], 0.0)
+                    self.assertEqual(row["rank_delta"], 0)
+                    self.assertEqual(row["prev_skill_points"], round(float(row["skill_points"]), 1))
+                    self.assertEqual(row["prev_br_rank"], row["br_rank"])
+
+                # Execução seguinte no mesmo dia mantém base v5 limpa e detecta ganho real
+                moved = [dict(r) for r in base_ranking]
+                moved[0]["skill_points"] = round(float(moved[0]["skill_points"]) + 14.0, 1)
+                export_unified_skill_ranking(moved, jpath, cpath, custom_players=[{"profile_id": 101}, {"profile_id": 102}])
+                doc2 = json.loads(jpath.read_text(encoding="utf-8"))
+                self.assertEqual(doc2["delta_baseline_date_brt"], today_brt)
+                p101 = next(r for r in doc2["rankings"] if r["profile_id"] == 101)
+                self.assertEqual(p101["sp_delta"], 14.0)
 
     def test_digests_are_deterministic_and_sensitive(self) -> None:
         r1 = compute_unified_skill_ranking(self._sample_players(), custom_ids={101, 102, 103}, only_custom=True)
