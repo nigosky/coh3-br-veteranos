@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798730832,
+  "updated_at": 1798731675,
   "source": "coh3stats_open_data_matches",
   "mode": "2v2",
   "methodology": "full_history_elo_avg_axis_allies_both_br_min10_total_games_active_only_top32",
@@ -1883,7 +1883,7 @@
         {
           "profile_id": 59864,
           "steam_id": "76561198123446420",
-          "alias": "Lion Heart",
+          "alias": "Lion Heart (Marechal)",
           "current_alias": "Lion Heart",
           "country": "br",
           "is_expat": false,

@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798730846,
+  "updated_at": 1798731699,
   "methodology": "unified_skill_points_anchor_plus_secondary_bonus_no_smurf_merge",
   "anti_carry_version": "v5_calibrated_anticarry",
   "anti_carry_adjusted_players": 19,
@@ -1537,9 +1537,9 @@
     },
     {
       "profile_id": 59864,
-      "alias": "Lion Heart",
+      "alias": "Lion Heart (Marechal)",
       "current_alias": "Lion Heart",
-      "original_alias": "Lion Heart",
+      "original_alias": "Lion Heart (Marechal)",
       "steam_id": "76561198123446420",
       "smurf_of": "",
       "is_smurf": false,
