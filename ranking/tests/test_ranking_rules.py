@@ -921,6 +921,156 @@ class TestUnifiedSkillPointsRules(unittest.TestCase):
             self.assertLess(float(rows_csv["1114404"]["carry_sp_delta"]), -100.0)
             self.assertEqual(float(rows_csv["21206"]["carry_sp_delta"]), 0.0)
 
+    def test_anticarry_v5_all_six_improvements(self) -> None:
+        from anti_carry import (
+            ANTI_CARRY_VERSION,
+            compute_carry_adjustment,
+            compute_team_carry_profiles,
+            evaluate_match_ally_carry,
+            recency_weight,
+            summarize_team_carry_from_rows,
+        )
+
+        self.assertEqual(ANTI_CARRY_VERSION, "v5_calibrated_anticarry")
+
+        # Regra 1: Times arranjados 3v3/4v4 (detecta squad carregado, mas sem falso positivo em gap neutro)
+        p_map = {
+            1: {"profile_id": 1, "alias": "Low", "mode_max_elos": {"3v3": 1150, "4v4": 1220}},
+            2: {"profile_id": 2, "alias": "AceA", "mode_max_elos": {"3v3": 1450, "4v4": 1520}},
+            3: {"profile_id": 3, "alias": "AceB", "mode_max_elos": {"3v3": 1480, "4v4": 1550}},
+            4: {"profile_id": 4, "alias": "Solo4v4", "mode_max_elos": {"4v4": 1500}},
+        }
+        teams_3v4 = [
+            {
+                "mode": "3v3",
+                "total": 20,
+                "has_smurf": False,
+                "players": [{"profile_id": 1}, {"profile_id": 2}, {"profile_id": 3}],
+            }
+        ]
+        tp = compute_team_carry_profiles([], p_map, arranged_teams_3v34v4=teams_3v4)
+        self.assertIn(1, tp)
+        self.assertEqual(tp[1]["tot_3v4"], 20)
+        self.assertGreater(tp[1]["carry_3v4_share"], 0.90)
+        self.assertGreater(tp[1]["avg_3v4_mate_gap"], 200.0)
+        self.assertEqual(tp[2]["carry_3v4_share"], 0.0)
+
+        c_m1, c_d1, c_r1 = compute_carry_adjustment(
+            mode="3v3",
+            eff_elo=1150.0,
+            best_1v1_elo=0,
+            team_n=0,
+            avg_ally_elo_gap=0.0,
+            avg_dmg_vs_ally=1.0,
+            avg_kills_vs_ally=1.0,
+            carried_match_rate=0.0,
+            arr_profile=tp[1],
+        )
+        self.assertLess(c_m1, 1.0)
+        self.assertGreater(c_d1, 40.0)
+        self.assertGreater(c_r1, 0.40)
+
+        # Guarda contra falso positivo para especialista solo 4v4 sem evidência de carry
+        c_m_solo, c_d_solo, c_r_solo = compute_carry_adjustment(
+            mode="4v4",
+            eff_elo=1500.0,
+            best_1v1_elo=0,
+            team_n=10,
+            avg_ally_elo_gap=-82.0,
+            avg_dmg_vs_ally=1.18,
+            avg_kills_vs_ally=1.15,
+            carried_match_rate=0.0,
+            arr_profile=None,
+            peer_2v2_elo=1200,
+        )
+        self.assertEqual((c_m_solo, c_d_solo, c_r_solo), (1.0, 0.0, 0.0))
+
+        # Regra 2: Separação de vitórias vs derrotas (derrotas solo não lavam vitórias carregadas)
+        now_t = 1_800_000_000
+        rows_wash = (
+            [{"profile_id": 10, "mode": "2v2", "won": 1, "ally_elo_gap": 180.0, "dmg_vs_ally": 0.90, "kills_vs_ally": 0.90, "pcap_vs_enemy": 0.95, "veh_kd": 0.95, "carried_match": 1, "completion_ts": now_t - 86400}] * 6
+            + [{"profile_id": 10, "mode": "2v2", "won": 0, "ally_elo_gap": -160.0, "dmg_vs_ally": 0.95, "kills_vs_ally": 0.95, "pcap_vs_enemy": 1.0, "veh_kd": 1.0, "carried_match": 0, "completion_ts": now_t - 86400}] * 6
+        )
+        ts_wash = summarize_team_carry_from_rows(rows_wash, now_ts=now_t)[10]
+        self.assertGreater(ts_wash["win_ally_elo_gap"], 150.0)
+        self.assertLess(ts_wash["loss_ally_elo_gap"], -120.0)
+        _, d_wash, r_wash = compute_carry_adjustment(
+            mode="2v2",
+            eff_elo=1450.0,
+            best_1v1_elo=0,
+            team_n=ts_wash["team_n"],
+            avg_ally_elo_gap=ts_wash["avg_ally_elo_gap"],
+            avg_dmg_vs_ally=ts_wash["avg_dmg_vs_ally"],
+            avg_kills_vs_ally=ts_wash["avg_kills_vs_ally"],
+            carried_match_rate=ts_wash["carried_match_rate"],
+            arr_profile=None,
+            win_team_n=ts_wash["win_team_n"],
+            win_ally_elo_gap=ts_wash["win_ally_elo_gap"],
+            loss_ally_elo_gap=ts_wash["loss_ally_elo_gap"],
+        )
+        self.assertGreater(r_wash, 0.25)
+        self.assertGreater(d_wash, 15.0)
+
+        # Regra 3: Sem 1v1 com alto risco sofre deflação > teto antigo de 85 ELO
+        _, d_no1v1, r_no1v1 = compute_carry_adjustment(
+            mode="4v4",
+            eff_elo=1580.0,
+            best_1v1_elo=0,
+            team_n=20,
+            avg_ally_elo_gap=180.0,
+            avg_dmg_vs_ally=0.78,
+            avg_kills_vs_ally=0.80,
+            carried_match_rate=0.90,
+            arr_profile={"tot_2v2": 50, "carry_2v2_share": 0.70, "smurf_carry_games": 15, "carry_wr_lift": 0.14},
+            peer_2v2_elo=1200,
+        )
+        self.assertGreater(r_no1v1, 0.85)
+        self.assertGreater(d_no1v1, 120.0)
+
+        # Regra 4: Suporte/Controle de mapa (pcap_vs_enemy + veh_kd) protege falso positivo
+        c_m_sup, c_d_sup, _ = compute_carry_adjustment(
+            mode="4v4",
+            eff_elo=1480.0,
+            best_1v1_elo=0,
+            team_n=12,
+            avg_ally_elo_gap=-55.0,
+            avg_dmg_vs_ally=0.92,
+            avg_kills_vs_ally=0.95,
+            carried_match_rate=0.0,
+            arr_profile=None,
+            avg_pcap_vs_enemy=1.40,
+            avg_veh_kd=1.35,
+        )
+        self.assertEqual((c_m_sup, c_d_sup), (1.0, 0.0))
+
+        # Regra 5: Decaimento temporal exponencial (meia-vida = 35 dias)
+        self.assertAlmostEqual(recency_weight(now_t, now_t), 1.0, places=3)
+        self.assertAlmostEqual(recency_weight(now_t - 35 * 86400, now_t), 0.5, places=3)
+        self.assertAlmostEqual(recency_weight(now_t - 70 * 86400, now_t), 0.25, places=3)
+        self.assertEqual(recency_weight(now_t - 300 * 86400, now_t), 0.15)
+        rows_decay = (
+            [{"profile_id": 20, "mode": "2v2", "won": 1, "ally_elo_gap": 200.0, "dmg_vs_ally": 0.85, "kills_vs_ally": 0.85, "carried_match": 1, "completion_ts": now_t - 105 * 86400}] * 2
+            + [{"profile_id": 20, "mode": "2v2", "won": 1, "ally_elo_gap": -20.0, "dmg_vs_ally": 1.15, "kills_vs_ally": 1.10, "carried_match": 0, "completion_ts": now_t - 86400}] * 2
+        )
+        ts_decay = summarize_team_carry_from_rows(rows_decay, now_ts=now_t)[20]
+        self.assertLess(ts_decay["carried_match_rate"], 0.25)
+
+        # Regra 6: Smurf não catalogada (ELO menor mas >=1.45x dano e >=1.45x abates na vitória) não ativa gap negativo
+        gap_s, dmg_s, _, carried_s = evaluate_match_ally_carry(
+            mode="2v2",
+            my_elo=1400.0,
+            my_dmg=10000.0,
+            my_kills=40.0,
+            other_ally_elos=[1250.0],
+            other_ally_dmgs=[16500.0],
+            other_ally_kills=[65.0],
+            won=1,
+            other_ally_stats=[(1250.0, 16500.0, 65.0)],
+        )
+        self.assertEqual(gap_s, 0.0)
+        self.assertLess(dmg_s, 0.70)
+        self.assertEqual(carried_s, 1)
+
 
 if __name__ == "__main__":
     unittest.main()

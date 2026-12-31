@@ -18,6 +18,7 @@ from anti_carry import (
     build_peer_elo_hints_from_combat_rows,
     build_shared_anti_carry_context,
     build_smurf_owner_maps,
+    load_arranged_3v3_4v4_teams,
 )
 from arranged_teams import (
     DEFAULT_BOOTSTRAP_DAYS,
@@ -513,15 +514,18 @@ def run_ranking_sync(
                     redact_secrets(exc),
                 )
 
-        # Sistema Anti-Carry compartilhado (mesmo motor de Battlegroups aplicado ao Ranking Unificado de Veteranos)
+        # Sistema Anti-Carry v5 compartilhado (mesmo motor de Battlegroups aplicado ao Ranking Unificado)
         players_by_pid = {int(p["profile_id"]): p for p in merged_players}
         combat_cutoff_ts = int(time.time()) - bg_lookback_days * 86400
         combat_rows = db.load_bg_combat_matches(since_ts=combat_cutoff_ts)
         arranged_pairs = db.load_arranged_2v2_pairs()
+        arranged_3v4 = load_arranged_3v3_4v4_teams(data_dir)
         carry_context = build_shared_anti_carry_context(
             players_by_pid=players_by_pid,
             combat_rows=combat_rows,
             arranged_pairs=arranged_pairs,
+            arranged_teams_3v34v4=arranged_3v4,
+            now_ts=int(time.time()),
         )
 
         unified_ranking = compute_unified_skill_ranking(

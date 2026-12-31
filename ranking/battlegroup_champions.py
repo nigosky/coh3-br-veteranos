@@ -34,6 +34,7 @@ from anti_carry import (
     compute_2v2_carry_profiles,
     compute_carry_adjustment,
     evaluate_match_ally_carry,
+    load_arranged_3v3_4v4_teams,
     resolve_smurf_owner_name,
     weighted_combat_avg,
 )
@@ -779,14 +780,21 @@ def extract_automatch_combat_rows(
         else:
             pcap_vs_enemy = 1.0
 
-        # Anti-carry em partidas em equipe: gap de ELO real dos aliados (resolvendo smurfs!) + contribuição relativa
+        # Anti-carry em partidas em equipe: gap de ELO real dos aliados (resolvendo smurfs + heurística v5!)
         if mode != "1v1" and my_tid is not None:
             itid = int(my_tid)
             other_ally_elos = [te for opid, _oe, te in team_elos.get(itid, []) if opid != pid and te >= 500.0]
             other_ally_dmgs = [d for opid, d in team_dmgs.get(itid, []) if opid != pid and d > 0.0]
             other_ally_kills = [k for opid, k in team_kills.get(itid, []) if opid != pid and k > 0.0]
+            dmg_by_opid = {opid: d for opid, d in team_dmgs.get(itid, [])}
+            kill_by_opid = {opid: k for opid, k in team_kills.get(itid, [])}
+            other_ally_stats = [
+                (te, float(dmg_by_opid.get(opid) or 0.0), float(kill_by_opid.get(opid) or 0.0))
+                for opid, _oe, te in team_elos.get(itid, [])
+                if opid != pid and te >= 500.0
+            ]
         else:
-            other_ally_elos, other_ally_dmgs, other_ally_kills = [], [], []
+            other_ally_elos, other_ally_dmgs, other_ally_kills, other_ally_stats = [], [], [], []
         ally_elo_gap, dmg_vs_ally, kills_vs_ally, carried_match = evaluate_match_ally_carry(
             mode=mode,
             my_elo=my_elo,
@@ -795,6 +803,8 @@ def extract_automatch_combat_rows(
             other_ally_elos=other_ally_elos,
             other_ally_dmgs=other_ally_dmgs,
             other_ally_kills=other_ally_kills,
+            won=won,
+            other_ally_stats=other_ally_stats,
         )
 
         # Força real de tabela (Strength of Schedule ajustada pelo modo) e vitórias competitivas vs ELO maior
@@ -965,10 +975,14 @@ def summarize_combat_rows(rows: list[dict[str, Any]]) -> dict[int, dict[str, Any
         vlost_sum = sum(MODE_COMBAT_WEIGHT.get(str(x.get("mode") or ""), 0.5) * float(x.get("vlost") or 0.0) for x in items)
         veh_kd_agg = min(5.0, (vkill_sum + 2.0) / (vlost_sum + 2.0))
 
-        # Telemetria anti-carry em jogos de equipe (2v2/3v3/4v4 — idêntica ao Ranking Unificado)
+        # Telemetria anti-carry em jogos de equipe (2v2/3v3/4v4 — idêntica ao Ranking Unificado v5)
         team_items = [x for x in items if str(x.get("mode") or "") != "1v1"]
         team_n = len(team_items)
+        win_team_items = [x for x in team_items if x.get("won") is not None and int(x.get("won") or 0) == 1]
+        loss_team_items = [x for x in team_items if x.get("won") is not None and int(x.get("won") or 0) == 0]
         avg_ally_elo_gap = blend_team_ally_elo_gap(team_items) if team_n > 0 else 0.0
+        win_ally_elo_gap = blend_team_ally_elo_gap(win_team_items) if win_team_items else avg_ally_elo_gap
+        loss_ally_elo_gap = blend_team_ally_elo_gap(loss_team_items) if loss_team_items else avg_ally_elo_gap
         avg_dmg_vs_ally = _wavg(team_items, "dmg_vs_ally", 1.0) if team_n > 0 else 1.0
         avg_kills_vs_ally = _wavg(team_items, "kills_vs_ally", 1.0) if team_n > 0 else 1.0
         carried_match_rate = _wavg(team_items, "carried_match", 0.0) if team_n > 0 else 0.0
@@ -976,6 +990,8 @@ def summarize_combat_rows(rows: list[dict[str, Any]]) -> dict[int, dict[str, Any
         return {
             "n": n,
             "team_n": team_n,
+            "win_team_n": len(win_team_items),
+            "loss_team_n": len(loss_team_items),
             "wins": len(wins),
             "apm_mean": round(w_apm_mean, 1),
             "apm_median": round(apm_eff, 1),
@@ -991,6 +1007,8 @@ def summarize_combat_rows(rows: list[dict[str, Any]]) -> dict[int, dict[str, Any
             "net_cap_pm": round(_wavg(items, "net_cap_pm", 0.0), 3),
             "avg_enemy_adj_elo": round(avg_enemy_adj_elo, 1),
             "avg_ally_elo_gap": round(avg_ally_elo_gap, 1),
+            "win_ally_elo_gap": round(win_ally_elo_gap, 1),
+            "loss_ally_elo_gap": round(loss_ally_elo_gap, 1),
             "avg_dmg_vs_ally": round(avg_dmg_vs_ally, 3),
             "avg_kills_vs_ally": round(avg_kills_vs_ally, 3),
             "carried_match_rate": round(carried_match_rate, 3),
@@ -1216,8 +1234,14 @@ def _compute_carry_adjustment(
     avg_kills_vs_ally: float,
     carried_match_rate: float,
     arr_profile: dict[str, Any] | None,
+    win_team_n: int = 0,
+    win_ally_elo_gap: float = 0.0,
+    loss_ally_elo_gap: float = 0.0,
+    avg_pcap_vs_enemy: float = 1.0,
+    avg_veh_kd: float = 1.0,
+    peer_2v2_elo: int = 0,
 ) -> tuple[float, float, float]:
-    """Wrapper fino para o motor Anti-Carry compartilhado (`anti_carry.compute_carry_adjustment`)."""
+    """Wrapper fino para o motor Anti-Carry v5 compartilhado (`anti_carry.compute_carry_adjustment`)."""
     return compute_carry_adjustment(
         mode=fac_mode,
         eff_elo=eff_elo,
@@ -1228,6 +1252,12 @@ def _compute_carry_adjustment(
         avg_kills_vs_ally=avg_kills_vs_ally,
         carried_match_rate=carried_match_rate,
         arr_profile=arr_profile,
+        win_team_n=win_team_n,
+        win_ally_elo_gap=win_ally_elo_gap,
+        loss_ally_elo_gap=loss_ally_elo_gap,
+        avg_pcap_vs_enemy=avg_pcap_vs_enemy,
+        avg_veh_kd=avg_veh_kd,
+        peer_2v2_elo=peer_2v2_elo,
     )
 
 
@@ -1427,6 +1457,11 @@ def compute_battlegroup_champions(
                 avg_kills_vs_ally=avg_kills_vs_ally,
                 carried_match_rate=carried_match_rate,
                 arr_profile=arr_prof,
+                win_team_n=int(c_over.get("win_team_n") or 0),
+                win_ally_elo_gap=float(c_over.get("win_ally_elo_gap") or avg_ally_elo_gap),
+                loss_ally_elo_gap=float(c_over.get("loss_ally_elo_gap") or avg_ally_elo_gap),
+                avg_pcap_vs_enemy=float(c_over.get("pcap_vs_enemy") or 1.0),
+                avg_veh_kd=float(c_over.get("veh_kd") or 1.0),
             )
             adj_skill_elo = max(800.0, skill_elo - elo_deflation)
             adj_eff_elo = max(800.0, eff_elo - elo_deflation)
@@ -1762,7 +1797,13 @@ def sync_battlegroup_champions(
         smurf_elo_map=smurf_elo_map,
     )
     arranged_pairs = db.load_arranged_2v2_pairs() if hasattr(db, "load_arranged_2v2_pairs") else []
-    carry_profiles = compute_2v2_carry_profiles(arranged_pairs, qualified, smurf_owner_map=smurf_owner_map)
+    arranged_3v4 = load_arranged_3v3_4v4_teams(Path(__file__).resolve().parent)
+    carry_profiles = compute_2v2_carry_profiles(
+        arranged_pairs,
+        qualified,
+        smurf_owner_map=smurf_owner_map,
+        arranged_teams_3v34v4=arranged_3v4,
+    )
     cohdb = CohDBCanonicalClient()
     bg_map, perf_map = sync_cohdb_battlegroups_and_performance(
         cohdb_client=cohdb,

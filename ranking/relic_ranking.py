@@ -593,6 +593,12 @@ def compute_unified_skill_ranking(
                     avg_kills_vs_ally=float(cc.get("avg_kills_vs_ally") or 1.0),
                     carried_match_rate=float(cc.get("carried_match_rate") or 0.0),
                     arr_profile=cc.get("arr_profile"),
+                    win_team_n=int(cc.get("win_team_n") or 0),
+                    win_ally_elo_gap=float(cc.get("win_ally_elo_gap") or cc.get("avg_ally_elo_gap") or 0.0),
+                    loss_ally_elo_gap=float(cc.get("loss_ally_elo_gap") or cc.get("avg_ally_elo_gap") or 0.0),
+                    avg_pcap_vs_enemy=float(cc.get("avg_pcap_vs_enemy") or 1.0),
+                    avg_veh_kd=float(cc.get("avg_veh_kd") or 1.0),
+                    peer_2v2_elo=int(mode_max_elos.get("2v2") or 0),
                 )
                 min_carry_mult = min(min_carry_mult, c_mult)
                 max_carry_risk = max(max_carry_risk, c_risk)

@@ -22,6 +22,7 @@ from anti_carry import (
     build_peer_elo_hints_from_combat_rows,
     build_shared_anti_carry_context,
     build_smurf_owner_maps,
+    load_arranged_3v3_4v4_teams,
     resolve_smurf_owner_name,
 )
 from arranged_teams import AUTOMATCH_2V2_TYPES, _normalize_unix_seconds
@@ -546,6 +547,9 @@ def extract_history_anticarry_bundle(
                     int(row.get("carried_match") or 0),
                     round(float(row.get("my_elo") or 0.0), 1),
                     completion_ts,
+                    int(row.get("won") or 0),
+                    round(float(row.get("pcap_vs_enemy") or 1.0), 3),
+                    round(float(row.get("veh_kd") or 1.0), 3),
                 ]
             )
 
@@ -896,7 +900,7 @@ def _collect_combined_anticarry_inputs(
             key = (mid, pid)
             if key in combat_by_key:
                 continue
-            combat_by_key[key] = {
+            item: dict[str, Any] = {
                 "match_id": mid,
                 "profile_id": pid,
                 "mode": str(row[1]),
@@ -907,6 +911,11 @@ def _collect_combined_anticarry_inputs(
                 "my_elo": float(row[6]),
                 "completion_ts": int(row[7]),
             }
+            if len(row) >= 11:
+                item["won"] = int(row[8])
+                item["pcap_vs_enemy"] = float(row[9])
+                item["veh_kd"] = float(row[10])
+            combat_by_key[key] = item
         for pair in entry.get("pairs_2v2") or []:
             if not isinstance(pair, list) or len(pair) < 4:
                 continue
@@ -1090,12 +1099,15 @@ def sync_community_deltas(base_dir: Path, *, now_ts: int | None = None) -> dict[
         cache_by_pid=cache_by_pid,
         all_target_pids=set(calibrated_community_pids),
     )
+    arranged_3v4 = load_arranged_3v3_4v4_teams(base_dir)
     carry_context = build_shared_anti_carry_context(
         players_by_pid=players_by_pid,
         combat_rows=combined_combat_rows,
         arranged_pairs=combined_pairs,
         extra_peer_adj_elos=extra_peer_adj,
         extra_peer_1v1_elos=extra_peer_1v1,
+        arranged_teams_3v34v4=arranged_3v4,
+        now_ts=ref_ts,
     )
 
     # 5) Calcula Skill Points com Anti-Carry v4 via `compute_unified_skill_ranking` (mesma fórmula oficial!)

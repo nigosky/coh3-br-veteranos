@@ -1329,6 +1329,14 @@ def _compute_match_anti_carry_factors(
         my_kills = float(v.get("ekills", 0) or 0)
         has_dmg_cmp = bool(v.get("has_counters") and my_dmg > 0 and other_dmgs)
 
+        other_ally_stats = [
+            (
+                float(p.get("old_elo") or 0.0),
+                float(p.get("dmgdone") or 0.0),
+                float(p.get("ekills") or 0.0),
+            )
+            for p in other_allies
+        ]
         ally_elo_gap, dmg_vs_ally, kills_vs_ally, carried_match = evaluate_match_ally_carry(
             mode=mode,
             my_elo=my_elo,
@@ -1337,6 +1345,8 @@ def _compute_match_anti_carry_factors(
             other_ally_elos=other_elos,
             other_ally_dmgs=other_dmgs,
             other_ally_kills=other_kills,
+            won=1,
+            other_ally_stats=other_ally_stats,
         )
 
         # Escudo para carregador comprovado na partida (lidera dano sem gap extremo de ELO aliado)
