@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798801494,
+  "updated_at": 1798817840,
   "methodology": "unified_skill_points_anchor_plus_secondary_bonus_no_smurf_merge",
   "anti_carry_version": "v5_calibrated_anticarry",
   "anti_carry_adjusted_players": 19,
@@ -508,7 +508,7 @@
     {
       "profile_id": 1005730,
       "alias": "arc",
-      "current_alias": "Arco",
+      "current_alias": "Mister Charisma",
       "original_alias": "arc",
       "steam_id": "76561199791811246",
       "smurf_of": "",
@@ -635,8 +635,8 @@
       "is_smurf": false,
       "country": "br",
       "is_expat": false,
-      "skill_points": 1906.3,
-      "raw_skill_points": 1906.3,
+      "skill_points": 1909.6,
+      "raw_skill_points": 1909.6,
       "carry_mult": 1.0,
       "carry_risk": 0.0,
       "carry_sp_delta": 0.0,
@@ -644,15 +644,15 @@
       "avg_ally_elo_gap": -124.7,
       "anchor_mode": "2v2",
       "anchor_score": 1723.0,
-      "bonus_score": 183.3,
+      "bonus_score": 186.6,
       "mode_max_elos": {
-        "1v1": 1215,
+        "1v1": 1226,
         "2v2": 1482,
         "3v3": 1391,
         "4v4": 1401
       },
       "mode_effective_elos": {
-        "1v1": 1215.0,
+        "1v1": 1226.0,
         "2v2": 1482.0,
         "3v3": 1391.0,
         "4v4": 1401.0
@@ -664,19 +664,19 @@
         "4v4": "german"
       },
       "mode_weighted_scores": {
-        "1v1": 1430.0,
+        "1v1": 1452.0,
         "2v2": 1723.0,
         "3v3": 1391.0,
         "4v4": 1401.0
       },
       "valid_modes_count": 4,
       "max_elo": 1482,
-      "streak": -1,
-      "wins": 1193,
+      "streak": 1,
+      "wins": 1194,
       "losses": 1027,
-      "total": 2220,
+      "total": 2221,
       "ratio": 54,
-      "last_match_date": 1798742868,
+      "last_match_date": 1798817618,
       "is_custom": true,
       "is_br_roster": true,
       "inactive_fallback": false,
@@ -685,7 +685,7 @@
       "prev_skill_points": 1910.5,
       "prev_br_rank": 11,
       "rank_delta": 0,
-      "sp_delta": -4.2
+      "sp_delta": -0.9
     },
     {
       "profile_id": 1114404,
@@ -951,7 +951,7 @@
       "carry_risk": 0.619,
       "carry_sp_delta": -177.7,
       "carry_2v2_share": 84.9,
-      "avg_ally_elo_gap": 24.8,
+      "avg_ally_elo_gap": 25.2,
       "anchor_mode": "3v3",
       "anchor_score": 1400.3,
       "bonus_score": 138.5,
@@ -1101,12 +1101,12 @@
       },
       "valid_modes_count": 3,
       "max_elo": 1396,
-      "streak": 2,
-      "wins": 1464,
+      "streak": 3,
+      "wins": 1465,
       "losses": 1368,
-      "total": 2832,
+      "total": 2833,
       "ratio": 52,
-      "last_match_date": 1798800905,
+      "last_match_date": 1798802997,
       "is_custom": true,
       "is_br_roster": true,
       "inactive_fallback": false,
@@ -1189,16 +1189,16 @@
       "is_smurf": false,
       "country": "br",
       "is_expat": false,
-      "skill_points": 1410.3,
+      "skill_points": 1409.0,
       "raw_skill_points": 1415.5,
-      "carry_mult": 0.879,
-      "carry_risk": 0.55,
-      "carry_sp_delta": -5.2,
+      "carry_mult": 0.8497,
+      "carry_risk": 0.683,
+      "carry_sp_delta": -6.5,
       "carry_2v2_share": 70.0,
       "avg_ally_elo_gap": 156.0,
       "anchor_mode": "1v1",
       "anchor_score": 1312.0,
-      "bonus_score": 98.3,
+      "bonus_score": 97.0,
       "mode_max_elos": {
         "1v1": 1156,
         "2v2": 1182,
@@ -1209,7 +1209,7 @@
         "1v1": 1156.0,
         "2v2": 1182.0,
         "3v3": 1146.0,
-        "4v4": 1236.2
+        "4v4": 1227.8
       },
       "mode_best_factions": {
         "1v1": "german",
@@ -1221,7 +1221,7 @@
         "1v1": 1312.0,
         "2v2": 1273.0,
         "3v3": 1146.0,
-        "4v4": 1236.2
+        "4v4": 1227.8
       },
       "valid_modes_count": 4,
       "max_elo": 1271,
@@ -1239,7 +1239,7 @@
       "prev_skill_points": 1410.3,
       "prev_br_rank": 20,
       "rank_delta": 0,
-      "sp_delta": 0.0
+      "sp_delta": -1.3
     },
     {
       "profile_id": 1487738,
@@ -1395,12 +1395,12 @@
       },
       "valid_modes_count": 3,
       "max_elo": 1281,
-      "streak": 4,
-      "wins": 547,
-      "losses": 493,
-      "total": 1040,
+      "streak": -1,
+      "wins": 548,
+      "losses": 494,
+      "total": 1042,
       "ratio": 53,
-      "last_match_date": 1798725749,
+      "last_match_date": 1798812556,
       "is_custom": true,
       "is_br_roster": true,
       "inactive_fallback": false,
@@ -1483,8 +1483,8 @@
       "is_smurf": false,
       "country": "br",
       "is_expat": false,
-      "skill_points": 1260.1,
-      "raw_skill_points": 1310.8,
+      "skill_points": 1258.3,
+      "raw_skill_points": 1309.0,
       "carry_mult": 0.9014,
       "carry_risk": 0.448,
       "carry_sp_delta": -50.7,
@@ -1492,39 +1492,39 @@
       "avg_ally_elo_gap": 15.7,
       "anchor_mode": "4v4",
       "anchor_score": 1208.9,
-      "bonus_score": 51.2,
+      "bonus_score": 49.4,
       "mode_max_elos": {
         "1v1": 1065,
-        "2v2": 1050,
+        "2v2": 1042,
         "3v3": 1160,
         "4v4": 1256
       },
       "mode_effective_elos": {
         "1v1": 1065.0,
-        "2v2": 1050.0,
+        "2v2": 1042.0,
         "3v3": 1136.6,
         "4v4": 1208.9
       },
       "mode_best_factions": {
         "1v1": "german",
-        "2v2": "dak",
+        "2v2": "german",
         "3v3": "american",
         "4v4": "german"
       },
       "mode_weighted_scores": {
         "1v1": 1130.0,
-        "2v2": 1075.0,
+        "2v2": 1063.0,
         "3v3": 1136.6,
         "4v4": 1208.9
       },
       "valid_modes_count": 4,
       "max_elo": 1256,
-      "streak": 1,
+      "streak": -1,
       "wins": 923,
-      "losses": 913,
-      "total": 1836,
+      "losses": 917,
+      "total": 1840,
       "ratio": 50,
-      "last_match_date": 1798747734,
+      "last_match_date": 1798810175,
       "is_custom": true,
       "is_br_roster": true,
       "inactive_fallback": false,
@@ -1533,7 +1533,7 @@
       "prev_skill_points": 1258.8,
       "prev_br_rank": 25,
       "rank_delta": 0,
-      "sp_delta": 1.3
+      "sp_delta": -0.5
     },
     {
       "profile_id": 59864,
