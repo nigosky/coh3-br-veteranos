@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798726000,
+  "updated_at": 1798807601,
   "source": "coh3stats_open_data_full_history",
   "mode": "4v4",
   "methodology": "full_history_open_data_br_or_minority_foreign_gt10_no_smurfs_active_30d",
@@ -34,8 +34,8 @@
         {
           "profile_id": 19747,
           "steam_id": "76561198058548575",
-          "alias": "twitch.tv/luck22ai",
-          "current_alias": "twitch.tv/luck22ai",
+          "alias": "Luck22ai",
+          "current_alias": "Luck22ai",
           "country": "br",
           "is_expat": false,
           "is_foreign": false,
@@ -127,8 +127,8 @@
         {
           "profile_id": 19747,
           "steam_id": "76561198058548575",
-          "alias": "twitch.tv/luck22ai",
-          "current_alias": "twitch.tv/luck22ai",
+          "alias": "Luck22ai",
+          "current_alias": "Luck22ai",
           "country": "br",
           "is_expat": false,
           "is_foreign": false,
@@ -196,8 +196,8 @@
         {
           "profile_id": 19747,
           "steam_id": "76561198058548575",
-          "alias": "twitch.tv/luck22ai",
-          "current_alias": "twitch.tv/luck22ai",
+          "alias": "Luck22ai",
+          "current_alias": "Luck22ai",
           "country": "br",
           "is_expat": false,
           "is_foreign": false,
@@ -317,12 +317,12 @@
       "avg_elo": 994.0,
       "axis_elo": null,
       "allies_elo": 994,
-      "wins": 75,
+      "wins": 76,
       "losses": 54,
-      "total": 129,
-      "ratio": 58.1,
-      "streak": -5,
-      "last_match_date": 1797999094,
+      "total": 130,
+      "ratio": 58.5,
+      "streak": 1,
+      "last_match_date": 1798751842,
       "veteranos_count": 0,
       "has_veterano": false,
       "all_veteranos": false,
@@ -1298,6 +1298,6 @@
       "rank_delta": 0
     }
   ],
-  "delta_baseline_updated_at": 1798631485,
-  "delta_baseline_date_brt": "2026-12-30"
+  "delta_baseline_updated_at": 1798726000,
+  "delta_baseline_date_brt": "2026-12-31"
 }
