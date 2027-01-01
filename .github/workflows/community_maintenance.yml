@@ -38,7 +38,10 @@ jobs:
         with:
           ref: main
           fetch-depth: 1
-
+          
+      - name: Preparar Pillow e fontes GPG
+        uses: ./.github/actions/setup-render-env
+        
       - name: Executar Discovery e/ou Verificador de contas VPN
         id: maint
         env:
