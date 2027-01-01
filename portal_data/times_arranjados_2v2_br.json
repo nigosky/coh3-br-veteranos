@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798772786,
+  "updated_at": 1798799805,
   "source": "coh3stats_open_data_matches",
   "mode": "2v2",
   "methodology": "full_history_elo_avg_axis_allies_both_br_min10_total_games_active_only_top32",
@@ -996,6 +996,61 @@
       "rank_delta": 2
     },
     {
+      "pair_key": "703146_991764",
+      "team_ids": {
+        "axis": "axis_703146_991764",
+        "allies": "allies_703146_991764"
+      },
+      "players": [
+        {
+          "profile_id": 991764,
+          "steam_id": "76561198115923932",
+          "alias": "SaNgar [BR]",
+          "current_alias": "SaNgar [BR]",
+          "country": "br",
+          "is_expat": false,
+          "is_veterano": true,
+          "smurf_of": "",
+          "is_smurf": false
+        },
+        {
+          "profile_id": 703146,
+          "steam_id": "76561198217753836",
+          "alias": "viperking",
+          "current_alias": "viperking",
+          "country": "br",
+          "is_expat": false,
+          "is_veterano": false,
+          "smurf_of": "",
+          "is_smurf": false
+        }
+      ],
+      "sides": [
+        "axis",
+        "allies"
+      ],
+      "avg_elo": 1232.2,
+      "axis_elo": 1212,
+      "allies_elo": 1252,
+      "wins": 12,
+      "losses": 7,
+      "total": 19,
+      "ratio": 63,
+      "streak": 1,
+      "last_match_date": 1798777458,
+      "veteranos_count": 1,
+      "has_veterano": true,
+      "all_veteranos": false,
+      "has_smurf": false,
+      "inactive_fallback": false,
+      "coh3stats_url": "https://coh3stats.com/players/991764",
+      "br_rank": 19,
+      "prev_avg_elo": 1229.0,
+      "elo_delta": 3.2,
+      "prev_br_rank": 22,
+      "rank_delta": 3
+    },
+    {
       "pair_key": "16867_55693",
       "team_ids": {
         "axis": "axis_16867_55693",
@@ -1044,66 +1099,11 @@
       "has_smurf": false,
       "inactive_fallback": false,
       "coh3stats_url": "https://coh3stats.com/players/55693",
-      "br_rank": 19,
+      "br_rank": 20,
       "prev_avg_elo": 1229.4,
       "elo_delta": 0.0,
       "prev_br_rank": 21,
-      "rank_delta": 2
-    },
-    {
-      "pair_key": "703146_991764",
-      "team_ids": {
-        "axis": "axis_703146_991764",
-        "allies": "allies_703146_991764"
-      },
-      "players": [
-        {
-          "profile_id": 991764,
-          "steam_id": "76561198115923932",
-          "alias": "SaNgar [BR]",
-          "current_alias": "SaNgar [BR]",
-          "country": "br",
-          "is_expat": false,
-          "is_veterano": true,
-          "smurf_of": "",
-          "is_smurf": false
-        },
-        {
-          "profile_id": 703146,
-          "steam_id": "76561198217753836",
-          "alias": "viperking",
-          "current_alias": "viperking",
-          "country": "br",
-          "is_expat": false,
-          "is_veterano": false,
-          "smurf_of": "",
-          "is_smurf": false
-        }
-      ],
-      "sides": [
-        "axis",
-        "allies"
-      ],
-      "avg_elo": 1229.0,
-      "axis_elo": 1212,
-      "allies_elo": 1246,
-      "wins": 11,
-      "losses": 6,
-      "total": 17,
-      "ratio": 65,
-      "streak": 1,
-      "last_match_date": 1798299829,
-      "veteranos_count": 1,
-      "has_veterano": true,
-      "all_veteranos": false,
-      "has_smurf": false,
-      "inactive_fallback": false,
-      "coh3stats_url": "https://coh3stats.com/players/991764",
-      "br_rank": 20,
-      "prev_avg_elo": 1229.0,
-      "elo_delta": 0.0,
-      "prev_br_rank": 22,
-      "rank_delta": 2
+      "rank_delta": 1
     },
     {
       "pair_key": "55693_1088455",
