@@ -741,6 +741,21 @@ class TestArrangedTeamsEloAndRules(unittest.TestCase):
             self.assertEqual(d3["teams"][0]["elo_delta"], 25.0)
             self.assertEqual(d3["delta_baseline_date_brt"], d2["delta_baseline_date_brt"])
 
+            # Times com smurf (has_smurf=True) são omitidos da exportação pública JSON/CSV com br_rank renumerado
+            smurf_team = {
+                **base_team,
+                "br_rank": 1,
+                "pair_key": "16867_1333418",
+                "avg_elo": 1500.0,
+                "has_smurf": True,
+            }
+            clean_team = {**base_team, "br_rank": 2, "pair_key": "1_2", "avg_elo": 1425.0, "has_smurf": False}
+            export_arranged_teams_files([smurf_team, clean_team], jp, cp, now_ts=same_day_ts)
+            d4 = json.loads(jp.read_text(encoding="utf-8"))
+            self.assertEqual(d4["total_teams"], 1)
+            self.assertEqual([t["pair_key"] for t in d4["teams"]], ["1_2"])
+            self.assertEqual(d4["teams"][0]["br_rank"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()

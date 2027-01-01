@@ -1248,9 +1248,15 @@ def export_arranged_teams_files(
     """Exporta atomicamente o ranking unificado Top 32 de times brasileiros 2v2 arranjados em JSON e CSV."""
     ref_ts = int(now_ts if now_ts is not None else time.time())
     baseline_updated_at, baseline_date_brt, baseline_map = _load_team_delta_baseline(json_path, ref_ts)
+    had_smurf_filtered = any(bool(raw_t.get("has_smurf")) for raw_t in teams)
     out_teams: list[dict[str, Any]] = []
     for raw_t in teams:
+        if raw_t.get("has_smurf"):
+            continue
         t = dict(raw_t)
+        if had_smurf_filtered:
+            t["br_rank"] = len(out_teams) + 1
+        rank_now = int(t.get("br_rank") or (len(out_teams) + 1))
         pkey = str(t.get("pair_key") or "").strip()
         prev_info = baseline_map.get(pkey)
         if prev_info is not None:
@@ -1259,7 +1265,7 @@ def export_arranged_teams_files(
             t["elo_delta"] = round(float(t["avg_elo"]) - prev_elo, 1)
             if prev_rank > 0:
                 t["prev_br_rank"] = int(prev_rank)
-                t["rank_delta"] = int(prev_rank - int(t.get("br_rank") or 0))
+                t["rank_delta"] = int(prev_rank - rank_now)
         out_teams.append(t)
 
     vet_teams_cnt = sum(1 for t in out_teams if t.get("has_veterano"))
@@ -1311,7 +1317,7 @@ def export_arranged_teams_files(
             "coh3stats_url",
         ]
     )
-    for t in teams:
+    for t in out_teams:
         p1, p2 = t["players"][0], t["players"][1]
         writer.writerow(
             [
