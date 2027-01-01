@@ -1,7 +1,7 @@
 {
-  "last_checked_ts": 1798782202,
-  "last_dispatch_ts": 1798782202,
-  "last_full_stat_audit_ts": 1798776419,
+  "last_checked_ts": 1798793062,
+  "last_dispatch_ts": 1798793062,
+  "last_full_stat_audit_ts": 1798793062,
   "last_ranking_bg_slot": "2026-W52",
   "last_ranking_daily_date": "2026-12-31",
   "last_ranking_slot": "2027-01-01-00",
@@ -241,9 +241,7 @@
       "max_stat_lmd": 1779742217
     }
   },
-  "radar_coh3_pids": [
-    991764
-  ],
-  "radar_last_sync_ts": 1798782158,
+  "radar_coh3_pids": [],
+  "radar_last_sync_ts": 1798793009,
   "schema_version": 2
 }
