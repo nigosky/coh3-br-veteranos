@@ -427,6 +427,19 @@
         "Faint (Smurf: arc)"
       ],
       "smurf_of": "arc"
+    },
+    {
+      "profile_id": 5288,
+      "steam_id": "76561198010608649",
+      "original_alias": "MW (MostWanted)",
+      "alias": "MW (MostWanted)",
+      "is_core_roster": true,
+      "known_aliases": [
+        "MW",
+        "mw",
+        "MostWanted",
+        "MW (MostWanted)"
+      ]
     }
   ]
 }

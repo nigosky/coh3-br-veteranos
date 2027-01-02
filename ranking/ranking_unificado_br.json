@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798905457,
+  "updated_at": 1798907681,
   "methodology": "unified_skill_points_anchor_plus_secondary_bonus_no_smurf_merge",
   "anti_carry_version": "v5_calibrated_anticarry",
   "anti_carry_adjusted_players": 19,
@@ -192,11 +192,11 @@
       "valid_modes_count": 4,
       "max_elo": 1653,
       "streak": 2,
-      "wins": 1132,
+      "wins": 1133,
       "losses": 692,
-      "total": 1824,
+      "total": 1825,
       "ratio": 62,
-      "last_match_date": 1798495098,
+      "last_match_date": 1798907354,
       "is_custom": true,
       "is_br_roster": true,
       "inactive_fallback": false,
@@ -635,8 +635,8 @@
       "is_smurf": false,
       "country": "br",
       "is_expat": false,
-      "skill_points": 1926.4,
-      "raw_skill_points": 1926.4,
+      "skill_points": 1930.3,
+      "raw_skill_points": 1930.3,
       "carry_mult": 1.0,
       "carry_risk": 0.0,
       "carry_sp_delta": 0.0,
@@ -644,15 +644,15 @@
       "avg_ally_elo_gap": -124.7,
       "anchor_mode": "2v2",
       "anchor_score": 1723.0,
-      "bonus_score": 203.4,
+      "bonus_score": 207.3,
       "mode_max_elos": {
-        "1v1": 1275,
+        "1v1": 1288,
         "2v2": 1482,
         "3v3": 1405,
         "4v4": 1401
       },
       "mode_effective_elos": {
-        "1v1": 1275.0,
+        "1v1": 1288.0,
         "2v2": 1482.0,
         "3v3": 1405.0,
         "4v4": 1401.0
@@ -664,19 +664,19 @@
         "4v4": "german"
       },
       "mode_weighted_scores": {
-        "1v1": 1550.0,
+        "1v1": 1576.0,
         "2v2": 1723.0,
         "3v3": 1405.0,
         "4v4": 1401.0
       },
       "valid_modes_count": 4,
       "max_elo": 1482,
-      "streak": 2,
-      "wins": 1200,
+      "streak": 5,
+      "wins": 1201,
       "losses": 1027,
-      "total": 2227,
+      "total": 2228,
       "ratio": 54,
-      "last_match_date": 1798860454,
+      "last_match_date": 1798906651,
       "is_custom": true,
       "is_br_roster": true,
       "inactive_fallback": false,
@@ -685,7 +685,7 @@
       "prev_skill_points": 1909.6,
       "prev_br_rank": 11,
       "rank_delta": 0,
-      "sp_delta": 16.8
+      "sp_delta": 20.7
     },
     {
       "profile_id": 1114404,
@@ -1545,26 +1545,26 @@
       "is_smurf": false,
       "country": "br",
       "is_expat": false,
-      "skill_points": 1234.3,
-      "raw_skill_points": 1275.6,
+      "skill_points": 1232.8,
+      "raw_skill_points": 1259.6,
       "carry_mult": 0.8455,
       "carry_risk": 0.703,
-      "carry_sp_delta": -41.3,
+      "carry_sp_delta": -26.8,
       "carry_2v2_share": 74.2,
       "avg_ally_elo_gap": 13.7,
       "anchor_mode": "2v2",
       "anchor_score": 1175.5,
-      "bonus_score": 58.8,
+      "bonus_score": 57.3,
       "mode_max_elos": {
         "1v1": 1055,
         "2v2": 1117,
-        "3v3": 1205,
+        "3v3": 1189,
         "4v4": 1185
       },
       "mode_effective_elos": {
         "1v1": 1055.0,
         "2v2": 1117.0,
-        "3v3": 1147.0,
+        "3v3": 1137.2,
         "4v4": 1134.8
       },
       "mode_best_factions": {
@@ -1576,17 +1576,17 @@
       "mode_weighted_scores": {
         "1v1": 1110.0,
         "2v2": 1175.5,
-        "3v3": 1147.0,
+        "3v3": 1137.2,
         "4v4": 1134.8
       },
       "valid_modes_count": 4,
-      "max_elo": 1205,
-      "streak": 2,
+      "max_elo": 1189,
+      "streak": -1,
       "wins": 536,
-      "losses": 498,
-      "total": 1034,
+      "losses": 499,
+      "total": 1035,
       "ratio": 52,
-      "last_match_date": 1798856048,
+      "last_match_date": 1798905965,
       "is_custom": true,
       "is_br_roster": true,
       "inactive_fallback": false,
@@ -1595,7 +1595,7 @@
       "prev_skill_points": 1232.7,
       "prev_br_rank": 26,
       "rank_delta": 0,
-      "sp_delta": 1.6
+      "sp_delta": 0.1
     },
     {
       "profile_id": 944488,
