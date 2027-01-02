@@ -323,7 +323,9 @@ class TestTrackerSharedRoster(unittest.TestCase):
             self.assertIn(gpid, other_by_pid)
             self.assertEqual(other_by_pid[gpid]["steam_id"], expected_sid)
             self.assertEqual(other_by_pid[gpid]["original_alias"], expected_alias)
-            self.assertTrue(other_by_pid[gpid].get("pin_alias"))
+            if "(Smurf:" in expected_alias:
+                self.assertFalse(other_by_pid[gpid].get("pin_alias"))
+                self.assertTrue(other_by_pid[gpid].get("smurf_of"))
 
         # Verifica parser retrocompatível (`monitorados` + `outros_br_emigrados` + `manual_other_br`)
         parsed_mon = relic_api.parse_shared_manual_other_br_payload(
@@ -396,10 +398,10 @@ class TestTrackerSharedRoster(unittest.TestCase):
             ],
         }
         relic_api.enrich_match_with_roster(sample_match, roster_maps)
-        self.assertEqual(sample_match["tracked_alias"], "Charles Bronson (Smurf: Chacineiro)")
+        self.assertEqual(sample_match["tracked_alias"], "QualquerNickSteamNovo (Smurf: Chacineiro)")
         self.assertEqual(sample_match["tracked_steam_id"], "76561198698969876")
         self.assertTrue(sample_match.get("is_br_roster"))
-        self.assertEqual(sample_match["allies"][0]["alias"], "TearsInTheRain (Smurf: Chacineiro)")
+        self.assertEqual(sample_match["allies"][0]["alias"], "OutroNickQualquer (Smurf: Chacineiro)")
         self.assertTrue(sample_match["allies"][0].get("is_br_roster"))
         self.assertEqual(sample_match["opponents"][0]["alias"], "Shadow (Smurf: Alekel)")
         self.assertFalse(sample_match["opponents"][0].get("is_br_roster"))
@@ -408,9 +410,9 @@ class TestTrackerSharedRoster(unittest.TestCase):
 
         axis_p, allies_p = card_renderer.extract_axis_and_allies_players({"records": [sample_match], "primary": sample_match})
         self.assertEqual(len(axis_p), 2)
-        self.assertEqual(axis_p[0]["alias"], "Charles Bronson (Smurf: Chacineiro)")
+        self.assertEqual(axis_p[0]["alias"], "QualquerNickSteamNovo (Smurf: Chacineiro)")
         self.assertTrue(axis_p[0]["is_br_roster"])
-        self.assertEqual(axis_p[1]["alias"], "TearsInTheRain (Smurf: Chacineiro)")
+        self.assertEqual(axis_p[1]["alias"], "OutroNickQualquer (Smurf: Chacineiro)")
         self.assertTrue(axis_p[1]["is_br_roster"])
         self.assertEqual(len(allies_p), 2)
         self.assertEqual(allies_p[0]["alias"], "Shadow (Smurf: Alekel)")
