@@ -192,10 +192,10 @@ class TestTrackerSharedRoster(unittest.TestCase):
         self.assertTrue(other_by_pid[720147].get("priority_watch"))
         for mon_pid, mon_alias in (
             (941524, "Colossus"),
-            (40833, "Tokai Teio"),
+            (40833, "Aston Machan (GOTE)"),
             (991551, "Caveira-."),
             (667564, "Friedhelm Winter"),
-            (357310, "Sleeping Sheep"),
+            (357310, "Sleeping Sheep (Pet Shop)"),
             (845669, "PH0BB05"),
             (17169, "Guh"),
             (71299, "Bruno.s"),
