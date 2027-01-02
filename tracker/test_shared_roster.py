@@ -463,7 +463,7 @@ class TestTrackerSharedRoster(unittest.TestCase):
         entry = by_pid[1333418]
         self.assertEqual(entry["original_alias"], "Charles Bronson (Smurf: Chacineiro)")
         self.assertEqual(entry["alias"], "Charles Bronson (Smurf: Chacineiro)")
-        self.assertTrue(entry.get("pin_alias"))
+        self.assertFalse(entry.get("pin_alias"))
         self.assertNotIn("merged_into_profile_id", entry)
         self.assertNotIn("merged_into_steam_id", entry)
         self.assertNotIn("show_smurf_alias", entry)

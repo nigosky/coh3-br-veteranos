@@ -879,6 +879,7 @@ def _bootstrap_monorepo_roster() -> None:
     FALLBACK_CORE_BR_ROSTER[:] = [dict(row) for row in parsed_vets]
     if parsed_other:
         MANUAL_OTHER_BR_DISPLAY[:] = parsed_other
+        FALLBACK_MANUAL_OTHER_BR_DISPLAY[:] = [dict(row) for row in parsed_other]
 
 
 _bootstrap_monorepo_roster()

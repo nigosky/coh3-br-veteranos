@@ -157,8 +157,10 @@ def ensure_core_roster_in_config(
             if target.get("original_alias") != c_orig:
                 target["original_alias"] = c_orig
                 changed = True
+            unmerging_now = bool(target.get("merged_into_profile_id") and not c_merged_pid)
+            raw_cur_alias = c_orig if unmerging_now else str(target.get("alias") or c_orig)
             expected_alias = format_bound_display_alias(
-                str(target.get("alias") or c_orig),
+                raw_cur_alias,
                 c_orig,
                 c_known,
                 pin_alias=c_pin,
