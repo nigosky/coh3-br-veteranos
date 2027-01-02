@@ -8,8 +8,8 @@ br_rank,status,has_veterano,veteranos_count,sides,avg_elo,axis_elo,allies_elo,pl
 7,ativo,sim,2,axis+allies,1332.6,1384,1281,6557,Dragoness,br,sim,900358,Margheriti,br,sim,238,182,420,57,-2,1798514993,https://coh3stats.com/players/6557
 8,ativo,sim,2,axis+allies,1316.2,1268,1364,55693,Alface aka BinhoBiceps,br,sim,1005730,arc,br,sim,56,54,110,51,-3,1798842284,https://coh3stats.com/players/55693
 9,ativo,sim,2,axis+allies,1307.5,1326,1290,55693,Alface aka BinhoBiceps,br,sim,366826,Lem22,us,sim,19,14,33,58,3,1798660806,https://coh3stats.com/players/55693
-10,ativo,nao,0,axis+allies,1292.7,1303,1282,624624,Filho Brasil (Coronel Jesuino),br,nao,16507,Honest Copper Dealer (Honesto Vendedor D,br,nao,84,75,159,53,1,1798156290,https://coh3stats.com/players/624624
-11,ativo,sim,2,axis+allies,1287.9,1290,1286,110078,Bineto,br,sim,31145,vonMises,br,sim,41,18,59,69,2,1798897768,https://coh3stats.com/players/110078
+10,ativo,sim,2,axis+allies,1294.0,1302,1286,110078,Bineto,br,sim,31145,vonMises,br,sim,42,18,60,70,3,1798900051,https://coh3stats.com/players/110078
+11,ativo,nao,0,axis+allies,1292.7,1303,1282,624624,Filho Brasil (Coronel Jesuino),br,nao,16507,Honest Copper Dealer (Honesto Vendedor D,br,nao,84,75,159,53,1,1798156290,https://coh3stats.com/players/624624
 12,ativo,sim,1,axis+allies,1277.9,1226,1330,16867,Golden Cobra,br,nao,1088455,luiz_fmh,br,sim,18,13,31,58,-2,1798657550,https://coh3stats.com/players/16867
 13,ativo,nao,0,axis+allies,1272.1,1242,1302,16867,Golden Cobra,br,nao,649535,pensss,br,nao,19,20,39,49,2,1797516195,https://coh3stats.com/players/16867
 14,ativo,sim,1,axis+allies,1266.5,1226,1307,16867,Golden Cobra,br,nao,366826,Lem22,us,sim,12,7,19,63,1,1796932821,https://coh3stats.com/players/16867
@@ -50,9 +50,9 @@ br_rank,status,has_veterano,veteranos_count,sides,avg_elo,axis_elo,allies_elo,pl
 49,ativo,nao,0,axis+allies,1102.9,1143,1063,122829,Guardiola de Peruca,br,nao,716376,TrueLothar,br,nao,229,217,446,51,-3,1798578714,https://coh3stats.com/players/122829
 50,ativo,nao,0,axis+allies,1086.4,1139,1034,898722,Carijo Pagao.* (Faz o L.),br,nao,966123,TexugoBelga* (SuperTexugo),br,nao,5,11,16,31,-4,1798844044,https://coh3stats.com/players/898722
 51,ativo,nao,0,axis+allies,1083.0,1107,1058,167270,CPU - Wrong one to garden with,br,nao,81751,Razi,br,nao,81,93,174,47,-1,1798592696,https://coh3stats.com/players/167270
-52,ativo,nao,0,axis+allies,1081.5,1006,1157,738405,bate na massa* (criptojudeu),br,nao,1116122,Sole,br,nao,11,16,27,41,-1,1798899512,https://coh3stats.com/players/738405
-53,ativo,nao,0,allies,1074.6,,1075,12522,Caramez,br,nao,658882,edsonteno,br,nao,12,16,28,43,-2,1796509396,https://coh3stats.com/players/12522
-54,ativo,nao,0,axis+allies,1064.6,984,1145,763806,[BGD] Adamsnick* ([BGD] kcinsmadA),br,nao,761678,[BGD] Rangaz,br,nao,23,22,45,51,-2,1797726356,https://coh3stats.com/players/763806
+52,ativo,nao,0,allies,1074.6,,1075,12522,Caramez,br,nao,658882,edsonteno,br,nao,12,16,28,43,-2,1796509396,https://coh3stats.com/players/12522
+53,ativo,nao,0,axis+allies,1064.6,984,1145,763806,[BGD] Adamsnick* ([BGD] kcinsmadA),br,nao,761678,[BGD] Rangaz,br,nao,23,22,45,51,-2,1797726356,https://coh3stats.com/players/763806
+54,ativo,nao,0,axis+allies,1064.6,972,1157,738405,bate na massa* (criptojudeu),br,nao,1116122,Sole,br,nao,11,18,29,38,-3,1798901493,https://coh3stats.com/players/738405
 55,ativo,nao,0,axis+allies,1048.5,1047,1050,1274951,Anglel,br,nao,1231212,NOGG,br,nao,84,72,156,54,5,1796610319,https://coh3stats.com/players/1274951
 56,ativo,nao,0,axis,1039.3,1039,,1218872,gdgarte,br,nao,8764,Maverick,br,nao,9,13,22,41,1,1796629114,https://coh3stats.com/players/1218872
 57,ativo,sim,2,axis,1022.6,1023,,1143262,Mazzaroppee,br,sim,1282592,SapoBoi_BR,br,sim,37,44,81,46,-1,1796341872,https://coh3stats.com/players/1143262
