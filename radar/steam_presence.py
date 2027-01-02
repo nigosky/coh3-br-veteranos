@@ -763,6 +763,10 @@ def reload_shared_players_roster(roster_path: Path = PLAYERS_ROSTER_PATH) -> tup
 
 
 reload_shared_players_roster()
+if PLAYERS_ROSTER_PATH.is_file() and not PLAYERS_ROSTER_PATH.is_symlink():
+    _FALLBACK_CORE_BR_ROSTER[:] = [dict(r) for r in CORE_BR_ROSTER]
+    _FALLBACK_MONITORED_BR_PLAYERS[:] = [dict(r) for r in MONITORED_BR_PLAYERS]
+    _FALLBACK_OUTROS_BR_EMIGRADOS[:] = [dict(r) for r in OUTROS_BR_EMIGRADOS]
 
 
 def get_configured_flag_country(profile_id: int) -> str:

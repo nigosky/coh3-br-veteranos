@@ -800,6 +800,30 @@ def parse_shared_roster_profiles(data: dict[str, Any]) -> tuple[tuple[int, str],
     return profiles
 
 
+def _bootstrap_monorepo_roster() -> None:
+    """Inicializa os fallbacks e elencos ativos do Scheduler direto de `shared/players_roster.json`."""
+    global FALLBACK_MONITORED_PROFILES, FALLBACK_STEAM_ID_TO_PID
+    global MONITORED_PROFILES, MONITORED_PID_SET, STEAM_ID_TO_PID
+    local_roster = Path(__file__).resolve().parent.parent / "shared" / "players_roster.json"
+    if not local_roster.is_file() or local_roster.is_symlink() or local_roster.stat().st_size > MAX_RADAR_BYTES:
+        return
+    try:
+        loaded = json.loads(local_roster.read_text(encoding="utf-8"))
+        if not isinstance(loaded, dict):
+            return
+        profiles, sid_map = parse_shared_roster_details(loaded)
+    except Exception:
+        return
+    FALLBACK_MONITORED_PROFILES = profiles
+    FALLBACK_STEAM_ID_TO_PID = dict(sid_map)
+    MONITORED_PROFILES = profiles
+    MONITORED_PID_SET = frozenset(pid for pid, _ in profiles)
+    STEAM_ID_TO_PID = dict(sid_map)
+
+
+_bootstrap_monorepo_roster()
+
+
 def fetch_shared_monitored_profiles(url: str = SHARED_ROSTER_URL) -> tuple[tuple[int, str], ...] | None:
     """
     Lê a base compartilhada `players_roster.json` (priorizando `shared/players_roster.json` no monorepo,

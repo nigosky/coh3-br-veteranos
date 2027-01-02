@@ -50,7 +50,7 @@ class TestRosterRules(unittest.TestCase):
             seen_sids.add(sid)
 
         self.assertEqual(count_unique_roster_players(CORE_BR_ROSTER), len(CORE_BR_ROSTER))
-        self.assertEqual(count_smurf_roster_players(CORE_BR_ROSTER), 6)
+        self.assertEqual(count_smurf_roster_players(CORE_BR_ROSTER), 9)
         self.assertNotIn(1076221, seen_pids, "Lucielle (Smurf: Colossus) não pertence aos Veteranos.")
         other_by_pid = {int(e["profile_id"]): e for e in MANUAL_OTHER_BR_ALIASES}
         self.assertIn(1076221, other_by_pid)

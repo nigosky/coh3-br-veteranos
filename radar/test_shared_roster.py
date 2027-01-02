@@ -758,6 +758,19 @@ class TestSharedPlayersRoster(unittest.TestCase):
         self.assertEqual(by_pid[1487738]["alias"], "Državljan H (Smurf: arc)")
         self.assertEqual(by_pid[1487738]["status_kind"], "recent_relic")
 
+    def test_monorepo_roster_parity_across_all_modules(self) -> None:
+        from shared.roster_source import validate_monorepo_roster_parity
+
+        errors, summary = validate_monorepo_roster_parity()
+        self.assertEqual(errors, [], f"Divergências de paridade detectadas: {errors}")
+        expected_vets = summary["shared_veteranos"]
+        self.assertGreaterEqual(expected_vets, 40)
+        self.assertEqual(summary["portal_veteranos"], expected_vets)
+        self.assertEqual(summary["radar_veteranos"], expected_vets)
+        self.assertEqual(summary["ranking_veteranos"], summary["shared_ranking_veteranos"])
+        self.assertEqual(summary["tracker_veteranos"], expected_vets)
+        self.assertEqual(summary["scheduler_veteranos"], expected_vets)
+
 
 if __name__ == "__main__":
     unittest.main()

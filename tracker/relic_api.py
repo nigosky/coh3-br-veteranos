@@ -699,6 +699,8 @@ def _parse_roster_section_entries(raw_rows: Any, *, apply_smurf_display: bool = 
             entry["country"] = raw_ctry
         if row.get("pin_alias"):
             entry["pin_alias"] = True
+        if row.get("priority_watch"):
+            entry["priority_watch"] = True
         _, parsed_smurf_owner = _extract_smurf_nick_and_owner(alias, str(row.get("smurf_of") or ""))
         if parsed_smurf_owner:
             entry["smurf_of"] = parsed_smurf_owner
@@ -858,6 +860,28 @@ def refresh_core_br_roster(
         MANUAL_OTHER_BR_DISPLAY[:] = parse_shared_manual_other_br_payload(data)
     logger.info("[ROSTER COMPARTILHADO] Base do Tracker sincronizada: %d contas (%s).", len(final_rows), local_path or "GitHub")
     return True
+
+
+def _bootstrap_monorepo_roster() -> None:
+    """Inicializa `CORE_BR_ROSTER`, `FALLBACK_CORE_BR_ROSTER` e `MANUAL_OTHER_BR_DISPLAY` direto de `shared/players_roster.json`."""
+    monorepo_roster = Path(__file__).resolve().parent.parent / "shared" / "players_roster.json"
+    if not monorepo_roster.is_file() or monorepo_roster.is_symlink():
+        return
+    data = _fetch_shared_roster_raw(local_path=monorepo_roster)
+    if data is None:
+        return
+    try:
+        parsed_vets = parse_shared_roster_payload(data)
+        parsed_other = parse_shared_manual_other_br_payload(data)
+    except Exception:
+        return
+    CORE_BR_ROSTER[:] = parsed_vets
+    FALLBACK_CORE_BR_ROSTER[:] = [dict(row) for row in parsed_vets]
+    if parsed_other:
+        MANUAL_OTHER_BR_DISPLAY[:] = parsed_other
+
+
+_bootstrap_monorepo_roster()
 
 
 _THREAD_LOCAL = threading.local()

@@ -21,8 +21,8 @@ class TestSchedulerSharedRoster(unittest.TestCase):
         precheck._clear_http_caches()
 
     def test_fallback_profiles_and_steam_map_stay_aligned(self) -> None:
-        self.assertEqual(len(precheck.FALLBACK_MONITORED_PROFILES), 48)
-        self.assertEqual(len(precheck.FALLBACK_STEAM_ID_TO_PID), 48)
+        self.assertEqual(len(precheck.FALLBACK_MONITORED_PROFILES), 46)
+        self.assertEqual(len(precheck.FALLBACK_STEAM_ID_TO_PID), 46)
         self.assertEqual(precheck.LOCAL_MERGED_ACCOUNT_FALLBACKS, ())
         self.assertEqual(
             set(precheck.FALLBACK_STEAM_ID_TO_PID.values()),

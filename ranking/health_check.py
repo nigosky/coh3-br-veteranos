@@ -396,6 +396,38 @@ def audit_ranking_invariants(
                 elif cid in inactive_vet_pids:
                     warn("battlegroups.inactive_champion", f"Campeão inativo no ranking até rodada de sábado: {champ.get('alias')} (pid={cid}, {ch.get('bg_name')})")
 
+    # 5) Paridade da base única shared/players_roster.json com portal_data e ranking/roster.py
+    repo_root = data_dir.resolve().parent
+    shared_roster_path = repo_root / "shared" / "players_roster.json"
+    portal_roster_path = repo_root / "portal_data" / "players_roster.json"
+    if shared_roster_path.is_file() and not shared_roster_path.is_symlink():
+        try:
+            shared_doc = _load_local_json(shared_roster_path)
+            if isinstance(shared_doc, dict) and isinstance(shared_doc.get("veteranos"), list):
+                if portal_roster_path.is_file() and not portal_roster_path.is_symlink():
+                    portal_doc = _load_local_json(portal_roster_path)
+                    if portal_doc != shared_doc:
+                        err("roster.portal_parity", "portal_data/players_roster.json diverge de shared/players_roster.json")
+                from roster import CORE_BR_ROSTER
+
+                expected_pids = {
+                    int(r["profile_id"]): str(r.get("original_alias") or "").strip()
+                    for r in shared_doc["veteranos"]
+                    if isinstance(r, dict) and r.get("in_ranking", True) is not False and int(r.get("profile_id", 0) or 0) > 0
+                }
+                actual_pids = {
+                    int(r["profile_id"]): str(r.get("original_alias") or "").strip()
+                    for r in CORE_BR_ROSTER
+                    if isinstance(r, dict) and int(r.get("profile_id", 0) or 0) > 0
+                }
+                if expected_pids != actual_pids:
+                    err(
+                        "roster.ranking_parity",
+                        f"ranking/roster.py ({len(actual_pids)}) diverge de shared/players_roster.json ({len(expected_pids)})",
+                    )
+        except Exception as exc:
+            err("roster.parity_error", f"Falha ao auditar paridade do roster: {redact_secrets(exc)[:120]}")
+
     return errors, warnings
 
 

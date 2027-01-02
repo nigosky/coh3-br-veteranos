@@ -416,6 +416,23 @@ def main(argv: list[str] | None = None) -> int:
         if args.cmd == "validate":
             doc = load_roster_doc(args.roster)
             tot_v, uniq_v, tot_m = validate_roster_doc(doc)
+            if args.roster.resolve() == PLAYERS_ROSTER_PATH.resolve():
+                from shared.roster_source import validate_monorepo_roster_parity
+
+                parity_errors, parity_summary = validate_monorepo_roster_parity()
+                if parity_errors:
+                    for perr in parity_errors:
+                        logger.error("[ROSTER PARIDADE FALHOU] %s", perr)
+                    return 1
+                logger.info(
+                    "[ROSTER PARIDADE OK] shared=%d | portal=%d | radar=%d | ranking=%d | tracker=%d | scheduler=%d.",
+                    parity_summary.get("shared_veteranos", 0),
+                    parity_summary.get("portal_veteranos", 0),
+                    parity_summary.get("radar_veteranos", 0),
+                    parity_summary.get("ranking_veteranos", 0),
+                    parity_summary.get("tracker_veteranos", 0),
+                    parity_summary.get("scheduler_veteranos", 0),
+                )
             logger.info(
                 "[ROSTER COMPARTILHADO OK] Veteranos: %d jogadores únicos (%d contas Steam) | Players Monitorados: %d.",
                 uniq_v,
