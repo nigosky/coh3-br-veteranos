@@ -533,6 +533,16 @@
         "⭐ Monitorado BR"
       ],
       "is_custom": true
+    },
+    {
+      "profile_id": 5288,
+      "alias": "MW (MostWanted)",
+      "original_alias": "MW (MostWanted)",
+      "steam_id": "76561198010608649",
+      "placements": [
+        "⭐ Monitorado BR"
+      ],
+      "is_custom": true
     }
   ],
   "auto_follow_top_br": true,
@@ -959,6 +969,19 @@
         "Saffa",
         "Faint (arc)",
         "Faint (Smurf: arc)"
+      ]
+    },
+    {
+      "profile_id": 5288,
+      "steam_id": "76561198010608649",
+      "original_alias": "MW (MostWanted)",
+      "alias": "MW (MostWanted)",
+      "is_core_roster": true,
+      "known_aliases": [
+        "MW",
+        "mw",
+        "MostWanted",
+        "MW (MostWanted)"
       ]
     }
   ],
