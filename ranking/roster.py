@@ -808,28 +808,6 @@ def refresh_core_br_roster(
     return True
 
 
-def _bootstrap_monorepo_roster() -> None:
-    """Inicializa `CORE_BR_ROSTER`, `FALLBACK_CORE_BR_ROSTER` e `MANUAL_OTHER_BR_ALIASES` direto de `shared/players_roster.json`."""
-    monorepo_roster = Path(__file__).resolve().parent.parent / "shared" / "players_roster.json"
-    if not monorepo_roster.is_file() or monorepo_roster.is_symlink():
-        return
-    doc = _fetch_shared_roster_document(local_path=monorepo_roster)
-    if doc is None:
-        return
-    try:
-        parsed_vets = parse_shared_ranking_roster(doc)
-        parsed_other = parse_shared_manual_other_br_aliases(doc)
-    except Exception:
-        return
-    CORE_BR_ROSTER[:] = parsed_vets
-    FALLBACK_CORE_BR_ROSTER[:] = [dict(row) for row in parsed_vets]
-    if parsed_other:
-        MANUAL_OTHER_BR_ALIASES[:] = parsed_other
-
-
-_bootstrap_monorepo_roster()
-
-
 def count_unique_roster_players(roster: list[dict[str, Any]] | None = None) -> int:
     src = roster if roster is not None else CORE_BR_ROSTER
     return len(src)
@@ -1122,3 +1100,25 @@ def ensure_core_roster_in_config(
     if changed:
         cfg["custom_players"] = custom_players
     return changed
+
+
+def _bootstrap_monorepo_roster() -> None:
+    """Inicializa `CORE_BR_ROSTER`, `FALLBACK_CORE_BR_ROSTER` e `MANUAL_OTHER_BR_ALIASES` direto de `shared/players_roster.json`."""
+    monorepo_roster = Path(__file__).resolve().parent.parent / "shared" / "players_roster.json"
+    if not monorepo_roster.is_file() or monorepo_roster.is_symlink():
+        return
+    doc = _fetch_shared_roster_document(local_path=monorepo_roster)
+    if doc is None:
+        return
+    try:
+        parsed_vets = parse_shared_ranking_roster(doc)
+        parsed_other = parse_shared_manual_other_br_aliases(doc)
+    except Exception:
+        return
+    CORE_BR_ROSTER[:] = parsed_vets
+    FALLBACK_CORE_BR_ROSTER[:] = [dict(row) for row in parsed_vets]
+    if parsed_other:
+        MANUAL_OTHER_BR_ALIASES[:] = parsed_other
+
+
+_bootstrap_monorepo_roster()
