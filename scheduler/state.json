@@ -1,14 +1,14 @@
 {
-  "last_checked_ts": 1798890809,
-  "last_dispatch_ts": 1798890809,
+  "last_checked_ts": 1798894791,
+  "last_dispatch_ts": 1798894791,
   "last_full_stat_audit_ts": 1798889905,
   "last_ranking_bg_slot": "2026-W52",
   "last_ranking_daily_date": "2027-01-02",
   "last_ranking_slot": "2027-01-02-00",
   "last_weekly_summary_iso_week": "2026-W53",
-  "pending_bg_followup_due_ts": 1798892309,
-  "pending_bg_followup_match_id": 96543124,
-  "pending_bg_followup_wave": 2,
+  "pending_bg_followup_due_ts": 1798895031,
+  "pending_bg_followup_match_id": 96547172,
+  "pending_bg_followup_wave": 1,
   "players": {
     "1005730": {
       "max_completion_time": 1798864838,
@@ -56,9 +56,9 @@
       "max_stat_lmd": 1758226952
     },
     "1226910": {
-      "max_completion_time": 1798851782,
-      "max_match_id": 96498382,
-      "max_stat_lmd": 1798851782
+      "max_completion_time": 1798894629,
+      "max_match_id": 96547172,
+      "max_stat_lmd": 1798894629
     },
     "1282592": {
       "max_completion_time": 1798866331,
@@ -66,9 +66,9 @@
       "max_stat_lmd": 1798866331
     },
     "1333418": {
-      "max_completion_time": 1798890451,
-      "max_match_id": 96543124,
-      "max_stat_lmd": 1798890451
+      "max_completion_time": 1798892649,
+      "max_match_id": 96545878,
+      "max_stat_lmd": 1798892649
     },
     "1390350": {
       "max_completion_time": 1798379133,
@@ -242,8 +242,10 @@
     }
   },
   "radar_coh3_pids": [
+    1226910,
+    1282592,
     1333418
   ],
-  "radar_last_sync_ts": 1798890750,
+  "radar_last_sync_ts": 1798894748,
   "schema_version": 2
 }
