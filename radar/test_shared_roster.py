@@ -50,9 +50,9 @@ class TestSharedPlayersRoster(unittest.TestCase):
     def test_canonical_players_roster_integrity_and_parity(self) -> None:
         doc = manage_roster.load_roster_doc(PLAYERS_ROSTER_PATH)
         tot_v, uniq_v, tot_m = manage_roster.validate_roster_doc(doc)
-        self.assertEqual(tot_v, 46)
+        self.assertEqual(tot_v, 47)
         self.assertEqual(uniq_v, tot_v)  # Todas as contas Veteranos são independentes (0 contas mescladas)
-        self.assertEqual(tot_m, 177)
+        self.assertEqual(tot_m, 176)
         self.assertEqual(len(doc.get("outros_br_emigrados") or []), 15)
 
         # Todos os Veteranos têm SteamID64 válido; Kefbr e Tracker presentes; Lem22/Generick/Napa US e XAPA KENTE CA
@@ -63,6 +63,8 @@ class TestSharedPlayersRoster(unittest.TestCase):
         self.assertIn(1119784, vet_by_pid, "Tracker (1119784) deve estar na lista de Veteranos.")
         self.assertEqual(vet_by_pid[1119784]["steam_id"], "76561198000067932")
         self.assertEqual(vet_by_pid[1119784]["original_alias"], "Tracker")
+        self.assertIn(5288, vet_by_pid, "MW (MostWanted) (5288) deve estar na lista de Veteranos.")
+        self.assertEqual(vet_by_pid[5288]["original_alias"], "MW (MostWanted)")
         self.assertEqual(vet_by_pid[366826]["flag_country"], "us")
         self.assertEqual(get_configured_flag_country(366826), "us")
         self.assertEqual(get_configured_flag_country(33487), "us")
@@ -124,7 +126,7 @@ class TestSharedPlayersRoster(unittest.TestCase):
         self.assertIs(MANUAL_OTHER_BR_PLAYERS, MONITORED_BR_PLAYERS)
         mon_by_pid = {int(r["profile_id"]): r for r in MONITORED_BR_PLAYERS}
         exp_by_pid = {int(r["profile_id"]): r for r in OUTROS_BR_EMIGRADOS}
-        self.assertEqual(len(mon_by_pid), 177)
+        self.assertEqual(len(mon_by_pid), 176)
         self.assertEqual(len(exp_by_pid), 15)
         sf_reg = load_suspected_foreign_br_registry()
         for br_ok_pid in (448521, 1157276, 743575):

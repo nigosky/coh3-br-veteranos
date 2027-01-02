@@ -426,6 +426,19 @@
                           "original_alias":  "Tracker",
                           "country":  "br",
                           "in_ranking":  true
+                      },
+                      {
+                          "profile_id":  5288,
+                          "steam_id":  "76561198010608649",
+                          "original_alias":  "MW (MostWanted)",
+                          "country":  "br",
+                          "in_ranking":  true,
+                          "known_aliases":  [
+                                                "MW",
+                                                "mw",
+                                                "MostWanted",
+                                                "MW (MostWanted)"
+                                            ]
                       }
                   ],
     "monitorados":  [
@@ -1993,18 +2006,6 @@
                             "original_alias":  "7 DIVISAO PHANTOM",
                             "country":  "br",
                             "pin_monitorados":  true
-                        },
-                        {
-                            "profile_id":  5288,
-                            "steam_id":  "76561198010608649",
-                            "original_alias":  "MW (MostWanted)",
-                            "country":  "br",
-                            "pin_monitorados":  true,
-                            "known_aliases":  [
-                                                  "MW",
-                                                  "mw",
-                                                  "MostWanted"
-                                              ]
                         },
                         {
                             "profile_id":  1252534,
