@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798807601,
+  "updated_at": 1798889288,
   "source": "coh3stats_open_data_full_history",
   "mode": "4v4",
   "methodology": "full_history_open_data_br_or_minority_foreign_gt10_no_smurfs_active_30d",
@@ -314,15 +314,15 @@
       "sides": [
         "allies"
       ],
-      "avg_elo": 994.0,
+      "avg_elo": 993.0,
       "axis_elo": null,
-      "allies_elo": 994,
+      "allies_elo": 993,
       "wins": 76,
-      "losses": 54,
-      "total": 130,
-      "ratio": 58.5,
-      "streak": 1,
-      "last_match_date": 1798751842,
+      "losses": 56,
+      "total": 132,
+      "ratio": 57.6,
+      "streak": -2,
+      "last_match_date": 1798842528,
       "veteranos_count": 0,
       "has_veterano": false,
       "all_veteranos": false,
@@ -333,7 +333,7 @@
       "coh3stats_url": "https://coh3stats.com/players/83244",
       "br_rank": 4,
       "prev_avg_elo": 994.0,
-      "elo_delta": 0.0,
+      "elo_delta": -1.0,
       "prev_br_rank": 4,
       "rank_delta": 0
     },
@@ -1298,6 +1298,6 @@
       "rank_delta": 0
     }
   ],
-  "delta_baseline_updated_at": 1798726000,
-  "delta_baseline_date_brt": "2026-12-31"
+  "delta_baseline_updated_at": 1798807601,
+  "delta_baseline_date_brt": "2027-01-01"
 }
